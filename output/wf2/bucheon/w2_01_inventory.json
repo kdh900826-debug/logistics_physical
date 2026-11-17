@@ -1,0 +1,220 @@
+{
+  "asset_id": "bucheon",
+  "created_at": "2026-11-17T08:08:08+09:00",
+  "im": [
+    {
+      "path": "input/bucheon/im/(2026.05.19) 부천 물류센터 PF 준공조건부 탁상내역(나라감정).pdf",
+      "name": "(2026.05.19) 부천 물류센터 PF 준공조건부 탁상내역(나라감정).pdf",
+      "bytes": 1415552,
+      "format": "pdf_vector",
+      "pages": 5,
+      "scan_page_ratio": 0.2,
+      "page_info": [
+        {
+          "page": 1,
+          "text_chars": 106,
+          "scan": true,
+          "size_mm": [
+            210,
+            297
+          ],
+          "est_tiles": 1
+        },
+        {
+          "page": 2,
+          "text_chars": 380,
+          "scan": false,
+          "size_mm": [
+            210,
+            297
+          ],
+          "est_tiles": 1
+        },
+        {
+          "page": 3,
+          "text_chars": 505,
+          "scan": false,
+          "size_mm": [
+            210,
+            297
+          ],
+          "est_tiles": 1
+        },
+        {
+          "page": 4,
+          "text_chars": 644,
+          "scan": false,
+          "size_mm": [
+            210,
+            297
+          ],
+          "est_tiles": 1
+        },
+        {
+          "page": 5,
+          "text_chars": 553,
+          "scan": false,
+          "size_mm": [
+            210,
+            297
+          ],
+          "est_tiles": 1
+        }
+      ],
+      "est_tiles": 1,
+      "readable": true
+    }
+  ],
+  "drawings": [
+    {
+      "path": "input/bucheon/drawings/부천복합물류센터 단면도_All.pdf",
+      "name": "부천복합물류센터 단면도_All.pdf",
+      "bytes": 19330307,
+      "format": "pdf_scan",
+      "pages": 4,
+      "scan_page_ratio": 1.0,
+      "page_info": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "scan": true,
+          "size_mm": [
+            420,
+            297
+          ],
+          "est_tiles": 2
+        },
+        {
+          "page": 2,
+          "text_chars": 0,
+          "scan": true,
+          "size_mm": [
+            420,
+            297
+          ],
+          "est_tiles": 2
+        },
+        {
+          "page": 3,
+          "text_chars": 0,
+          "scan": true,
+          "size_mm": [
+            420,
+            297
+          ],
+          "est_tiles": 2
+        },
+        {
+          "page": 4,
+          "text_chars": 0,
+          "scan": true,
+          "size_mm": [
+            420,
+            297
+          ],
+          "est_tiles": 2
+        }
+      ],
+      "est_tiles": 8,
+      "readable": true
+    },
+    {
+      "path": "input/bucheon/drawings/부천복합물류센터 배치도_All.pdf",
+      "name": "부천복합물류센터 배치도_All.pdf",
+      "bytes": 16930820,
+      "format": "pdf_scan",
+      "pages": 2,
+      "scan_page_ratio": 1.0,
+      "page_info": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "scan": true,
+          "size_mm": [
+            420,
+            297
+          ],
+          "est_tiles": 2
+        },
+        {
+          "page": 2,
+          "text_chars": 0,
+          "scan": true,
+          "size_mm": [
+            420,
+            297
+          ],
+          "est_tiles": 2
+        }
+      ],
+      "est_tiles": 4,
+      "readable": true
+    },
+    {
+      "path": "input/bucheon/drawings/부천복합물류센터 평면도_All.pdf",
+      "name": "부천복합물류센터 평면도_All.pdf",
+      "bytes": 34769660,
+      "format": "pdf_scan",
+      "pages": 5,
+      "scan_page_ratio": 1.0,
+      "page_info": [
+        {
+          "page": 1,
+          "text_chars": 0,
+          "scan": true,
+          "size_mm": [
+            420,
+            297
+          ],
+          "est_tiles": 2
+        },
+        {
+          "page": 2,
+          "text_chars": 0,
+          "scan": true,
+          "size_mm": [
+            420,
+            297
+          ],
+          "est_tiles": 2
+        },
+        {
+          "page": 3,
+          "text_chars": 0,
+          "scan": true,
+          "size_mm": [
+            420,
+            297
+          ],
+          "est_tiles": 2
+        },
+        {
+          "page": 4,
+          "text_chars": 0,
+          "scan": true,
+          "size_mm": [
+            420,
+            297
+          ],
+          "est_tiles": 2
+        },
+        {
+          "page": 5,
+          "text_chars": 0,
+          "scan": true,
+          "size_mm": [
+            420,
+            297
+          ],
+          "est_tiles": 2
+        }
+      ],
+      "est_tiles": 10,
+      "readable": true
+    }
+  ],
+  "dwg_requests": [],
+  "mode": "정규",
+  "est_vision_tiles": 22,
+  "escalations": []
+}

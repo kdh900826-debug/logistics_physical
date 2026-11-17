@@ -49,6 +49,7 @@
 1. 해당 필드의 `w2_03_drawing_specs.json` `missing[].searched`와 `w2_03_sheet_index.json`을 대조해 **안 본 시트**를 찾는다(타일이 없는 시트 = 안 본 시트).
 2. `python -m lprisk text-search {a} --pattern "..."`으로 벡터 PDF 텍스트를 검색하고, 안 본 시트를 렌더링해 확인한다. 필드 기준은 `field_extraction_guide.md`.
    - 도크 수(`dock_count`) 점검은 `field_extraction_guide.md` '도크 수 접안 검증' 절차를 따른다. 층별 평면도에서 화물주차 구획이 창고 벽에 닿는지 확대해 보고, 단순 야드·옥상 화물주차는 뺀다. 결과는 층별 `표 n / 접안 확인 n / 제외 n(사유)` 표로 답한다.
+   - 확인 근거를 원본 도면에 번호 주석을 단 설명 이미지로 남기면 `output/wf2/{a}/review_notes/evidence_extra.json`(`{"slots": {"<slot>": [{"img": "output/...png", "caption": "..."}]}}`)에 등록한다 — G3 '판정 입력 근거' 카드에 붙는다(판독값·판정은 바꾸지 않는다). 예: `output/wf2/bucheon/review_notes/`
 3. 필드마다 "확인 불가 맞음 / 확인 가능(근거 시트) / 해석 필요"로 답하고, **값 확정은 사용자에게 맡긴다**. 표기 없는 R은 `vector-radius`로 잴 수 있다고만 안내하고, 사용자가 원하면 실행한다.
 4. 사용자가 확정하면 아래 재진입 절차로 반영한다.
 

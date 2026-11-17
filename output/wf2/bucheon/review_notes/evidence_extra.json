@@ -1,0 +1,29 @@
+{
+  "note": "G3 '판정 입력 근거' 카드에 붙는 설명 이미지. 도면 재확인(2026-11-17, SP10 B2 램프 하부 확인 요청) 때 원본 도면에 번호 주석을 달아 만들었다. 판독값·판정은 바꾸지 않는다.",
+  "slots": {
+    "floor|main|1F|ramp_warehouse_interface": [
+      {
+        "img": "output/wf2/bucheon/review_notes/SP10_1F_ramp_interface.png",
+        "caption": "1F 평면(A-400-002): 중앙 직선램프(5.00%)와 동측 직선램프(14.09%)가 저온창고2 서·동측 벽에 각각 맞닿는다."
+      }
+    ],
+    "floor|main|B2|ramp_warehouse_interface": [
+      {
+        "img": "output/wf2/bucheon/review_notes/SP10_B2_under_ramp.png",
+        "caption": "1F·B1·B2 평면을 같은 그리드로 나란히 놓고 횡단면도-1로 수직 관계를 확인: 1F 램프 슬래브가 곧 B2 저온창고 천장(B1은 OPEN)."
+      }
+    ],
+    "floor|main|B2|yard_deck_over_warehouse": [
+      {
+        "img": "output/wf2/bucheon/review_notes/SP10_B2_under_ramp.png",
+        "caption": "B2 저온창고 바로 위가 1F 차량 램프 포장면이다(실내형 램프 — 2F 슬래브가 위를 덮음)."
+      }
+    ],
+    "floor|main|6F|yard_deck_over_warehouse": [
+      {
+        "img": "output/wf2/bucheon/review_notes/SP10_6F_rooftop_parking.png",
+        "caption": "종단면도-4(A-400-021)와 지붕2 평면(A-400-005): 6F 상온창고 바로 위 지붕2가 옥상주차장2(승용 146대)."
+      }
+    ]
+  }
+}

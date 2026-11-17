@@ -1,0 +1,199 @@
+{
+  "decisions": {
+    "asset|-|-|truck_yard_depth_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "building|main|-|column_span_x_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "building|main|-|column_span_y_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "building|main|-|dock_count": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "building|main|-|ramp_form": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "building|main|-|ramp_open_section": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "building|main|-|ramp_slope_pct": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "building|main|-|ramp_type": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "building|main|-|solar_installed": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "building|main|-|terrain_multi_level_access": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "building|main|-|warehouse_depth_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|1F|direct_truck_access": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|1F|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|1F|use": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|1F|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|2F|direct_truck_access": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|2F|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|2F|use": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|2F|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|3F|direct_truck_access": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|3F|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|3F|use": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|3F|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|4F|direct_truck_access": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|4F|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|4F|use": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|4F|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|5F|use": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|6F|direct_truck_access": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|6F|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|6F|use": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|6F|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|B1|use": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|B2|direct_truck_access": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|B2|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|B2|use": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|B2|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    },
+    "floor|main|RF|use": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채팅 지시: G2 도면 값 채택"
+    }
+  },
+  "overrides": {},
+  "claims": {},
+  "bulk": "rest_unconfirmed",
+  "submitted_at": "2026-11-17T08:39:10+09:00",
+  "note": "채팅 지시(2026-11-17) 'g2 도면 값 채택해서 진행해줘' — 도면 후보가 있는 확인 항목은 drawing:0 채택, 도면 후보 없는 항목(IM 단독: completion_year·gross_floor_area_m2)은 일괄 미확인"
+}

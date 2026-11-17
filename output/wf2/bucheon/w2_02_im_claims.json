@@ -1,0 +1,191 @@
+{
+  "asset_id": "bucheon",
+  "record_type": "im_claims",
+  "created_at": "2026-11-17T09:00:00+09:00",
+  "asset": {
+    "site_area_m2": [
+      {
+        "value": 28888.8,
+        "unit": "m2",
+        "raw_text": "면적(㎡) 28,888.8㎡ (8,557.4평)",
+        "precision": "exact",
+        "source_doc": "input/bucheon/im/(2026.05.19) 부천 물류센터 PF 준공조건부 탁상내역(나라감정).pdf",
+        "source_locator": {
+          "page": 2,
+          "sheet_no": null,
+          "bbox": null,
+          "crop": null
+        },
+        "method": "im_text",
+        "source_grade": "IM주장",
+        "conflict": true,
+        "note": "p2 표는 이미지 — 렌더링 비전 판독. 같은 쪽 '3. 현황(종전) 토지' 표의 토지 면적은 28,288.8㎡로 달리 적혀 있음(오케스트레이터 250dpi 재판독으로 정정) — 문서 내 불일치",
+        "confidence": "medium",
+        "raw_value": 28888.8,
+        "raw_unit": "m2",
+        "flags": []
+      }
+    ]
+  },
+  "buildings": [
+    {
+      "building_id": "main",
+      "label": "부천 도심형 복합물류센터",
+      "phase": "개발 중(사용승인 예정)",
+      "fields": {
+        "gross_floor_area_m2": [
+          {
+            "value": 110149.8,
+            "unit": "m2",
+            "raw_text": "연면적(㎡) 110,149.8㎡ (33,187평)",
+            "precision": "exact",
+            "source_doc": "input/bucheon/im/(2026.05.19) 부천 물류센터 PF 준공조건부 탁상내역(나라감정).pdf",
+            "source_locator": {
+              "page": 2,
+              "sheet_no": null,
+              "bbox": null,
+              "crop": null
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "conflict": false,
+            "note": "p2 표는 이미지 — 렌더링 비전 판독",
+            "confidence": "medium",
+            "raw_value": 110149.8,
+            "raw_unit": "m2",
+            "flags": []
+          }
+        ],
+        "floors_above": [
+          {
+            "value": 6,
+            "unit": "floor",
+            "raw_text": "규모 지상6층 / 지하2층",
+            "precision": "exact",
+            "source_doc": "input/bucheon/im/(2026.05.19) 부천 물류센터 PF 준공조건부 탁상내역(나라감정).pdf",
+            "source_locator": {
+              "page": 2,
+              "sheet_no": null,
+              "bbox": null,
+              "crop": null
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "conflict": false,
+            "note": "p2 표는 이미지 — 렌더링 비전 판독",
+            "confidence": "medium",
+            "raw_value": 6,
+            "raw_unit": "floor",
+            "flags": []
+          }
+        ],
+        "floors_below": [
+          {
+            "value": 2,
+            "unit": "floor",
+            "raw_text": "규모 지상6층 / 지하2층",
+            "precision": "exact",
+            "source_doc": "input/bucheon/im/(2026.05.19) 부천 물류센터 PF 준공조건부 탁상내역(나라감정).pdf",
+            "source_locator": {
+              "page": 2,
+              "sheet_no": null,
+              "bbox": null,
+              "crop": null
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "conflict": false,
+            "note": "p2 표는 이미지 — 렌더링 비전 판독",
+            "confidence": "medium",
+            "raw_value": 2,
+            "raw_unit": "floor",
+            "flags": []
+          }
+        ],
+        "completion_year": [
+          {
+            "value": 2029,
+            "unit": "year",
+            "raw_text": "사용승인일 2029년 2월 예정 (2026년 8월 착공, 공사기간 30개월 기준)",
+            "precision": "approx",
+            "source_doc": "input/bucheon/im/(2026.05.19) 부천 물류센터 PF 준공조건부 탁상내역(나라감정).pdf",
+            "source_locator": {
+              "page": 2,
+              "sheet_no": null,
+              "bbox": null,
+              "crop": null
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "conflict": false,
+            "note": "예정값(개발 중). p2 표는 이미지 — 렌더링 비전 판독",
+            "confidence": "medium",
+            "raw_value": 2029,
+            "raw_unit": "year",
+            "precision_halfwidth": 0.5,
+            "flags": []
+          }
+        ]
+      },
+      "floors": []
+    }
+  ],
+  "claims": [
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "field": null,
+      "text": "이용상황: 복합(상온,저온)물류창고, 판매시설 — 온도대별 면적·층 배분은 미기재",
+      "quote": "이용상황 복합(상온,저온)물류창고, 판매시설",
+      "source_doc": "input/bucheon/im/(2026.05.19) 부천 물류센터 PF 준공조건부 탁상내역(나라감정).pdf",
+      "source_locator": {
+        "page": 2
+      }
+    },
+    {
+      "type": "other",
+      "building_id": "main",
+      "field": "site_area_m2",
+      "text": "대지면적 문서 내 불일치: p2 'Ⅰ. 대상 개요' 면적 28,888.8㎡(8,557.4평) vs 같은 쪽 '3. 현황(종전) 토지' 면적 28,288.8㎡(단가 3,810,000원/㎡, 탁상가액 107,780,328,000원). 어느 쪽이 맞는지 원본(토지대장·분양계약서) 확인 필요",
+      "quote": "면적(㎡) 28,888.8㎡ (8,557.4평) / 현황 토지 28,288.8 3,810,000 107,780,328,000",
+      "source_doc": "input/bucheon/im/(2026.05.19) 부천 물류센터 PF 준공조건부 탁상내역(나라감정).pdf",
+      "source_locator": {
+        "page": 2
+      }
+    },
+    {
+      "type": "other",
+      "building_id": "main",
+      "field": "gross_floor_area_m2",
+      "text": "탁상자문서 p2 면적(평) 33,320.31 (탁상금액 표)와 대상개요 연면적 33,187평이 다르게 적혀 있음 — 기재 그대로 메모",
+      "quote": "면적(평) 33,320.31 / 연면적 110,149.8㎡ (33,187평)",
+      "source_doc": "input/bucheon/im/(2026.05.19) 부천 물류센터 PF 준공조건부 탁상내역(나라감정).pdf",
+      "source_locator": {
+        "page": 2
+      }
+    },
+    {
+      "type": "other",
+      "building_id": "main",
+      "field": null,
+      "text": "용도지역 유통상업지역, 건폐율 59.99%, 용적률 180.65% (스키마 외 필드, 참고)",
+      "quote": "용도지역 유통상업지역 건폐율 59.99% 용적률 180.65%",
+      "source_doc": "input/bucheon/im/(2026.05.19) 부천 물류센터 PF 준공조건부 탁상내역(나라감정).pdf",
+      "source_locator": {
+        "page": 2
+      }
+    },
+    {
+      "type": "other",
+      "building_id": "main",
+      "field": null,
+      "text": "감정평가 탁상자문서(매도·차주 측 자료로 IM주장 등급). 개발 중 자산이라 준공 이력·설비 소유 언급 없음",
+      "quote": "준공조건부 물류센터 탁상금액",
+      "source_doc": "input/bucheon/im/(2026.05.19) 부천 물류센터 PF 준공조건부 탁상내역(나라감정).pdf",
+      "source_locator": {
+        "page": 2
+      }
+    }
+  ],
+  "missing": []
+}

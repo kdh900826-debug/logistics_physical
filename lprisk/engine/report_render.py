@@ -27,6 +27,8 @@ def _is_series(v) -> bool:
 
 def _fmt_fact(v) -> str:
     """판정 입력 표시. 층 시리즈는 '9F ≤8.35 (보 하단); 1F ≤8.55 (보 하단)'처럼 층마다(값 오름차순, 미확인 층은 끝)."""
+    if isinstance(v, list) and all(not isinstance(x, (list, dict)) for x in v):
+        return "[" + ", ".join(_fmt(x) for x in v) + "]"     # 층 목록 등 (예: floors_with_under_ramp)
     if not _is_series(v):
         return _fmt(v)
     known = sorted((x for x in v if x.get("value") is not None), key=lambda x: x["value"])
@@ -199,7 +201,8 @@ def render(asset_id: str) -> str:
             L.append(f"- **판정 보류 사유:** {n['hold_reason']} — 미확인 입력: "
                      + (", ".join(_slot_label(p) for p in n["missing_inputs"]) or "—"))
         facts = ", ".join(f"{k}={_fmt_fact(v)}" for k, v in n["facts"].items()
-                          if not isinstance(v, (list, dict)) or _is_series(v))
+                          if not isinstance(v, (list, dict)) or _is_series(v)
+                          or (isinstance(v, list) and all(not isinstance(x, (list, dict)) for x in v)))
         L.append(f"- **판정 입력:** {facts or '—'}")
         if n.get("thresholds"):
             L.append("- **적용 임계값:** " + "; ".join(

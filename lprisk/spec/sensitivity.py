@@ -16,6 +16,7 @@ def cand_to_value(c: dict, status: str, source_grade: str | None = None) -> dict
             "precision": c.get("precision"), "source_doc": c.get("source_doc"),
             "source_locator": c.get("locator") or {}, "method": c.get("method"),
             "confidence": c.get("confidence"), **({"basis": c["basis"]} if c.get("basis") else {}),
+            **({"note": c["note"]} if c.get("note") else {}),   # 판독 메모(판정 근거 설명) — G3·보고서까지 전달
             "source_grade": source_grade or ("IM주장" if c["origin"] == "im" else "확정"),
             "status": status}
 

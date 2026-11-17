@@ -50,7 +50,7 @@ def _decide(it: dict, d: dict) -> dict:
         c = cands[d["cand_id"]]
         v = cand_to_value(c, "확정", "확정")
         if c["origin"] == "im":
-            v["note"] = "G2에서 IM 값 채택"
+            v["note"] = "G2에서 IM 값 채택" + (f" — {c['note']}" if c.get("note") else "")
         return v
     if act == "claim":
         c = cands.get(d.get("cand_id") or "im:0")

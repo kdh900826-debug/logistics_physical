@@ -107,6 +107,9 @@ def _g3_evidence(out: Path, cards: list[dict]) -> dict:
     from ..schema import Slot, iter_slots
     p = out / "w2_05_confirmed_spec.json"
     confirmed = {s.key: vs for s, vs in iter_slots(load_json(p))} if p.exists() else {}
+    # 설명 이미지(도면 재확인 시 만든 주석 이미지): {slot: [{"img": "output/...png", "caption": "..."}]}
+    xp = out / "review_notes" / "evidence_extra.json"
+    extra = load_json(xp).get("slots", {}) if xp.exists() else {}
     ev = {}
     for r in cards:
         rows, seen = [], set()
@@ -126,7 +129,7 @@ def _g3_evidence(out: Path, cards: list[dict]) -> dict:
                 v = vals[0] if vals else None
                 loc = (v or {}).get("source_locator") or {}
                 rows.append({"slot": key, "label": Slot.from_key(key).label(), "v": v, "loc": loc,
-                             "crop": loc.get("crop"), "missing": v is None})
+                             "crop": loc.get("crop"), "missing": v is None, "extra": extra.get(key) or []})
         ev[f"{r['rule_id']}@{r.get('building_id') or ''}"] = rows
     return ev
 

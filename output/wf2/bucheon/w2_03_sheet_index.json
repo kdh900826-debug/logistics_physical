@@ -1,0 +1,274 @@
+{
+  "asset_id": "bucheon",
+  "created_at": "2026-11-17T08:08:17+09:00",
+  "sheets": [
+    {
+      "sheet_id": "부천복합물류센터 단면도_All_p001",
+      "file": "input/bucheon/drawings/부천복합물류센터 단면도_All.pdf",
+      "page": 1,
+      "page_size_pt": [
+        1190.5,
+        841.9
+      ],
+      "text_hint": "",
+      "thumb": "output/wf2/bucheon/thumbs/부천복합물류센터 단면도_All_p001.png",
+      "titleblock": "output/wf2/bucheon/thumbs/부천복합물류센터 단면도_All_p001_titleblock.png",
+      "drawing_type": "단면도",
+      "sheet_no": "A-400-021",
+      "title": "단면도-1 (종단면도-1~4)",
+      "building_id": "main",
+      "floors": [
+        "B2",
+        "B1",
+        "1F",
+        "2F",
+        "3F",
+        "4F",
+        "5F",
+        "6F",
+        "RF"
+      ],
+      "readable": true,
+      "note": "한 쪽에 종단면도 4개(1~4) 수록. 표제란 도면명 '단면도-1'. 층 레벨(지하2층~지붕) 모두 표기"
+    },
+    {
+      "sheet_id": "부천복합물류센터 단면도_All_p002",
+      "file": "input/bucheon/drawings/부천복합물류센터 단면도_All.pdf",
+      "page": 2,
+      "page_size_pt": [
+        1190.5,
+        841.9
+      ],
+      "text_hint": "",
+      "thumb": "output/wf2/bucheon/thumbs/부천복합물류센터 단면도_All_p002.png",
+      "titleblock": "output/wf2/bucheon/thumbs/부천복합물류센터 단면도_All_p002_titleblock.png",
+      "drawing_type": "단면도",
+      "sheet_no": "A-400-021",
+      "title": "단면도-2 (종단면도-5)",
+      "building_id": "main",
+      "floors": [
+        "B2",
+        "B1",
+        "1F",
+        "2F",
+        "3F",
+        "4F",
+        "5F",
+        "6F",
+        "RF"
+      ],
+      "readable": true,
+      "note": "종단면도-5 1개만 수록, 나머지 칸 비어 있음. 도면번호는 p1과 동일(A-400-021)"
+    },
+    {
+      "sheet_id": "부천복합물류센터 단면도_All_p003",
+      "file": "input/bucheon/drawings/부천복합물류센터 단면도_All.pdf",
+      "page": 3,
+      "page_size_pt": [
+        1190.5,
+        841.9
+      ],
+      "text_hint": "",
+      "thumb": "output/wf2/bucheon/thumbs/부천복합물류센터 단면도_All_p003.png",
+      "titleblock": "output/wf2/bucheon/thumbs/부천복합물류센터 단면도_All_p003_titleblock.png",
+      "drawing_type": "단면도",
+      "sheet_no": "A-400-022",
+      "title": "단면도-3 (횡단면도-1,2)",
+      "building_id": "main",
+      "floors": [
+        "B2",
+        "B1",
+        "1F",
+        "2F",
+        "3F",
+        "4F",
+        "5F",
+        "6F",
+        "RF"
+      ],
+      "readable": true,
+      "note": "횡단면도 2개 수록"
+    },
+    {
+      "sheet_id": "부천복합물류센터 단면도_All_p004",
+      "file": "input/bucheon/drawings/부천복합물류센터 단면도_All.pdf",
+      "page": 4,
+      "page_size_pt": [
+        1190.5,
+        841.9
+      ],
+      "text_hint": "",
+      "thumb": "output/wf2/bucheon/thumbs/부천복합물류센터 단면도_All_p004.png",
+      "titleblock": "output/wf2/bucheon/thumbs/부천복합물류센터 단면도_All_p004_titleblock.png",
+      "drawing_type": "단면도",
+      "sheet_no": "A-400-022",
+      "title": "단면도-4 (횡단면도-3,4)",
+      "building_id": "main",
+      "floors": [
+        "B2",
+        "B1",
+        "1F",
+        "2F",
+        "3F",
+        "4F",
+        "5F",
+        "6F",
+        "RF"
+      ],
+      "readable": true,
+      "note": "횡단면도 2개 수록. 도면번호는 p3과 동일(A-400-022)"
+    },
+    {
+      "sheet_id": "부천복합물류센터 배치도_All_p001",
+      "file": "input/bucheon/drawings/부천복합물류센터 배치도_All.pdf",
+      "page": 1,
+      "page_size_pt": [
+        1190.5,
+        841.9
+      ],
+      "text_hint": "",
+      "thumb": "output/wf2/bucheon/thumbs/부천복합물류센터 배치도_All_p001.png",
+      "titleblock": "output/wf2/bucheon/thumbs/부천복합물류센터 배치도_All_p001_titleblock.png",
+      "drawing_type": "배치도",
+      "sheet_no": "A-100-005",
+      "title": "지상1층 배치도",
+      "building_id": "main",
+      "floors": [
+        "1F"
+      ],
+      "readable": true,
+      "note": "지상1층 기준 배치도(대지 경계·램프·진출입구·인접 시설 포함)"
+    },
+    {
+      "sheet_id": "부천복합물류센터 배치도_All_p002",
+      "file": "input/bucheon/drawings/부천복합물류센터 배치도_All.pdf",
+      "page": 2,
+      "page_size_pt": [
+        1190.5,
+        841.9
+      ],
+      "text_hint": "",
+      "thumb": "output/wf2/bucheon/thumbs/부천복합물류센터 배치도_All_p002.png",
+      "titleblock": "output/wf2/bucheon/thumbs/부천복합물류센터 배치도_All_p002_titleblock.png",
+      "drawing_type": "배치도",
+      "sheet_no": "A-100-006",
+      "title": "배치도 (옥상 기준)",
+      "building_id": "main",
+      "floors": [
+        "RF"
+      ],
+      "readable": true,
+      "note": "지붕층 기준 배치도(옥상주차장·지붕 레벨 표기)"
+    },
+    {
+      "sheet_id": "부천복합물류센터 평면도_All_p001",
+      "file": "input/bucheon/drawings/부천복합물류센터 평면도_All.pdf",
+      "page": 1,
+      "page_size_pt": [
+        1190.5,
+        841.9
+      ],
+      "text_hint": "",
+      "thumb": "output/wf2/bucheon/thumbs/부천복합물류센터 평면도_All_p001.png",
+      "titleblock": "output/wf2/bucheon/thumbs/부천복합물류센터 평면도_All_p001_titleblock.png",
+      "drawing_type": "평면도",
+      "sheet_no": "A-400-001",
+      "title": "평면도-1 (지하2층·지하1층 평면도)",
+      "building_id": "main",
+      "floors": [
+        "B2",
+        "B1"
+      ],
+      "readable": true,
+      "note": "한 쪽에 2개 층(위 B2, 아래 B1) 수록"
+    },
+    {
+      "sheet_id": "부천복합물류센터 평면도_All_p002",
+      "file": "input/bucheon/drawings/부천복합물류센터 평면도_All.pdf",
+      "page": 2,
+      "page_size_pt": [
+        1190.5,
+        841.9
+      ],
+      "text_hint": "",
+      "thumb": "output/wf2/bucheon/thumbs/부천복합물류센터 평면도_All_p002.png",
+      "titleblock": "output/wf2/bucheon/thumbs/부천복합물류센터 평면도_All_p002_titleblock.png",
+      "drawing_type": "평면도",
+      "sheet_no": "A-400-002",
+      "title": "평면도-2 (지상1층·지상2층 평면도)",
+      "building_id": "main",
+      "floors": [
+        "1F",
+        "2F"
+      ],
+      "readable": true,
+      "note": "한 쪽에 2개 층(위 1F, 아래 2F) 수록"
+    },
+    {
+      "sheet_id": "부천복합물류센터 평면도_All_p003",
+      "file": "input/bucheon/drawings/부천복합물류센터 평면도_All.pdf",
+      "page": 3,
+      "page_size_pt": [
+        1190.5,
+        841.9
+      ],
+      "text_hint": "",
+      "thumb": "output/wf2/bucheon/thumbs/부천복합물류센터 평면도_All_p003.png",
+      "titleblock": "output/wf2/bucheon/thumbs/부천복합물류센터 평면도_All_p003_titleblock.png",
+      "drawing_type": "평면도",
+      "sheet_no": "A-400-003",
+      "title": "평면도-3 (지상3층·지상4층 평면도)",
+      "building_id": "main",
+      "floors": [
+        "3F",
+        "4F"
+      ],
+      "readable": true,
+      "note": "한 쪽에 2개 층(위 3F, 아래 4F) 수록"
+    },
+    {
+      "sheet_id": "부천복합물류센터 평면도_All_p004",
+      "file": "input/bucheon/drawings/부천복합물류센터 평면도_All.pdf",
+      "page": 4,
+      "page_size_pt": [
+        1190.5,
+        841.9
+      ],
+      "text_hint": "",
+      "thumb": "output/wf2/bucheon/thumbs/부천복합물류센터 평면도_All_p004.png",
+      "titleblock": "output/wf2/bucheon/thumbs/부천복합물류센터 평면도_All_p004_titleblock.png",
+      "drawing_type": "평면도",
+      "sheet_no": "A-400-004",
+      "title": "평면도-4 (지상5층·지상6층 평면도)",
+      "building_id": "main",
+      "floors": [
+        "5F",
+        "6F"
+      ],
+      "readable": true,
+      "note": "한 쪽에 2개 층(위 5F, 아래 6F) 수록"
+    },
+    {
+      "sheet_id": "부천복합물류센터 평면도_All_p005",
+      "file": "input/bucheon/drawings/부천복합물류센터 평면도_All.pdf",
+      "page": 5,
+      "page_size_pt": [
+        1190.5,
+        841.9
+      ],
+      "text_hint": "",
+      "thumb": "output/wf2/bucheon/thumbs/부천복합물류센터 평면도_All_p005.png",
+      "titleblock": "output/wf2/bucheon/thumbs/부천복합물류센터 평면도_All_p005_titleblock.png",
+      "drawing_type": "평면도",
+      "sheet_no": "A-400-005",
+      "title": "평면도-5 (지붕1·지붕2 평면도)",
+      "building_id": "main",
+      "floors": [
+        "RF1",
+        "RF2"
+      ],
+      "readable": true,
+      "note": "한 쪽에 2개 층(위 지붕1 EL+52.60, 아래 지붕2) 수록. 층 라벨은 RF1·RF2로 표기"
+    }
+  ]
+}
