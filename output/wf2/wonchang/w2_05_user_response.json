@@ -1,0 +1,299 @@
+{
+  "decisions": {
+    "floor|main|1F|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|3F|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|4F|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|5F|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|6F|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|7F|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|8F|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|9F|clear_height_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|9F|temp": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "asset|-|-|access_road_width_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "asset|-|-|truck_yard_depth_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|cold_area_m2": {
+      "action": "claim",
+      "cand_id": "im:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|cold_insulation_material": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|cold_ratio_pct": {
+      "action": "claim",
+      "cand_id": "im:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|column_span_y_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|dock_count": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|dock_leveler_count": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|fire_compartment_max_m2": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|freight_elevator_count": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|ramp_form": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|ramp_open_section": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|ramp_snow_melting": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|ramp_width_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|sprinkler_type": {
+      "action": "claim",
+      "cand_id": "im:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|structure_type": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|terrain_multi_level_access": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|truck_route_clearance_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|1F|dock_route_column_conflict": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|1F|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|1F|yard_depth_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|3F|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|3F|yard_depth_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|4F|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|4F|yard_depth_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|5F|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|5F|yard_depth_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|6F|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|6F|yard_depth_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|7F|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|7F|yard_depth_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|8F|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|8F|yard_depth_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|9F|yard_deck_over_warehouse": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|9F|yard_depth_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|B1|use": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|completion_year": {
+      "action": "claim",
+      "cand_id": "im:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|ramp_type": {
+      "action": "cand",
+      "cand_id": "hinted:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|turning_radius_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|wall_panel_core": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|warehouse_depth_m": {
+      "action": "cand",
+      "cand_id": "hinted:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|1F|clear_height_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|3F|clear_height_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|4F|clear_height_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|5F|clear_height_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|6F|clear_height_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|7F|clear_height_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "floor|main|8F|clear_height_m": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    },
+    "building|main|-|cold_insulation_thickness_mm": {
+      "action": "cand",
+      "cand_id": "drawing:0",
+      "reason": "채택 순서: 도면(힌트 재판독) > 도면 > IM — 채팅 지시(2026-12-02 재판정 G2)"
+    }
+  },
+  "overrides": {},
+  "claims": {},
+  "bulk": null,
+  "submitted_at": "2026-12-02T00:00:00+09:00",
+  "note": "채팅 지시 '도면 > im 기준으로 g2 채택 확정' — 리뷰 서버 화면 대신 채팅으로 제출"
+}

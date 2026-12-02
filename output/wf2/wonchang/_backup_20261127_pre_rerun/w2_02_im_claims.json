@@ -1,0 +1,1911 @@
+{
+  "asset_id": "wonchang",
+  "record_type": "im_claims",
+  "created_at": "2026-10-16T13:14:26+09:00",
+  "asset": {
+    "site_area_m2": [
+      {
+        "value": 27351.0,
+        "unit": "m2",
+        "raw_text": "대지면적: 27,351㎡(8,274평)",
+        "precision": "exact",
+        "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+        "source_locator": {
+          "page": 6,
+          "table": 1,
+          "row": 4
+        },
+        "method": "im_text",
+        "source_grade": "IM주장",
+        "status": null,
+        "conflict": true,
+        "note": "p13·p42도 8,274평. p46 거래사례표 본건 토지면적은 8,263평으로 상이",
+        "state": "상태 무관(구조·건축개요)",
+        "confidence": "medium",
+        "raw_value": 27351,
+        "raw_unit": "㎡",
+        "flags": []
+      },
+      {
+        "value": 27315.7015,
+        "unit": "m2",
+        "raw_text": "토지면적(평) 8,263 (본건 원창동393-53)",
+        "precision": "exact",
+        "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+        "source_locator": {
+          "page": 46
+        },
+        "method": "im_text",
+        "source_grade": "IM주장",
+        "status": null,
+        "conflict": true,
+        "note": "p46 서부권역 거래사례표 본건 열. p6·p13·p42는 8,274평(27,351㎡)",
+        "state": "상태 무관(구조·건축개요)",
+        "confidence": "medium",
+        "raw_value": 8263,
+        "raw_unit": "평",
+        "flags": []
+      }
+    ]
+  },
+  "buildings": [
+    {
+      "building_id": "main",
+      "label": "주건축물 (물류센터)",
+      "phase": "원준공",
+      "fields": {
+        "completion_year": [
+          {
+            "value": 2023,
+            "unit": "year",
+            "raw_text": "준공일 2023년11월 (본프로젝트)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 42,
+              "table": 1,
+              "row": 5
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": true,
+            "note": "p42 인근자산 비교표 본프로젝트 열 준공일 2023년11월. p46 거래사례표 본건 준공년도 2023 동일",
+            "state": "상태 무관(구조·건축개요)",
+            "confidence": "medium",
+            "raw_value": 2023,
+            "raw_unit": "year",
+            "flags": []
+          },
+          {
+            "value": 2027,
+            "unit": "year",
+            "raw_text": "준공년도 2027 (컨버전)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 44
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": true,
+            "note": "p44 임대료 현황표 본건 '2027 (컨버전)' — 컨버전 완료 예정 연도 표기이며 원 사용승인 연도가 아님. 원 준공(2023)과 구분",
+            "state": "전환후(상온, To-be)",
+            "confidence": "medium",
+            "raw_value": 2027,
+            "raw_unit": "year",
+            "flags": []
+          }
+        ],
+        "gross_floor_area_m2": [
+          {
+            "value": 111934.0,
+            "unit": "m2",
+            "raw_text": "연면적: 111,934㎡(33,860평) (경비실25.18㎡별도)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 6,
+              "table": 1,
+              "row": 4
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": true,
+            "note": "p13(연면적 111,934㎡ (33,860평) 경비실25.18㎡별도)·p14(경비실8평별도) 동일 기재",
+            "state": "상태 무관(구조·건축개요)",
+            "confidence": "medium",
+            "raw_value": 111934,
+            "raw_unit": "㎡",
+            "flags": []
+          },
+          {
+            "value": 111959.24,
+            "unit": "m2",
+            "raw_text": "연면적 111,959.24㎡ / 33,867.67py",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 35,
+              "table": 2,
+              "row": 3
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": true,
+            "note": "p35 본건 건축개요. 경비실 포함 여부는 IM에 명시 없음",
+            "state": "상태 무관(구조·건축개요)",
+            "confidence": "medium",
+            "raw_value": 111959.24,
+            "raw_unit": "㎡",
+            "flags": []
+          },
+          {
+            "value": 111960.3264,
+            "unit": "m2",
+            "raw_text": "합계 33,868 (층별면적표, 단위: 평)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 14,
+              "table": 1,
+              "row": 13
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": true,
+            "note": "p14·p15 층별면적표 합계, p42·p44·p46 연면적(평) 33,868 동일. p6 33,860평과 상이",
+            "state": "상태 무관(구조·건축개요)",
+            "confidence": "medium",
+            "raw_value": 33868,
+            "raw_unit": "평",
+            "flags": []
+          }
+        ],
+        "floors_above": [
+          {
+            "value": 10,
+            "unit": "floor",
+            "raw_text": "지하1층~지상10층(창고시설8개층: 1층및3~9층)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 6,
+              "table": 1,
+              "row": 5
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": false,
+            "note": "p13·p35 지하1층~지상10층 동일",
+            "state": "상태 무관(구조·건축개요)",
+            "confidence": "medium",
+            "raw_value": 10,
+            "raw_unit": "층",
+            "flags": []
+          }
+        ],
+        "floors_below": [
+          {
+            "value": 1,
+            "unit": "floor",
+            "raw_text": "지하1층~지상10층(창고시설8개층: 1층및3~9층)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 6,
+              "table": 1,
+              "row": 5
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": false,
+            "note": null,
+            "state": "상태 무관(구조·건축개요)",
+            "confidence": "medium",
+            "raw_value": 1,
+            "raw_unit": "층",
+            "flags": []
+          }
+        ],
+        "cold_area_m2": [
+          {
+            "value": 37894.2135,
+            "unit": "m2",
+            "raw_text": "저온창고(Storage) 합계 11,463",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 14,
+              "table": 1,
+              "row": 13
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": false,
+            "note": "p14 As-is 층별면적표 '저온창고(Storage)' 열 합계(단위: 평). 같은 표 '작업장(Chamber)' 합계 3,217평은 별도 열. p6·p14·p29의 저온 임대면적 65,858㎡(19,922평)은 임대면적 기준으로 정의가 달라 이 필드에 넣지 않음. 전환 후(p15)는 상온창고 17,361평",
+            "state": "현재(저온, As-is)",
+            "confidence": "medium",
+            "raw_value": 11463,
+            "raw_unit": "평",
+            "flags": []
+          }
+        ],
+        "cold_ratio_pct": [
+          {
+            "value": 100.0,
+            "unit": "pct",
+            "raw_text": "100% 저온물류센터→ 100% 상온물류센터로전환예정",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 6,
+              "table": 1,
+              "row": 6
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": false,
+            "note": "'100% 저온'은 현재(As-is) 상태. 같은 문장이 전환 후 100% 상온을 예고(서술형 주장 참조)",
+            "state": "현재(저온, As-is)",
+            "confidence": "medium",
+            "raw_value": 100,
+            "raw_unit": "%",
+            "flags": []
+          }
+        ],
+        "column_span_x_m": [
+          {
+            "value": 11.0,
+            "unit": "m",
+            "raw_text": "정면도 그리드 치수 11,000 (X6~X18, 합계 132,000)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 53
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": false,
+            "note": "부록 정면도(스캔 이미지) X6~X18 구간 11,000×12스팬=132,000 표기, 배면도 p54 동일. 장변(X) 방향 그리드. 램프 구간은 16,500/11,750 표기. 단변(Y) 스팬은 IM에 표기 없음",
+            "state": "상태 무관(구조·건축개요)",
+            "confidence": "medium",
+            "raw_value": 11000,
+            "raw_unit": "mm",
+            "flags": []
+          }
+        ],
+        "warehouse_depth_m": [
+          {
+            "value": 53.0,
+            "unit": "m",
+            "raw_text": "높이/ 창고깊이 87m / 창고내부깊이약53m",
+            "precision": "approx",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 35,
+              "table": 2,
+              "row": 5
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": false,
+            "note": "p35 본건 건축개요. p42 비교표 폭x깊이(접안시설포함) '67 x 132m'는 접안시설 포함 값으로 정의가 달라 별도 기재(미채택)",
+            "state": "상태 무관(구조·건축개요)",
+            "confidence": "medium",
+            "raw_value": 53,
+            "raw_unit": "m",
+            "precision_halfwidth": 0.5,
+            "flags": []
+          }
+        ],
+        "ramp_type": [
+          {
+            "value": "단방향",
+            "unit": null,
+            "raw_text": "램프유형 1방향램프",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 42,
+              "table": 1,
+              "row": 7
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": false,
+            "note": "p42 비교표 본프로젝트 열 '1방향램프' → enum 단방향 매핑. 비교표 열 정렬이 일부 어긋난 표라 본프로젝트(첫 열)로 읽음",
+            "state": "상태 무관(구조·건축개요)",
+            "confidence": "medium",
+            "flags": []
+          }
+        ],
+        "wall_panel_core": [
+          {
+            "value": "글라스울",
+            "unit": null,
+            "raw_text": "THK50 글라스울패널 지정색A (정면도 주기)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 53
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": false,
+            "note": "부록 정면도(스캔 이미지, 저해상도) 입면 마감 패널 주기: THK50 글라스울패널 지정색A/B(유광)/B(무광). 외벽 마감 패널 주기이며 저온 내부 단열재 기재는 아님",
+            "state": "현재(저온, As-is)",
+            "confidence": "medium",
+            "flags": []
+          },
+          {
+            "value": "글라스울",
+            "unit": null,
+            "raw_text": "THK60 글라스울패널 지정색B(유광) (배면도 주기)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 54
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": false,
+            "note": "부록 배면도(스캔 이미지) 주기 THK60 글라스울패널 지정색B(유광). 정면도(THK50)와 두께 표기만 상이, 심재는 동일",
+            "state": "현재(저온, As-is)",
+            "confidence": "medium",
+            "flags": []
+          }
+        ],
+        "sprinkler_type": [
+          {
+            "value": "준비작동식",
+            "unit": null,
+            "raw_text": "준비작동식스프링클러, 분당80L/ 20분이상방수성능",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 36
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": false,
+            "note": "p36 화재관련시설. 유수검지장치별 In-Rack용 분기배관·밸브 설치, '실제 파렛트랙·메자닌 설치계획에 맞춰 In-Rack 스프링클러 추가'(미설치 상태의 추가 계획). p32 컨버전 공사범위에도 '스프링클러및소방설비설치' 포함 — 현재 설비 서술인지 전환 후 계획인지 IM이 구분하지 않음",
+            "state": "미명시(현재/전환후 구분 기재 없음)",
+            "confidence": "medium",
+            "flags": []
+          }
+        ]
+      },
+      "floors": [
+        {
+          "floor": "B1",
+          "fields": {
+            "area_m2": [
+              {
+                "value": 1378.5123,
+                "unit": "m2",
+                "raw_text": "B1 합계 417 (층별면적표, 단위: 평)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 12
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14(As-is)·p15(To-be) 면적표 '합계' 열(창고·작업장·사무실·기전실·하역장·차로·램프 합). 두 표의 층별 합계 동일. 임대면적(p29)과는 다른 값",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "raw_value": 417,
+                "raw_unit": "평",
+                "flags": []
+              }
+            ]
+          }
+        },
+        {
+          "floor": "1F",
+          "fields": {
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지하1층~지상10층(창고시설8개층: 1층및3~9층)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "table": 1,
+                  "row": 5
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "IM p6 창고시설 8개층 기재(1층 및 3~9층)",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(Storage) 1,433 (1F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 11
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p14 As-is 층별면적표 및 p29 '저온→ 상온' 유형. 전환 전 현재 상태. 두 후보는 시점 차이(현재 vs 전환후)이며 IM 내부 모순은 아님",
+                "state": "현재(저온, As-is)",
+                "confidence": "medium",
+                "flags": []
+              },
+              {
+                "value": "상온",
+                "unit": null,
+                "raw_text": "상온창고(Storage) 2,103 (1F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 15,
+                  "table": 1,
+                  "row": 11
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p15 To-be 층별면적표 및 p6·p29 '저온→ 상온' 전환 예정. 컨버전공사 완료(1단계 '27.02, 2단계 '27.07 예정) 이후 상태이며 미시공",
+                "state": "전환후(상온, To-be)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "전층자주식접안구조",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14·p42 '전층자주식접안구조'. 층 특정 없이 '전층'으로만 기재 — 면적표에 하역장(Berth) 면적이 있는 창고층(1F·3~9F)에만 기록, 2F·10F·B1F는 하역장 면적 '-'라 기록하지 않음. 마케팅 문구",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "area_m2": [
+              {
+                "value": 13319.0078,
+                "unit": "m2",
+                "raw_text": "1F 합계 4,029 (층별면적표, 단위: 평)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 11
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14(As-is)·p15(To-be) 면적표 '합계' 열(창고·작업장·사무실·기전실·하역장·차로·램프 합). 두 표의 층별 합계 동일. 임대면적(p29)과는 다른 값",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "raw_value": 4029,
+                "raw_unit": "평",
+                "flags": []
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 5.0,
+                "unit": "m",
+                "raw_text": "정면도 1F FL~2F FL 5,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 53
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "부록 정면도(스캔 이미지, 저해상도) 좌측 층간 치수열: ROOF~10F 5,500 / 10F~3F 구간 7개 10,000 / 3F~2F 5,000 / 2F~1F 5,000 / 1F~0.L 1,000, 전체 87,000. 해당 층 FL에서 바로 윗층 FL(10F는 ROOF FL)까지의 구간 치수를 층고로 전사. 유효층고 아님. 배면도 p54 동일 표기",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "low",
+                "raw_value": 5000,
+                "raw_unit": "mm",
+                "flags": []
+              }
+            ]
+          }
+        },
+        {
+          "floor": "2F",
+          "fields": {
+            "use": [
+              {
+                "value": "사무",
+                "unit": null,
+                "raw_text": "층 유형 사무실 (2F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 29,
+                  "table": 1,
+                  "row": 10
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p29 임대차현황표 유형 '사무실'. 면적표(p14·p15) 사무실·기전실등 구성",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "area_m2": [
+              {
+                "value": 2036.3636,
+                "unit": "m2",
+                "raw_text": "2F 합계 616 (층별면적표, 단위: 평)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 10
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14(As-is)·p15(To-be) 면적표 '합계' 열(창고·작업장·사무실·기전실·하역장·차로·램프 합). 두 표의 층별 합계 동일. 임대면적(p29)과는 다른 값",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "raw_value": 616,
+                "raw_unit": "평",
+                "flags": []
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 5.0,
+                "unit": "m",
+                "raw_text": "정면도 2F FL~3F FL 5,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 53
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "부록 정면도(스캔 이미지, 저해상도) 좌측 층간 치수열: ROOF~10F 5,500 / 10F~3F 구간 7개 10,000 / 3F~2F 5,000 / 2F~1F 5,000 / 1F~0.L 1,000, 전체 87,000. 해당 층 FL에서 바로 윗층 FL(10F는 ROOF FL)까지의 구간 치수를 층고로 전사. 유효층고 아님. 배면도 p54 동일 표기",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "low",
+                "raw_value": 5000,
+                "raw_unit": "mm",
+                "flags": []
+              }
+            ]
+          }
+        },
+        {
+          "floor": "3F",
+          "fields": {
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지하1층~지상10층(창고시설8개층: 1층및3~9층)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "table": 1,
+                  "row": 5
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "IM p6 창고시설 8개층 기재(1층 및 3~9층)",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(Storage) 1,433 (3F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 9
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p14 As-is 층별면적표 및 p29 '저온→ 상온' 유형. 전환 전 현재 상태. 두 후보는 시점 차이(현재 vs 전환후)이며 IM 내부 모순은 아님",
+                "state": "현재(저온, As-is)",
+                "confidence": "medium",
+                "flags": []
+              },
+              {
+                "value": "상온",
+                "unit": null,
+                "raw_text": "상온창고(Storage) 2,180 (3F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 15,
+                  "table": 1,
+                  "row": 9
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p15 To-be 층별면적표 및 p6·p29 '저온→ 상온' 전환 예정. 컨버전공사 완료(1단계 '27.02, 2단계 '27.07 예정) 이후 상태이며 미시공",
+                "state": "전환후(상온, To-be)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "전층자주식접안구조",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14·p42 '전층자주식접안구조'. 층 특정 없이 '전층'으로만 기재 — 면적표에 하역장(Berth) 면적이 있는 창고층(1F·3~9F)에만 기록, 2F·10F·B1F는 하역장 면적 '-'라 기록하지 않음. 마케팅 문구",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "area_m2": [
+              {
+                "value": 13315.702,
+                "unit": "m2",
+                "raw_text": "3F 합계 4,028 (층별면적표, 단위: 평)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 9
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14(As-is)·p15(To-be) 면적표 '합계' 열(창고·작업장·사무실·기전실·하역장·차로·램프 합). 두 표의 층별 합계 동일. 임대면적(p29)과는 다른 값",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "raw_value": 4028,
+                "raw_unit": "평",
+                "flags": []
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "정면도 3F FL~상층 FL 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 53
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "부록 정면도(스캔 이미지, 저해상도) 좌측 층간 치수열: ROOF~10F 5,500 / 10F~3F 구간 7개 10,000 / 3F~2F 5,000 / 2F~1F 5,000 / 1F~0.L 1,000, 전체 87,000. 해당 층 FL에서 바로 윗층 FL(10F는 ROOF FL)까지의 구간 치수를 층고로 전사. 유효층고 아님. 배면도 p54 동일 표기",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "low",
+                "raw_value": 10000,
+                "raw_unit": "mm",
+                "flags": []
+              }
+            ]
+          }
+        },
+        {
+          "floor": "4F",
+          "fields": {
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지하1층~지상10층(창고시설8개층: 1층및3~9층)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "table": 1,
+                  "row": 5
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "IM p6 창고시설 8개층 기재(1층 및 3~9층)",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(Storage) 1,433 (4F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 8
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p14 As-is 층별면적표 및 p29 '저온→ 상온' 유형. 전환 전 현재 상태. 두 후보는 시점 차이(현재 vs 전환후)이며 IM 내부 모순은 아님",
+                "state": "현재(저온, As-is)",
+                "confidence": "medium",
+                "flags": []
+              },
+              {
+                "value": "상온",
+                "unit": null,
+                "raw_text": "상온창고(Storage) 2,180 (4F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 15,
+                  "table": 1,
+                  "row": 8
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p15 To-be 층별면적표 및 p6·p29 '저온→ 상온' 전환 예정. 컨버전공사 완료(1단계 '27.02, 2단계 '27.07 예정) 이후 상태이며 미시공",
+                "state": "전환후(상온, To-be)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "전층자주식접안구조",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14·p42 '전층자주식접안구조'. 층 특정 없이 '전층'으로만 기재 — 면적표에 하역장(Berth) 면적이 있는 창고층(1F·3~9F)에만 기록, 2F·10F·B1F는 하역장 면적 '-'라 기록하지 않음. 마케팅 문구",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "area_m2": [
+              {
+                "value": 13315.702,
+                "unit": "m2",
+                "raw_text": "4F 합계 4,028 (층별면적표, 단위: 평)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 8
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14(As-is)·p15(To-be) 면적표 '합계' 열(창고·작업장·사무실·기전실·하역장·차로·램프 합). 두 표의 층별 합계 동일. 임대면적(p29)과는 다른 값",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "raw_value": 4028,
+                "raw_unit": "평",
+                "flags": []
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "정면도 4F FL~상층 FL 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 53
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "부록 정면도(스캔 이미지, 저해상도) 좌측 층간 치수열: ROOF~10F 5,500 / 10F~3F 구간 7개 10,000 / 3F~2F 5,000 / 2F~1F 5,000 / 1F~0.L 1,000, 전체 87,000. 해당 층 FL에서 바로 윗층 FL(10F는 ROOF FL)까지의 구간 치수를 층고로 전사. 유효층고 아님. 배면도 p54 동일 표기",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "low",
+                "raw_value": 10000,
+                "raw_unit": "mm",
+                "flags": []
+              }
+            ]
+          }
+        },
+        {
+          "floor": "5F",
+          "fields": {
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지하1층~지상10층(창고시설8개층: 1층및3~9층)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "table": 1,
+                  "row": 5
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "IM p6 창고시설 8개층 기재(1층 및 3~9층)",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(Storage) 1,433 (5F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 7
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p14 As-is 층별면적표 및 p29 '저온→ 상온' 유형. 전환 전 현재 상태. 두 후보는 시점 차이(현재 vs 전환후)이며 IM 내부 모순은 아님",
+                "state": "현재(저온, As-is)",
+                "confidence": "medium",
+                "flags": []
+              },
+              {
+                "value": "상온",
+                "unit": null,
+                "raw_text": "상온창고(Storage) 2,180 (5F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 15,
+                  "table": 1,
+                  "row": 7
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p15 To-be 층별면적표 및 p6·p29 '저온→ 상온' 전환 예정. 컨버전공사 완료(1단계 '27.02, 2단계 '27.07 예정) 이후 상태이며 미시공",
+                "state": "전환후(상온, To-be)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "전층자주식접안구조",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14·p42 '전층자주식접안구조'. 층 특정 없이 '전층'으로만 기재 — 면적표에 하역장(Berth) 면적이 있는 창고층(1F·3~9F)에만 기록, 2F·10F·B1F는 하역장 면적 '-'라 기록하지 않음. 마케팅 문구",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "area_m2": [
+              {
+                "value": 13315.702,
+                "unit": "m2",
+                "raw_text": "5F 합계 4,028 (층별면적표, 단위: 평)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 7
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14(As-is)·p15(To-be) 면적표 '합계' 열(창고·작업장·사무실·기전실·하역장·차로·램프 합). 두 표의 층별 합계 동일. 임대면적(p29)과는 다른 값",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "raw_value": 4028,
+                "raw_unit": "평",
+                "flags": []
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "정면도 5F FL~상층 FL 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 53
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "부록 정면도(스캔 이미지, 저해상도) 좌측 층간 치수열: ROOF~10F 5,500 / 10F~3F 구간 7개 10,000 / 3F~2F 5,000 / 2F~1F 5,000 / 1F~0.L 1,000, 전체 87,000. 해당 층 FL에서 바로 윗층 FL(10F는 ROOF FL)까지의 구간 치수를 층고로 전사. 유효층고 아님. 배면도 p54 동일 표기",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "low",
+                "raw_value": 10000,
+                "raw_unit": "mm",
+                "flags": []
+              }
+            ]
+          }
+        },
+        {
+          "floor": "6F",
+          "fields": {
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지하1층~지상10층(창고시설8개층: 1층및3~9층)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "table": 1,
+                  "row": 5
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "IM p6 창고시설 8개층 기재(1층 및 3~9층)",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(Storage) 1,433 (6F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 6
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p14 As-is 층별면적표 및 p29 '저온→ 상온' 유형. 전환 전 현재 상태. 두 후보는 시점 차이(현재 vs 전환후)이며 IM 내부 모순은 아님",
+                "state": "현재(저온, As-is)",
+                "confidence": "medium",
+                "flags": []
+              },
+              {
+                "value": "상온",
+                "unit": null,
+                "raw_text": "상온창고(Storage) 2,180 (6F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 15,
+                  "table": 1,
+                  "row": 6
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p15 To-be 층별면적표 및 p6·p29 '저온→ 상온' 전환 예정. 컨버전공사 완료(1단계 '27.02, 2단계 '27.07 예정) 이후 상태이며 미시공",
+                "state": "전환후(상온, To-be)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "전층자주식접안구조",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14·p42 '전층자주식접안구조'. 층 특정 없이 '전층'으로만 기재 — 면적표에 하역장(Berth) 면적이 있는 창고층(1F·3~9F)에만 기록, 2F·10F·B1F는 하역장 면적 '-'라 기록하지 않음. 마케팅 문구",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "area_m2": [
+              {
+                "value": 13315.702,
+                "unit": "m2",
+                "raw_text": "6F 합계 4,028 (층별면적표, 단위: 평)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 6
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14(As-is)·p15(To-be) 면적표 '합계' 열(창고·작업장·사무실·기전실·하역장·차로·램프 합). 두 표의 층별 합계 동일. 임대면적(p29)과는 다른 값",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "raw_value": 4028,
+                "raw_unit": "평",
+                "flags": []
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "정면도 6F FL~상층 FL 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 53
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "부록 정면도(스캔 이미지, 저해상도) 좌측 층간 치수열: ROOF~10F 5,500 / 10F~3F 구간 7개 10,000 / 3F~2F 5,000 / 2F~1F 5,000 / 1F~0.L 1,000, 전체 87,000. 해당 층 FL에서 바로 윗층 FL(10F는 ROOF FL)까지의 구간 치수를 층고로 전사. 유효층고 아님. 배면도 p54 동일 표기",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "low",
+                "raw_value": 10000,
+                "raw_unit": "mm",
+                "flags": []
+              }
+            ]
+          }
+        },
+        {
+          "floor": "7F",
+          "fields": {
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지하1층~지상10층(창고시설8개층: 1층및3~9층)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "table": 1,
+                  "row": 5
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "IM p6 창고시설 8개층 기재(1층 및 3~9층)",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(Storage) 1,433 (7F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 5
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p14 As-is 층별면적표 및 p29 '저온→ 상온' 유형. 전환 전 현재 상태. 두 후보는 시점 차이(현재 vs 전환후)이며 IM 내부 모순은 아님",
+                "state": "현재(저온, As-is)",
+                "confidence": "medium",
+                "flags": []
+              },
+              {
+                "value": "상온",
+                "unit": null,
+                "raw_text": "상온창고(Storage) 2,180 (7F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 15,
+                  "table": 1,
+                  "row": 5
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p15 To-be 층별면적표 및 p6·p29 '저온→ 상온' 전환 예정. 컨버전공사 완료(1단계 '27.02, 2단계 '27.07 예정) 이후 상태이며 미시공",
+                "state": "전환후(상온, To-be)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "전층자주식접안구조",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14·p42 '전층자주식접안구조'. 층 특정 없이 '전층'으로만 기재 — 면적표에 하역장(Berth) 면적이 있는 창고층(1F·3~9F)에만 기록, 2F·10F·B1F는 하역장 면적 '-'라 기록하지 않음. 마케팅 문구",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "area_m2": [
+              {
+                "value": 13315.702,
+                "unit": "m2",
+                "raw_text": "7F 합계 4,028 (층별면적표, 단위: 평)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 5
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14(As-is)·p15(To-be) 면적표 '합계' 열(창고·작업장·사무실·기전실·하역장·차로·램프 합). 두 표의 층별 합계 동일. 임대면적(p29)과는 다른 값",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "raw_value": 4028,
+                "raw_unit": "평",
+                "flags": []
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "정면도 7F FL~상층 FL 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 53
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "부록 정면도(스캔 이미지, 저해상도) 좌측 층간 치수열: ROOF~10F 5,500 / 10F~3F 구간 7개 10,000 / 3F~2F 5,000 / 2F~1F 5,000 / 1F~0.L 1,000, 전체 87,000. 해당 층 FL에서 바로 윗층 FL(10F는 ROOF FL)까지의 구간 치수를 층고로 전사. 유효층고 아님. 배면도 p54 동일 표기",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "low",
+                "raw_value": 10000,
+                "raw_unit": "mm",
+                "flags": []
+              }
+            ]
+          }
+        },
+        {
+          "floor": "8F",
+          "fields": {
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지하1층~지상10층(창고시설8개층: 1층및3~9층)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "table": 1,
+                  "row": 5
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "IM p6 창고시설 8개층 기재(1층 및 3~9층)",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(Storage) 1,433 (8F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 4
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p14 As-is 층별면적표 및 p29 '저온→ 상온' 유형. 전환 전 현재 상태. 두 후보는 시점 차이(현재 vs 전환후)이며 IM 내부 모순은 아님",
+                "state": "현재(저온, As-is)",
+                "confidence": "medium",
+                "flags": []
+              },
+              {
+                "value": "상온",
+                "unit": null,
+                "raw_text": "상온창고(Storage) 2,180 (8F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 15,
+                  "table": 1,
+                  "row": 4
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p15 To-be 층별면적표 및 p6·p29 '저온→ 상온' 전환 예정. 컨버전공사 완료(1단계 '27.02, 2단계 '27.07 예정) 이후 상태이며 미시공",
+                "state": "전환후(상온, To-be)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "전층자주식접안구조",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14·p42 '전층자주식접안구조'. 층 특정 없이 '전층'으로만 기재 — 면적표에 하역장(Berth) 면적이 있는 창고층(1F·3~9F)에만 기록, 2F·10F·B1F는 하역장 면적 '-'라 기록하지 않음. 마케팅 문구",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "area_m2": [
+              {
+                "value": 13315.702,
+                "unit": "m2",
+                "raw_text": "8F 합계 4,028 (층별면적표, 단위: 평)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 4
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14(As-is)·p15(To-be) 면적표 '합계' 열(창고·작업장·사무실·기전실·하역장·차로·램프 합). 두 표의 층별 합계 동일. 임대면적(p29)과는 다른 값",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "raw_value": 4028,
+                "raw_unit": "평",
+                "flags": []
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "정면도 8F FL~상층 FL 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 53
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "부록 정면도(스캔 이미지, 저해상도) 좌측 층간 치수열: ROOF~10F 5,500 / 10F~3F 구간 7개 10,000 / 3F~2F 5,000 / 2F~1F 5,000 / 1F~0.L 1,000, 전체 87,000. 해당 층 FL에서 바로 윗층 FL(10F는 ROOF FL)까지의 구간 치수를 층고로 전사. 유효층고 아님. 배면도 p54 동일 표기",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "low",
+                "raw_value": 10000,
+                "raw_unit": "mm",
+                "flags": []
+              }
+            ]
+          }
+        },
+        {
+          "floor": "9F",
+          "fields": {
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지하1층~지상10층(창고시설8개층: 1층및3~9층)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "table": 1,
+                  "row": 5
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "IM p6 창고시설 8개층 기재(1층 및 3~9층)",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(Storage) 1,433 (9F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 3
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p14 As-is 층별면적표 및 p29 '저온→ 상온' 유형. 전환 전 현재 상태. 두 후보는 시점 차이(현재 vs 전환후)이며 IM 내부 모순은 아님",
+                "state": "현재(저온, As-is)",
+                "confidence": "medium",
+                "flags": []
+              },
+              {
+                "value": "상온",
+                "unit": null,
+                "raw_text": "상온창고(Storage) 2,180 (9F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 15,
+                  "table": 1,
+                  "row": 3
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": true,
+                "note": "p15 To-be 층별면적표 및 p6·p29 '저온→ 상온' 전환 예정. 컨버전공사 완료(1단계 '27.02, 2단계 '27.07 예정) 이후 상태이며 미시공",
+                "state": "전환후(상온, To-be)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "전층자주식접안구조",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14·p42 '전층자주식접안구조'. 층 특정 없이 '전층'으로만 기재 — 면적표에 하역장(Berth) 면적이 있는 창고층(1F·3~9F)에만 기록, 2F·10F·B1F는 하역장 면적 '-'라 기록하지 않음. 마케팅 문구",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "area_m2": [
+              {
+                "value": 13315.702,
+                "unit": "m2",
+                "raw_text": "9F 합계 4,028 (층별면적표, 단위: 평)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 3
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14(As-is)·p15(To-be) 면적표 '합계' 열(창고·작업장·사무실·기전실·하역장·차로·램프 합). 두 표의 층별 합계 동일. 임대면적(p29)과는 다른 값",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "raw_value": 4028,
+                "raw_unit": "평",
+                "flags": []
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "정면도 9F FL~상층 FL 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 53
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "부록 정면도(스캔 이미지, 저해상도) 좌측 층간 치수열: ROOF~10F 5,500 / 10F~3F 구간 7개 10,000 / 3F~2F 5,000 / 2F~1F 5,000 / 1F~0.L 1,000, 전체 87,000. 해당 층 FL에서 바로 윗층 FL(10F는 ROOF FL)까지의 구간 치수를 층고로 전사. 유효층고 아님. 배면도 p54 동일 표기",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "low",
+                "raw_value": 10000,
+                "raw_unit": "mm",
+                "flags": []
+              }
+            ]
+          }
+        },
+        {
+          "floor": "10F",
+          "fields": {
+            "use": [
+              {
+                "value": "사무",
+                "unit": null,
+                "raw_text": "층 유형 사무실 (10F)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 29,
+                  "table": 1,
+                  "row": 2
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p29 임대차현황표 유형 '사무실'. 면적표(p14·p15) 사무실·기전실등 구성",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "flags": []
+              }
+            ],
+            "area_m2": [
+              {
+                "value": 1983.471,
+                "unit": "m2",
+                "raw_text": "10F 합계 600 (층별면적표, 단위: 평)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 14,
+                  "table": 1,
+                  "row": 2
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "p14(As-is)·p15(To-be) 면적표 '합계' 열(창고·작업장·사무실·기전실·하역장·차로·램프 합). 두 표의 층별 합계 동일. 임대면적(p29)과는 다른 값",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "medium",
+                "raw_value": 600,
+                "raw_unit": "평",
+                "flags": []
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 5.5,
+                "unit": "m",
+                "raw_text": "정면도 10F FL~ROOF FL 5,500",
+                "precision": "exact",
+                "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+                "source_locator": {
+                  "page": 53
+                },
+                "method": "im_text",
+                "source_grade": "IM주장",
+                "status": null,
+                "conflict": false,
+                "note": "부록 정면도(스캔 이미지, 저해상도) 좌측 층간 치수열: ROOF~10F 5,500 / 10F~3F 구간 7개 10,000 / 3F~2F 5,000 / 2F~1F 5,000 / 1F~0.L 1,000, 전체 87,000. 해당 층 FL에서 바로 윗층 FL(10F는 ROOF FL)까지의 구간 치수를 층고로 전사. 유효층고 아님. 배면도 p54 동일 표기",
+                "state": "상태 무관(구조·건축개요)",
+                "confidence": "low",
+                "raw_value": 5500,
+                "raw_unit": "mm",
+                "flags": []
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "building_id": "guard",
+      "label": "부속건축물 (경비동)",
+      "phase": "원준공",
+      "fields": {
+        "gross_floor_area_m2": [
+          {
+            "value": 25.18,
+            "unit": "m2",
+            "raw_text": "연면적: 111,934㎡(33,860평) (경비실25.18㎡별도)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 6,
+              "table": 1,
+              "row": 4
+            },
+            "method": "im_text",
+            "source_grade": "IM주장",
+            "status": null,
+            "conflict": false,
+            "note": "경비실 25.18㎡ 별도 기재(p14는 경비실 8평 별도). 부속동 — 물류센터 룰 평가 제외 대상",
+            "state": "상태 무관(구조·건축개요)",
+            "confidence": "medium",
+            "raw_value": 25.18,
+            "raw_unit": "㎡",
+            "flags": [
+              "range_out"
+            ]
+          }
+        ]
+      },
+      "floors": []
+    }
+  ],
+  "claims": [
+    {
+      "type": "renovation",
+      "building_id": "main",
+      "text": "[예정·미시공] 100% 저온물류센터를 100% 상온물류센터로 전환(대수선 컨버전공사) 예정",
+      "quote": "세부사항: 100% 저온물류센터→ 100% 상온물류센터로전환예정",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 6,
+        "table": 1,
+        "row": 6
+      },
+      "field": "renovation_history",
+      "year": 2027,
+      "item": "저온→상온 용도전환(대수선 컨버전공사)",
+      "state": "현재 저온 → 전환후 상온",
+      "planned": true,
+      "note": "이력이 아닌 계획. 완료 연도는 p13·p26 기준 1차 '27.02, 2차 '27.07 예정. 본 IM 시점(2026.09) 기준 착공 전"
+    },
+    {
+      "type": "renovation",
+      "building_id": "main",
+      "text": "[예정·미시공] 컨버전 공사범위: 내부단열재 철거, 방화구획 재설치, 오버헤드도어 변경, 냉동기·냉매배관·유니트쿨러·단열도어/챔버/단열재 철거, 스프링클러·소방설비 설치",
+      "quote": "본건자산은기존저온창고공간을내부단열재철거, 방화구획재설치및오버헤드도어변경등을통해컨버전함으로써최신Prime급상온물류센터로변화예정",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 32
+      },
+      "field": "renovation_history",
+      "year": 2027,
+      "item": "내부단열재 철거·방화구획 재설치·오버헤드도어 변경·저온설비 철거·소방설비 설치",
+      "state": "전환후(상온)",
+      "planned": true,
+      "note": "p32 공사범위 '철거공사 - 냉동기, 냉매배관, 유니트쿨러정리, 단열도어/챔버/단열재철거', '소방, 안전보강및시운전 - 스프링클러및소방설비설치'. 시공사 벽사이앤씨(7건 컨버전 이력 주장)"
+    },
+    {
+      "type": "renovation",
+      "building_id": "main",
+      "text": "[예정·미시공] 1차 컨버전공사 1·3·4·8·9층(착공 '26.11, 준공 '27.02말, 공사기간 4개월)",
+      "quote": "1차전환공사시작(1, 3, 4, 8, 9층) 2026년[11]월 / 1차전환공사완료 2027년[02]월",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 13
+      },
+      "field": "renovation_history",
+      "year": 2027,
+      "item": "1차 컨버전공사(1·3·4·8·9층)",
+      "state": "전환후(상온)",
+      "planned": true,
+      "note": "p26 공사기간 4개월, p29 임대차현황표 동일 층·일정"
+    },
+    {
+      "type": "renovation",
+      "building_id": "main",
+      "text": "[예정·미시공] 2차 컨버전공사 5·6·7층(착공 '27.05, 준공 '27.07말, 공사기간 3개월)",
+      "quote": "2차전환공사시작(5, 6, 7층) 2027년[05]월 / 2차전환공사완료(임차개시) 2027년[07]월",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 13
+      },
+      "field": "renovation_history",
+      "year": 2027,
+      "item": "2차 컨버전공사(5·6·7층)",
+      "state": "전환후(상온)",
+      "planned": true,
+      "note": "p29: 7F 임차인 만기 2026-12-31, 5F 큐브플랫폼 만기 2027-04-10(조기종료 명도합의서 체결 예정) 이후 착공"
+    },
+    {
+      "type": "renovation",
+      "building_id": "main",
+      "text": "대수선 인허가: 해체심의 인허가 완료, 대수선 인허가 접수 완료(허가 미취득). 착공신고 2026.09 예정",
+      "quote": "본건은해체심의인허가완료, 대수선인허가접수완료하였음",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 34
+      },
+      "field": "renovation_history",
+      "year": 2026,
+      "item": "컨버전 해체심의·대수선 인허가 절차",
+      "state": "전환후(상온) 준비",
+      "planned": true,
+      "note": "p34 인허가 2026.07~2026.09, 착공신고 2026.09(예정, Phase 1 1·3·4·8·9층). 대수선 허가 취득 여부는 '접수완료'로만 기재"
+    },
+    {
+      "type": "other",
+      "building_id": "main",
+      "text": "대출 인출 후행조건: 인출일로부터 12개월 이내 대수선공사(컨버전공사) 완료 후 사용승인 득할 것",
+      "quote": "인출일로부터[12] 개월이내에대수선공사(이하“컨버전공사”) 완료후사용승인을득할것",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 9,
+        "table": 1,
+        "row": 2
+      },
+      "item": "컨버전공사 사용승인 기한 조건",
+      "state": "전환후(상온)",
+      "planned": true,
+      "note": "금융조건이며 [ ] 표기 협의 가능 값. 현재 사용승인 상태는 저온 기준"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "전층 자주식 접안 구조와 층별 창고면적 3천평 이상으로 컨버전 후 임차수요 높은 프라임급 물류센터 스펙 확보 예정",
+      "quote": "전층자주식접안구조와층별창고면적3천평이상의넓은면적을통해향후컨버전공사시, 임차수요높은프라임급물류센터스펙확보예정",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 14
+      },
+      "state": "전환후(상온) 주장",
+      "note": "p14 As-is 도표는 층별 창고면적 약 2.3천평, p15 To-be 약 3.2천평으로 표기(면적표의 상온창고 2,180평·임대가능면적 3,233평 등 기준 상이)"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "컨버전으로 최신 Prime급 상온물류센터로 변화 예정",
+      "quote": "컨버전함으로써최신Prime급상온물류센터로변화예정",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 32
+      },
+      "state": "전환후(상온) 주장"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "컨버전 시 방화벽·저온설비 철거와 오버헤드도어 교체로 더 높은 유효층고와 확장된 수평/수직 동선 확보(수치 기재 없음)",
+      "quote": "방화벽과저온설비를철거하여더욱높은유효층고와확장된수평/수직동선을확보할예정임",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 33
+      },
+      "state": "전환후(상온) 주장",
+      "note": "유효층고 수치 기재 없음 — clear_height_m 미추출"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "차량 입구와 출구가 분리되어 혼잡 최소화, 램프를 통한 층별 내부 진출입 차량 동선 간섭 최소화 구조",
+      "quote": "차량입구와출구가분리되어있어물류센터화물차량집중시간에도혼잡을최소화",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 16
+      },
+      "state": "현재(건물 구조) 주장"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "3면 도로 접한 단일동·짧은 창고깊이로 석남동 센터 대비 소방 접근성·화재 대응에 유리(창고내부깊이 약 53m)",
+      "quote": "건축물3면이도로에접한단일동구조로소방차접근및소방활동용이",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 35,
+        "table": 4,
+        "row": 2
+      },
+      "field": "warehouse_depth_m",
+      "state": "현재(건물 구조) 주장",
+      "note": "p35 table 4 row 2. 창고깊이 53m 값은 warehouse_depth_m에 기록"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "소방차 진입구·진출구 분리 순환동선, 각 층 외부 출구까지 보행거리 100m 이하, 각 밸브에 In-Rack 스프링클러용 배관 설치로 취약점 선제 보완",
+      "quote": "각층에서도건축물외부출구까지의보행거리100m이하로피난이용이함 / 각밸브에In-Rack스프링클러용배관을설치하는등운영중화재취약점을선제적으로보완하였음",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 36
+      },
+      "field": "sprinkler_type",
+      "state": "미명시(현재/전환후 구분 없음)",
+      "note": "'보완하였음' 표기이나 In-Rack 스프링클러 헤드는 '실제 파렛트랙·메자닌 설치계획에 맞춰 추가'(미설치)로 기재"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "상온 전환 후 임대면적이 하역장·차로를 포함해 89,521㎡(27,080평)으로 대폭 증가 — 임대면적에 상차로 산입",
+      "quote": "임대면적이하역장및차로를포함하여89,521㎡(27,080평)으로대폭증가할예정",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 15
+      },
+      "state": "전환후(상온) 주장",
+      "note": "임대면적 산정 기준 변경 주장. 바닥면적(합계 33,868평)과 다른 정의"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "전층자주식접안구조 등 스펙을 바탕으로 상온 전환 시 임차수요 확보 가능하다고 판단",
+      "quote": "전층자주식접안구조등의스펙을바탕으로본건자산또한상온전환시임차수요를확보할수있을것으로판단됨",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 42
+      },
+      "state": "전환후(상온) 주장"
+    },
+    {
+      "type": "ownership",
+      "building_id": "main",
+      "text": "임차인의 파렛트랙·메자닌 계획에 대응해 In-Rack 스프링클러용 분기배관·밸브를 선제 반영 — 랙 소유 주체는 명시 없음",
+      "quote": "임차인의파렛트랙및메자닌계획에대응할수있도록In-Rack스프링클러용분기배관및밸브를선제적으로반영",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 35,
+        "table": 4,
+        "row": 1
+      },
+      "field": "rack_owner",
+      "state": "미명시",
+      "note": "소유 주체를 명시한 문장이 아니라 임차인 랙·메자닌 '계획'에 대응한다는 서술이므로 rack_owner 값은 기록하지 않음"
+    },
+    {
+      "type": "other",
+      "building_id": "main",
+      "text": "현재 임대차: 7F 인맥에프앤씨 825평(만기 2026-12-31), 5F 큐브플랫폼 812평(만기 2027-04-10, 조기종료 명도합의서 체결 예정), 나머지 층 공실. 인출 선행조건에 모든 임차인 계약 해지·명도 완료 포함",
+      "quote": "기존임대차만기일은‘27년8월31일이나, ‘27년4월10일조기종료관련명도합의서체결(26년8월말) 예정",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 29
+      },
+      "state": "현재(저온)",
+      "note": "p29 임대차현황표(임차인면적 합계 1,637평). p8 인출 선행조건 '모든임차인에대한임대차계약해지및명도완료'. 저온 운영 중 임차인 존재 여부 참고"
+    }
+  ],
+  "missing": []
+}

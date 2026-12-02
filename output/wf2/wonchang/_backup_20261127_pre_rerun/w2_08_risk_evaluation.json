@@ -1,0 +1,2357 @@
+{
+  "asset_id": "wonchang",
+  "created_at": "2026-10-22T17:56:55+09:00",
+  "rule_count": 33,
+  "consistency": {
+    "v01_items": [
+      {
+        "slot": "building|main|-|warehouse_depth_m",
+        "label": "창고 내부 깊이(하역장 측 벽~반대편 벽) (main)",
+        "im_value": 53.0,
+        "im_raw": "높이/ 창고깊이 87m / 창고내부깊이약53m",
+        "im_page": {
+          "page": 35,
+          "table": 2,
+          "row": 5
+        },
+        "confirmed_value": 53.6,
+        "unit": "m",
+        "direction": "overstated",
+        "sensitive": false,
+        "affected_rules": []
+      },
+      {
+        "slot": "building|main|-|ramp_type",
+        "label": "램프 통행 방향 (main)",
+        "im_value": "단방향",
+        "im_raw": "램프유형 1방향램프",
+        "im_page": {
+          "page": 42,
+          "table": 1,
+          "row": 7
+        },
+        "confirmed_value": "양방향",
+        "unit": null,
+        "direction": "conservative",
+        "sensitive": false,
+        "affected_rules": []
+      },
+      {
+        "slot": "floor|main|1F|temp",
+        "label": "층 온도대 (main 1F)",
+        "im_value": "상온",
+        "im_raw": "상온창고(Storage) 2,103 (1F)",
+        "im_page": {
+          "page": 15,
+          "table": 1,
+          "row": 11
+        },
+        "confirmed_value": "저온",
+        "unit": null,
+        "direction": "neutral",
+        "sensitive": false,
+        "affected_rules": []
+      },
+      {
+        "slot": "floor|main|3F|temp",
+        "label": "층 온도대 (main 3F)",
+        "im_value": "상온",
+        "im_raw": "상온창고(Storage) 2,180 (3F)",
+        "im_page": {
+          "page": 15,
+          "table": 1,
+          "row": 9
+        },
+        "confirmed_value": "저온",
+        "unit": null,
+        "direction": "neutral",
+        "sensitive": false,
+        "affected_rules": []
+      },
+      {
+        "slot": "floor|main|4F|temp",
+        "label": "층 온도대 (main 4F)",
+        "im_value": "상온",
+        "im_raw": "상온창고(Storage) 2,180 (4F)",
+        "im_page": {
+          "page": 15,
+          "table": 1,
+          "row": 8
+        },
+        "confirmed_value": "저온",
+        "unit": null,
+        "direction": "neutral",
+        "sensitive": false,
+        "affected_rules": []
+      },
+      {
+        "slot": "floor|main|5F|temp",
+        "label": "층 온도대 (main 5F)",
+        "im_value": "상온",
+        "im_raw": "상온창고(Storage) 2,180 (5F)",
+        "im_page": {
+          "page": 15,
+          "table": 1,
+          "row": 7
+        },
+        "confirmed_value": "저온",
+        "unit": null,
+        "direction": "neutral",
+        "sensitive": false,
+        "affected_rules": []
+      },
+      {
+        "slot": "floor|main|6F|temp",
+        "label": "층 온도대 (main 6F)",
+        "im_value": "상온",
+        "im_raw": "상온창고(Storage) 2,180 (6F)",
+        "im_page": {
+          "page": 15,
+          "table": 1,
+          "row": 6
+        },
+        "confirmed_value": "저온",
+        "unit": null,
+        "direction": "neutral",
+        "sensitive": false,
+        "affected_rules": []
+      },
+      {
+        "slot": "floor|main|7F|temp",
+        "label": "층 온도대 (main 7F)",
+        "im_value": "상온",
+        "im_raw": "상온창고(Storage) 2,180 (7F)",
+        "im_page": {
+          "page": 15,
+          "table": 1,
+          "row": 5
+        },
+        "confirmed_value": "저온",
+        "unit": null,
+        "direction": "neutral",
+        "sensitive": false,
+        "affected_rules": []
+      },
+      {
+        "slot": "floor|main|8F|temp",
+        "label": "층 온도대 (main 8F)",
+        "im_value": "상온",
+        "im_raw": "상온창고(Storage) 2,180 (8F)",
+        "im_page": {
+          "page": 15,
+          "table": 1,
+          "row": 4
+        },
+        "confirmed_value": "저온",
+        "unit": null,
+        "direction": "neutral",
+        "sensitive": false,
+        "affected_rules": []
+      },
+      {
+        "slot": "floor|main|9F|temp",
+        "label": "층 온도대 (main 9F)",
+        "im_value": "상온",
+        "im_raw": "상온창고(Storage) 2,180 (9F)",
+        "im_page": {
+          "page": 15,
+          "table": 1,
+          "row": 3
+        },
+        "confirmed_value": "저온",
+        "unit": null,
+        "direction": "neutral",
+        "sensitive": false,
+        "affected_rules": []
+      }
+    ],
+    "v02_unconfirmed": [
+      "building|main|-|ramp_slope_pct",
+      "building|main|-|vrc_count",
+      "building|main|-|roof_panel_core",
+      "building|main|-|solar_installed",
+      "building|main|-|ohd_sprinkler_gap",
+      "building|main|-|refrigerant",
+      "building|main|-|cold_floor_heave_protection",
+      "building|main|-|power_capacity_kw"
+    ],
+    "v02_total": 30
+  },
+  "results": [
+    {
+      "rule_id": "G01",
+      "title": "배관 노후",
+      "category": "aging",
+      "building_id": "main",
+      "horizon": "both",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "주장값 기반 🟢 격하(†IM 기준)",
+        "missing_inputs": [],
+        "levels_skipped": [
+          "yellow"
+        ],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "building_age"
+        ],
+        "thresholds": [
+          {
+            "key": "aging_piping.red",
+            "value": 30,
+            "segment": "default",
+            "source": "(주)범씨엠건축사사무소, 청라로지스틱스 물류센터 물리실사 보고서(2025.10) 부록3 '주요장비 잔존연수' p290~291 — 내구수명(일반기준). 근거: 한국전력 자산단위 물품표, 공동주택관리법 장기수선계획, 조달청 내용연수 고시",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "building_age": 3
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "exit": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "asset_meta.holding_years(미입력)"
+        ],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "building_age": null
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": "hold",
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "급수·소화·냉매 배관의 부식과 이음부 열화. 현재 100% 저온 설계라 냉매·제상수 배관과 결로에 따른 외부 부식이 일반 상온 창고보다 빠를 수 있다. 연식 자체는 준공 초기(IM 기준)라 노후보다 시공 품질·하자 확인이 먼저다.",
+      "cascade_risks": {
+        "financial": "배관 보수 CAPEX는 연식상 작지만, 컨버전 공사(냉매배관 철거, 스프링클러 신설 — IM 계획)에서 기존 배관 처리 범위가 공사비에 섞인다. 설비 소유 미확인 — 소유·교체 책임은 DD 확인 사항.",
+        "lease": "누수 시 화물 손상 클레임. 현재 임차인은 명도 예정(IM claim:15)이라 운영 중 노출은 제한적이다.",
+        "legal": "소화배관 누수 시 소방 점검 지적."
+      },
+      "dd_checkpoints": [
+        "건축물대장 사용승인일로 준공연도 확정(IM 주장값 2023 대체) — 확정 시 G01~G10 재판정",
+        "기계(배관) 준공도면 확보 — 본 도면 세트에 기계도면 없음",
+        "하자보수 보증 잔여기간과 준공 후 누수·배관 하자 처리 내역",
+        "보유기간(holding_years) 입력 — 보유기간 말 판정용"
+      ],
+      "inference_basis": "현재 연식 building_age 3은 IM p42 '준공일 2023년11월'(주장값)에서 나왔다. 도면은 2021.03 설계 단계 건축도면이라 사용승인일이 없고(A-101·표제란 탐색), 주장값 기반 🟢는 ⚪로 격하됐다. 보유기간(holding_years) 미입력으로 보유기간 말 판정도 보류다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "G02",
+      "title": "수변전설비 노후",
+      "category": "aging",
+      "building_id": "main",
+      "horizon": "both",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "주장값 기반 🟢 격하(†IM 기준)",
+        "missing_inputs": [],
+        "levels_skipped": [
+          "yellow"
+        ],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "building_age"
+        ],
+        "thresholds": [
+          {
+            "key": "aging_substation.red",
+            "value": 20,
+            "segment": "default",
+            "source": "(주)범씨엠건축사사무소, 청라로지스틱스 물류센터 물리실사 보고서(2025.10) 부록3 '주요장비 잔존연수' p290~291 — 내구수명(일반기준). 근거: 한국전력 자산단위 물품표, 공동주택관리법 장기수선계획, 조달청 내용연수 고시",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "building_age": 3
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "exit": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "asset_meta.holding_years(미입력)"
+        ],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "building_age": null
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": "hold",
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "변압기·차단기 절연 열화는 연식상 이르지만, 100% 저온(IM cold_ratio_pct 100) 설계라 냉동 부하용 수전 용량이 크게 잡혀 있을 가능성이 있고, 상온 전환 후에는 과잉 용량·기본요금 문제가 생긴다.",
+      "cascade_risks": {
+        "financial": "전환 후 저온 전용 변압기 휴지·계약전력 하향 여부에 따라 고정비가 달라진다(전기도면 없음 — 용량 미확인). 설비 소유 미확인 — DD.",
+        "lease": "상온 임차인의 전력 증설 요구(자동화·충전 설비) 대응 여력 미확인.",
+        "legal": "전기안전 정기검사 지적."
+      },
+      "dd_checkpoints": [
+        "단선결선도·수전 용량과 최대수요전력 실적",
+        "컨버전 후 저온 전용 변압기 휴지·한전 계약전력 변경 계획(conversion_cases.yaml 상봉리 사례 — 실사 기재)",
+        "변압기 제조연도·절연유 분석",
+        "사용승인일 확인 후 연식 재판정"
+      ],
+      "inference_basis": "building_age 3(IM p42 준공일 주장값) 기반으로 ⚪ 격하. 전기도면(단선결선도)이 없어 수전·변압기 용량(power_capacity_kw·transformer_capacity_kva)도 미확인이다. 보유기간 미입력으로 보유기간 말 판정 보류.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "G03",
+      "title": "화물용 승강기·수직반송기 노후",
+      "category": "aging",
+      "building_id": "main",
+      "horizon": "both",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "building|main|-|vrc_count"
+        ],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "freight_elevator_count": 0,
+          "vrc_count": null
+        },
+        "fact_deps": {
+          "freight_elevator_count": [
+            "building|main|-|freight_elevator_count"
+          ],
+          "vrc_count": [
+            "building|main|-|vrc_count"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "exit": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "building|main|-|vrc_count"
+        ],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "freight_elevator_count": 0,
+          "vrc_count": null
+        },
+        "fact_deps": {
+          "freight_elevator_count": [
+            "building|main|-|freight_elevator_count"
+          ],
+          "vrc_count": [
+            "building|main|-|vrc_count"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": "hold",
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "전 창고층(1F·3~9F)이 램프로 직접 접안(direct_truck_access)하는 다층 램프형이라 수직반송 의존도는 낮다. 다만 임차인이 설치한 수직반송기가 있다면 소유·원상복구 문제가 남는다.",
+      "cascade_risks": {
+        "financial": "수직반송기 소유 미확인 — 임대인 소유면 교체 CAPEX, 임차인 소유면 원상복구 대상. DD 확인.",
+        "lease": "화물용 승강기가 없어 임차인이 승용 승강기를 화물용으로 쓰는지 확인 필요.",
+        "legal": null
+      },
+      "dd_checkpoints": [
+        "수직반송기 설치 여부·대수·소유(임차인 설치분 원상복구 조건) — 기계도면·현장 확인",
+        "승용 승강기의 화물 운반 사용 여부와 고장 이력"
+      ],
+      "inference_basis": "화물용 승강기는 A-141 엘리베이터 운영계획도 기준 0대(승용 16인승/1200Kg만, freight_elevator_count 0)로 확정됐으나 수직반송기 수(vrc_count)는 평면도·A-141에 표기가 없어 발동 여부 자체를 판정할 수 없다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "G04",
+      "title": "비상발전기 신뢰성",
+      "category": "aging",
+      "building_id": "main",
+      "horizon": "both",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "주장값 기반 🟢 격하(†IM 기준)",
+        "missing_inputs": [],
+        "levels_skipped": [],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "building_age"
+        ],
+        "thresholds": [
+          {
+            "key": "aging_generator.red",
+            "value": 30,
+            "segment": "default",
+            "source": "(주)범씨엠건축사사무소, 청라로지스틱스 물류센터 물리실사 보고서(2025.10) 부록3 '주요장비 잔존연수' p290~291 — 내구수명(일반기준). 근거: 한국전력 자산단위 물품표, 공동주택관리법 장기수선계획, 조달청 내용연수 고시 ; 공동주택관리법 시행규칙 [별표 1] 장기수선계획의 수립기준(국토교통부령 제1606호, 시행 2026.7.30) | https://www.law.go.kr/법령/공동주택관리법시행규칙",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "building_age": 3
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "exit": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "asset_meta.holding_years(미입력)"
+        ],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "building_age": null
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": "hold",
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "현재 100% 저온 운영이라 정전 시 냉동설비 정지가 곧 화물 손상으로 이어진다. 비상발전기가 냉동 부하를 받는지 확인되지 않았다. 상온 전환 후에는 저온 화물 손상 노출이 줄어든다(IM 계획 — 전환 완료 전까지 현 상태 기준).",
+      "cascade_risks": {
+        "financial": "발전기 용량 증설 CAPEX 가능성. 설비 소유 미확인 — DD.",
+        "lease": "전환 완료 전 저온 임차인 운영 기간 중 정전 시 화물 손상 배상.",
+        "legal": "소방 비상전원 기준 확인."
+      },
+      "dd_checkpoints": [
+        "비상발전기 용량과 냉동설비 비상부하 포함 여부",
+        "부하 운전 시험 기록",
+        "사용승인일 확인 후 연식 재판정"
+      ],
+      "inference_basis": "building_age 3(IM 주장값) 기반 ⚪ 격하. 발전기 용량을 확인할 전기도면이 없고, 보유기간 미입력으로 보유기간 말 판정도 보류다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "G05",
+      "title": "스프링클러·제연 노후",
+      "category": "aging",
+      "building_id": "main",
+      "horizon": "both",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "주장값 기반 🟢 격하(†IM 기준)",
+        "missing_inputs": [],
+        "levels_skipped": [
+          "yellow"
+        ],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "building_age"
+        ],
+        "thresholds": [
+          {
+            "key": "aging_fire_system.red",
+            "value": 20,
+            "segment": "default",
+            "source": "(주)범씨엠건축사사무소, 청라로지스틱스 물류센터 물리실사 보고서(2025.10) 부록3 '주요장비 잔존연수' p290~291 — 내구수명(일반기준). 근거: 한국전력 자산단위 물품표, 공동주택관리법 장기수선계획, 조달청 내용연수 고시",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "building_age": 3
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "exit": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "asset_meta.holding_years(미입력)"
+        ],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "building_age": null
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": "hold",
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "연식상 노후보다는 준공 초기 소방 점검 지적과, 컨버전 공사에서 스프링클러·소방설비를 새로 설치·변경하는 범위(IM claim:1, 미시공)가 핵심이다.",
+      "cascade_risks": {
+        "financial": "컨버전 소방 보강비가 공사비에 포함되는지(견적 범위) 확인 필요. 설비 소유 미확인 — DD.",
+        "lease": "전환 후 임차인 Fire Audit 지적 시 임대인 보완 요구.",
+        "legal": "소방 종합정밀점검 지적·시정명령, 전환 후 소방 완공검사."
+      },
+      "dd_checkpoints": [
+        "소방 준공도면과 최근 종합정밀점검 지적·시정 여부",
+        "컨버전 소방설계(헤드 형식·수원·펌프) 도서와 소방 인허가 일정",
+        "사용승인일 확인 후 연식 재판정"
+      ],
+      "inference_basis": "building_age 3(IM 주장값) 기반 ⚪ 격하. 소방도면이 없어 스프링클러 형식도 IM p36 주장값(준비작동식)뿐이다. 보유기간 미입력.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "G06",
+      "title": "지붕 방수·배수 열화",
+      "category": "aging",
+      "building_id": "main",
+      "horizon": "both",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "주장값 기반 🟢 격하(†IM 기준)",
+        "missing_inputs": [],
+        "levels_skipped": [
+          "yellow"
+        ],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "building_age"
+        ],
+        "thresholds": [
+          {
+            "key": "aging_roof.red",
+            "value": 15,
+            "segment": "default",
+            "source": "공동주택관리법 시행규칙 [별표 1] 장기수선계획의 수립기준(국토교통부령 제1606호, 시행 2026.7.30) | https://www.law.go.kr/법령/공동주택관리법시행규칙 — 1.건물외부 가.지붕 1) 방수 전면수리 15년(수선율 100%)",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "building_age": 3
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "exit": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "asset_meta.holding_years(미입력)"
+        ],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "building_age": null
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": "hold",
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "옥상이 화물 주차장(10F 옥상 화물 28대 구획)으로 쓰여 차량 하중·제동·제설제가 방수층을 손상시킬 수 있다. 연식보다 방수층 보호층 상태와 누수 이력이 중요하다.",
+      "cascade_risks": {
+        "financial": "옥상주차장 방수 보수 시 주차 구획 일부 폐쇄와 재포장 비용.",
+        "lease": "최상층 창고(9F) 누수 시 화물 손상 클레임.",
+        "legal": null
+      },
+      "dd_checkpoints": [
+        "옥상주차장 방수층·보호층 사양과 균열·누수 흔적, 9F 천장 누수 이력",
+        "준공 후 첫 장마·첫 겨울 누수 하자 처리 내역",
+        "태양광 설치 여부(전기도면 없음)",
+        "사용승인일 확인 후 연식 재판정"
+      ],
+      "inference_basis": "building_age 3(IM 주장값) 기반 ⚪ 격하. 지붕은 A-312 지붕평면도 기준 RC 슬래브 위 옥상주차장·옥상정원(무근콘크리트+복합방수)이며 지붕 면적·태양광 표기는 없다. 보유기간 미입력.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "G07",
+      "title": "야드·램프 포장 열화",
+      "category": "aging",
+      "building_id": "main",
+      "horizon": "both",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "주장값 기반 🟢 격하(†IM 기준)",
+        "missing_inputs": [],
+        "levels_skipped": [],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "building_age"
+        ],
+        "thresholds": [
+          {
+            "key": "aging_pavement.red",
+            "value": 20,
+            "segment": "default",
+            "source": "한국도로공사, 「도로설계요령」(2020) 제5권 포장, 도로 안전·부대시설 및 환경 — 제10편 포장 3. 아스팔트 포장 3.4.2(공용기간·해석기간), p.93~94 | 미러 http://cyeng.iptime.org/xe/board_road04/10790 (원본 한국도로공사 발간본 재확인 필요)",
+            "verified": true
+          },
+          {
+            "key": "aging_pavement.yellow",
+            "value": 10,
+            "segment": "default",
+            "source": "한국도로공사, 「도로설계요령」(2020) 제5권 제10편 포장 3.4.2, p.93~94 (위와 동일) | 미러 http://cyeng.iptime.org/xe/board_road04/10790",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "building_age": 3
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "exit": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "asset_meta.holding_years(미입력)"
+        ],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "building_age": null
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": "hold",
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "지상 10층까지 이어지는 나선형 램프와 각 층 화물주차장 바닥이 대형차 반복 하중·제동을 받는다. 상온 전환 후 대형차 비중이 커지면 마모가 빨라질 수 있다.",
+      "cascade_risks": {
+        "financial": "램프·하역장 바닥 보수 CAPEX(보수 중 층별 동선 차단).",
+        "lease": "램프 보수 기간 상층부 운영 차질.",
+        "legal": "차량 사고 시 시설 관리 책임."
+      },
+      "dd_checkpoints": [
+        "램프·하역장 바닥 균열·박리와 신축이음·배수 상태",
+        "하자보수 기간 잔여 여부",
+        "사용승인일 확인 후 연식 재판정"
+      ],
+      "inference_basis": "building_age 3(IM 주장값) 기반 ⚪ 격하. 램프는 양방향 나선형(A-132), 폭 14.0m(A-108)이나 경사 표기가 없다. 보유기간 미입력.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "G08",
+      "title": "석면 함유 가능성",
+      "category": "aging",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "주장값 기반 🟢 격하(†IM 기준)",
+        "missing_inputs": [],
+        "levels_skipped": [],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "regulation_flags.asbestos_total_ban_2009"
+        ],
+        "thresholds": [],
+        "facts": {
+          "regulation_flags.asbestos_total_ban_2009": false
+        },
+        "fact_deps": {
+          "regulation_flags.asbestos_total_ban_2009": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": null,
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "IM 기준으로는 금지 이후 신축이라 석면 함유 가능성은 낮다. 준공연도만 공문서로 확인하면 된다.",
+      "cascade_risks": {
+        "financial": "컨버전 철거 공사 전 석면 조사 비용(해체 인허가 절차에 포함될 수 있음).",
+        "lease": null,
+        "legal": "석면안전관리법상 해체 전 조사 의무."
+      },
+      "dd_checkpoints": [
+        "건축물대장 사용승인일 확인",
+        "컨버전 해체심의 서류의 석면 조사 결과(IM claim:4 해체심의 완료 주장)"
+      ],
+      "inference_basis": "석면 전면 금지 이전 준공 여부(regulation_flags.asbestos_total_ban_2009 false)가 IM 준공일 주장값(2023)에 기대고 있어 ⚪로 격하됐다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "G09",
+      "title": "법규 적합성·용도변경",
+      "category": "aging",
+      "building_id": "main",
+      "horizon": "both",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "주장값 기반 🟢 격하(†IM 기준)",
+        "missing_inputs": [],
+        "levels_skipped": [],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "building_age"
+        ],
+        "thresholds": [
+          {
+            "key": "aging_compliance.yellow",
+            "value": 20,
+            "segment": "default",
+            "source": "v1 오피스 엔진(내부) X04",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "building_age": 3
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "exit": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "asset_meta.holding_years(미입력)"
+        ],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "building_age": null
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": "hold",
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "저온→상온 대수선은 방화구획 재설치·소방설비 변경을 동반해 인허가·사용승인 절차가 필요하다. 인허가 지연이나 조건부 가결은 일정과 대출 조건 충족에 직접 영향을 준다.",
+      "cascade_risks": {
+        "financial": "인허가 지연 시 공사 일정·임대 개시 지연과 대출 후행조건 미충족 위험.",
+        "lease": "전환 완료 전 임대 개시 불가 구간 발생.",
+        "legal": "대수선 허가·사용승인 미득 시 위반건축물 등재 가능성."
+      },
+      "dd_checkpoints": [
+        "대수선 허가서(취득 여부·조건)와 해체심의 결과 원본",
+        "건축물대장 위반 사항·용도 현황",
+        "사용승인일 확인 후 연식 재판정"
+      ],
+      "inference_basis": "building_age 3(IM 주장값) 기반 ⚪ 격하. 보유기간 미입력. 다만 이 자산의 법규·용도 리스크는 연식이 아니라 대수선(컨버전) 인허가에서 나온다 — IM은 해체심의 완료·대수선 인허가 접수(허가 미취득, claim:4)와 인출 후 12개월 내 사용승인 조건(claim:5)을 적었다.",
+      "reset_note": "IM은 해체심의 인허가 완료·대수선 인허가 접수 완료를 주장(claim:4) — 허가서·심의 결과 증빙 확인 시 인허가 리스크 서술 완화 가능",
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "G10",
+      "title": "CapEx 종합",
+      "category": "aging",
+      "building_id": "main",
+      "horizon": "both",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "주장값 기반 🟢 격하(†IM 기준)",
+        "missing_inputs": [],
+        "levels_skipped": [
+          "red"
+        ],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "building_age"
+        ],
+        "thresholds": [
+          {
+            "key": "aging_capex.yellow",
+            "value": 15,
+            "segment": "default",
+            "source": "(주)범씨엠건축사사무소, 청라로지스틱스 물류센터 물리실사 보고서(2025.10) 부록3 '주요장비 잔존연수' p290~291 — 내구수명(일반기준). 근거: 한국전력 자산단위 물품표, 공동주택관리법 장기수선계획, 조달청 내용연수 고시",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "building_age": 3
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "exit": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "asset_meta.holding_years(미입력)"
+        ],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "building_age": null
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": "hold",
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "주요 설비 내용연수 도래는 멀지만, 전환 공사(철거·재시공·소방 보강)가 인수 직후에 몰린다.",
+      "cascade_risks": {
+        "financial": "컨버전 공사비·예비비와 공사 기간 공실이 초기 현금흐름을 좌우. 설비 소유 미확인 — DD.",
+        "lease": "1차(1·3·4·8·9층)·2차(5·6·7층) 공사 기간 해당 층 임대 불가(IM claim:2·3).",
+        "legal": null
+      },
+      "dd_checkpoints": [
+        "컨버전 공사 도급 견적과 예비비, 사업주 직발주분(설계·인허가·감리·전기·소방) 범위",
+        "PCA 장기 CAPEX 계획표",
+        "매도인 하자보수 보증 잔여기간과 컨버전 후 하자 책임 구분"
+      ],
+      "inference_basis": "building_age 3(IM 주장값) 기반 ⚪ 격하. 보유기간 미입력. 연식상 내용연수 도래 CAPEX보다 컨버전 공사비가 보유기간 초기 CAPEX의 대부분이 될 구조다(IM 계획).",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "CL01",
+      "title": "냉동설비·냉매 리스크",
+      "category": "cold",
+      "building_id": "main",
+      "horizon": "both",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "building|main|-|refrigerant"
+        ],
+        "levels_skipped": [],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "building_age",
+          "has_cold"
+        ],
+        "thresholds": [
+          {
+            "key": "cold_refrigeration_age.red",
+            "value": 15,
+            "segment": "default",
+            "source": "(주)범씨엠건축사사무소, 청라로지스틱스 물류센터 물리실사 보고서(2025.10) 부록3 '주요장비 잔존연수' p290~291 — 내구수명(일반기준). 근거: 한국전력 자산단위 물품표, 공동주택관리법 장기수선계획, 조달청 내용연수 고시",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "building_age": 3,
+          "has_cold": true,
+          "refrigerant": null
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ],
+          "has_cold": [
+            "building|main|-|cold_ratio_pct"
+          ],
+          "refrigerant": [
+            "building|main|-|refrigerant"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "exit": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "building|main|-|refrigerant"
+        ],
+        "levels_skipped": [],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "has_cold"
+        ],
+        "thresholds": [],
+        "facts": {
+          "building_age": null,
+          "has_cold": true,
+          "refrigerant": null
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ],
+          "has_cold": [
+            "building|main|-|cold_ratio_pct"
+          ],
+          "refrigerant": [
+            "building|main|-|refrigerant"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": "hold",
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "냉동설비 형식·냉매 종류에 따라 안전관리 의무와 교체 부담이 크게 갈린다. 현재 100% 저온 설계·운영이므로 컨버전 완료 전까지는 냉동설비 리스크가 그대로 존재한다.",
+      "cascade_risks": {
+        "financial": "냉동설비 소유 미확인 — 임대인 소유면 철거·폐기(냉매 회수 포함) 비용이 컨버전 공사비에 들어가고, 임차인 소유면 원상복구·철거 책임 협의 대상. DD.",
+        "lease": "전환 완료 전 저온 임차인(7F·5F, claim:15) 운영 중 냉동설비 고장 시 화물 손상 배상.",
+        "legal": "냉매 종류에 따라 고압가스 안전관리 의무와 철거 시 고압가스 변경·폐지 인허가."
+      },
+      "dd_checkpoints": [
+        "냉동기 형식·냉매 종류와 고압가스 허가·검사 이력 — 기계 준공도면 확보",
+        "냉동설비 소유(임대인/임차인)와 철거·원상복구 책임",
+        "냉매 회수·폐기 계획과 고압가스 변경 인허가가 컨버전 일정에 반영됐는지",
+        "도면 표제란 '북항물류센터 신축공사' — 같은 이름의 실사 사례(golden bukhang)가 있으면 냉동설비 기재 대조"
+      ],
+      "inference_basis": "has_cold true는 IM cold_ratio_pct 100(p6 주장값)에서 나왔고, 도면도 1F·3~9F 실명이 전부 '저온창고'다(A-403 등). 냉매(refrigerant)는 기계도면이 없어 A-452 냉동기계실 위치만 확인돼 판정 보류다.",
+      "reset_note": "IM은 컨버전 시 냉동기·냉매배관·유니트쿨러 철거를 주장(claim:1, 미시공 계획) — 철거 완료·고압가스 폐지 증빙 확인 전까지 냉동설비 리스크는 현존으로 본다",
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "CL02",
+      "title": "바닥 동상",
+      "category": "cold",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "building|main|-|cold_floor_heave_protection"
+        ],
+        "levels_skipped": [],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "has_cold"
+        ],
+        "thresholds": [],
+        "facts": {
+          "cold_floor_heave_protection": null,
+          "has_cold": true
+        },
+        "fact_deps": {
+          "cold_floor_heave_protection": [
+            "building|main|-|cold_floor_heave_protection"
+          ],
+          "has_cold": [
+            "building|main|-|cold_ratio_pct"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": null,
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "지면에 붙은 1F 저온창고 바닥 아래 지반이 얼면 동상으로 바닥이 들뜬다. 1F 하부에 B1(기계·전기실)이 일부 있어 구간별로 조건이 다를 수 있다.",
+      "cascade_risks": {
+        "financial": "동상 피해가 이미 있으면 컨버전 때 바닥 철거·재시공 범위가 커진다.",
+        "lease": "1F 랙 기울어짐·지게차 운행 장애.",
+        "legal": null
+      },
+      "dd_checkpoints": [
+        "1F 바닥 동상 방지 설비(히팅 코일·통기관) 유무 — 기계도면·현장 확인",
+        "1F 바닥 레벨 측정과 균열·들뜸 흔적",
+        "컨버전 견적에 1F 바닥 보수가 포함됐는지"
+      ],
+      "inference_basis": "1F 저온창고 바닥은 A-185~188·A-263 기준 초평탄콘크리트+THK200 우레탄뿜칠+배수판이며, 동상 방지 히팅·통기관 표기가 없다(열선은 우수관만). 기계도면이 없어 cold_floor_heave_protection은 미확인 — 판정 보류.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "CL03",
+      "title": "단열 패널 열화·결로",
+      "category": "cold",
+      "building_id": "main",
+      "horizon": "both",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "임계값 미정",
+        "missing_inputs": [
+          "thresholds.yaml: CL03 red/yellow"
+        ],
+        "levels_skipped": [
+          "red",
+          "yellow"
+        ],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "building_age",
+          "has_cold"
+        ],
+        "thresholds": [],
+        "facts": {
+          "building_age": 3,
+          "has_cold": true
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ],
+          "has_cold": [
+            "building|main|-|cold_ratio_pct"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "exit": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "asset_meta.holding_years(미입력)"
+        ],
+        "levels_skipped": [],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "has_cold"
+        ],
+        "thresholds": [],
+        "facts": {
+          "building_age": null,
+          "has_cold": true
+        },
+        "fact_deps": {
+          "building_age": [
+            "building|main|-|completion_year"
+          ],
+          "has_cold": [
+            "building|main|-|cold_ratio_pct"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": "hold",
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "패널·뿜칠 이음부 열화로 결로·결빙과 냉기 손실이 생긴다. 컨버전으로 내부 단열재를 철거하면(IM 계획) 이 리스크는 줄지만, 부분 전환 기간에는 저온층과 상온층 경계에서 열교·결로가 생길 수 있다.",
+      "cascade_risks": {
+        "financial": "단계 전환(1차 1·3·4·8·9층 → 2차 5·6·7층, IM claim:2·3) 사이 저온·상온 층 경계의 결로 대책 비용.",
+        "lease": "전환 기간 남은 저온층 임차인의 온도 유지 클레임.",
+        "legal": null
+      },
+      "dd_checkpoints": [
+        "단열 패널·뿜칠 결로·결빙 흔적과 도어·도크씰 기밀 상태",
+        "1차·2차 전환 사이 저온층과 상온층이 맞닿는 층(예: 4F/5F, 7F/8F)의 천정·바닥 열교 대책이 견적에 있는지(conversion_cases.yaml 석남 SNK 사례)"
+      ],
+      "inference_basis": "단열재는 A-185 기준 우레탄(천정 THK250 뿜칠, 바닥 THK200)으로 확인됐으나, CL03 연식 임계값이 thresholds.yaml에 없어 판정 보류다. 연식도 IM 주장값이다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "CL04",
+      "title": "온도대 전환 유연성",
+      "category": "cold",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "triggered",
+        "severity": "red",
+        "hold_reason": null,
+        "missing_inputs": [],
+        "levels_skipped": [],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "has_cold"
+        ],
+        "thresholds": [],
+        "facts": {
+          "has_cold": true,
+          "refrigerant": null
+        },
+        "fact_deps": {
+          "has_cold": [
+            "building|main|-|cold_ratio_pct"
+          ],
+          "refrigerant": [
+            "building|main|-|refrigerant"
+          ]
+        },
+        "vector_inputs": [],
+        "merged_from": "yellow"
+      },
+      "status": "triggered",
+      "severity_base": "red",
+      "severity_exit": null,
+      "merged_from": {
+        "severity_base": "yellow"
+      },
+      "severity_final": "red",
+      "adjustment": null,
+      "root_cause": "도면은 2021.03 설계 단계 저온 기준 건축도면뿐이고 구조·기계·전기·소방 도면이 없다. IM은 인출 후 12개월 내 컨버전 완료·사용승인(claim:5), 1차 1·3·4·8·9층·2차 5·6·7층 단계 공사(claim:2·3), 해체심의 완료·대수선 접수(claim:4)를 적었지만 모두 미시공·미확정이다. 전환 공사 범위(단열재·챔버 철거, 방화구획 재설치, OHD 교체, 냉동설비 철거, 스프링클러 신설 — claim:1)의 비용과 기간을 도면으로 검증할 수 없다.",
+      "cascade_risks": {
+        "financial": "전환 공사비·예비비와 공사 기간 공실, 인허가 지연 시 임대 개시 지연. 냉동설비·도크설비 소유 미확인 — 임대인 소유면 철거비가 CAPEX, 임차인 소유면 원상복구 협의 대상(DD). 원창 IM 사례표(인쇄 p33, IM주장·견적 표기)는 본건 평단가 견적이 시장 사례 범위 안이라고 제시하나, 사례는 전환 대상 창고면적 기준·예비비 별도이고 범위가 서로 달라 심각도 근거로 쓰지 않는다.",
+        "lease": "인출 선행조건이 전 임차인 계약 해지·명도(claim:15)라 전환 완료 전까지 사실상 공실. 전환 후 임차 수요는 IM 주장(claim:13)이며 상온 대형차(40FT) 운행 시 램프·하역장 제약이 새로 드러날 수 있다.",
+        "legal": "대수선 허가 미취득(접수 단계)·사용승인 조건(claim:5) — 미충족 시 대출 후행조건 위반."
+      },
+      "dd_checkpoints": [
+        "대수선 허가서·해체심의 결과 원본과 착공필증 — IM 일정상 착공신고 2026.09 예정(conversion_cases.yaml permit_process, IM주장)",
+        "컨버전 도급 견적서: 소방설비 전면 교체/부분 수정, 기둥 단열 마감 철거 여부, 챔버 구획 유지 여부, 예비비, 사업주 직발주분(설계·인허가·감리·전기·소방) 범위 — conversion_cases.yaml estimate_review_checklist로 검토",
+        "냉동설비(냉매 종류 포함)·도크설비 소유와 철거·폐기 책임, 냉매 회수·고압가스 폐지 인허가",
+        "저온·상온 바닥 마감이 같은 설계인지(다르면 창고와 ELEV홀·작업장 경계 단차), 1F 바닥 동상 피해 여부",
+        "방화구획선 이동: 도크 저온 OHD ↔ 방화셔터 맞교체, OHD 철거부 상부 방화벽 신설이 견적에 있는지",
+        "단계 전환 기간 남는 저온층과 상온층 경계의 열교·결로 대책",
+        "전환 후 40FT·세미트레일러 운행 시 하역장 접안 구획(13.0m)·램프 곡선부 R(12.5m) 여유 — 저온 운영 때 드러나지 않던 제약",
+        "저온 전용 수전·변압기 휴지와 계약전력 하향 계획(전기도면 없음)"
+      ],
+      "inference_basis": "has_cold true(IM cold_ratio_pct 100 주장값, 도면 1F·3~9F 실명 '저온창고')이고 냉매(refrigerant)가 기계도면 부재로 미확인이라 🟡 조건이 걸렸고, 단일 등급 정책으로 🔴로 병합됐다. 이 자산의 사업계획 전체가 저온→상온 전환(IM claim:0~5)에 기대고 있는데, 그 전환 근거(냉동설비·소방·전기)를 도면으로 확인할 수 없다.",
+      "reset_note": "IM은 인출 후 12개월 내 100% 상온 전환(claim:0~5)과 시장 범위 내 공사비를 주장 — 대수선 허가·도급계약·준공(사용승인) 증빙 확인 시 전환 리스크 하향 가능. 현재는 미시공 계획이라 심각도를 낮추지 않는다",
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "V01",
+      "title": "IM–도면 스펙 불일치",
+      "category": "consistency",
+      "building_id": null,
+      "horizon": "now",
+      "now": {
+        "status": "triggered",
+        "severity": "red",
+        "hold_reason": null,
+        "missing_inputs": [],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "v01.discrepancy_count": 10,
+          "v01.overstated_count": 1,
+          "v01.overstated_sensitive_count": 0
+        },
+        "fact_deps": {
+          "v01.discrepancy_count": [],
+          "v01.overstated_count": [],
+          "v01.overstated_sensitive_count": []
+        },
+        "vector_inputs": [],
+        "merged_from": "yellow"
+      },
+      "status": "triggered",
+      "severity_base": "red",
+      "severity_exit": null,
+      "merged_from": {
+        "severity_base": "yellow"
+      },
+      "severity_final": "red",
+      "adjustment": null,
+      "root_cause": "IM이 현재(As-is) 저온 상태와 전환 후(To-be) 상온 계획을 한 문서에 섞어 적었다. p15 면적표의 '상온창고'는 전환 후 기준이라 현 도면(저온)과 시점이 다르고, 창고 깊이는 '약 53m' 반올림 표기로 소방 접근성 비교(석남동 사례)에 유리하게 쓰였다. 과장 폭은 작고 FR05 판정(🟢)을 바꾸지 않는다.",
+      "cascade_risks": {
+        "financial": "To-be 기준 면적·스펙이 가격·임대료 가정에 쓰였다면 전환 실패·지연 시 가정이 흔들린다.",
+        "lease": "임차인에게 제시하는 스펙이 전환 완료를 전제로 함.",
+        "legal": "매매계약 진술·보장에 현재 상태(저온)와 전환 후 상태를 구분해 명시할 필요."
+      },
+      "dd_checkpoints": [
+        "IM p15 면적표 '상온창고' 수치가 전환 후 기준임을 매도측에 확인하고 As-is·To-be 면적표를 분리 요청",
+        "창고 내부 깊이 기준(작업장 포함 53.6 vs 저온창고 구역만 42.6) 매도측 소명",
+        "램프 통행 방식(IM '1방향' vs 도면 양방향) 현장 확인",
+        "진술·보장 조항에 현재 온도대·전환 완료 조건 명시"
+      ],
+      "inference_basis": "IM–확정값 불일치 10건(v01.discrepancy_count 10), 그중 매도자 유리 과장 1건(창고 내부 깊이 IM 53 vs 확정 53.6, p35), 판정을 바꾸는 과장 0건이다. 과장 1건으로 🟡 조건이 걸렸고 단일 등급 정책으로 🔴 병합됐다. 나머지는 램프 통행 IM '1방향' vs 도면 양방향(보수적 방향, p42)과 층 온도대 8건(IM p15 표 '상온' vs 도면 '저온', 중립)이다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "V02",
+      "title": "핵심 스펙 미확인",
+      "category": "consistency",
+      "building_id": null,
+      "horizon": "now",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "임계값 미정",
+        "missing_inputs": [
+          "thresholds.yaml: V02 red/yellow"
+        ],
+        "levels_skipped": [
+          "red",
+          "yellow"
+        ],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "v02.unconfirmed_ratio": 0.2667
+        },
+        "fact_deps": {
+          "v02.unconfirmed_ratio": []
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": null,
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "도면 세트가 건축 단일 PDF(설계 단계)뿐이라 구조·기계·전기·소방 항목이 구조적으로 비어 있다. 그 외 연식 룰은 준공연도가 IM 주장값이라 ⚪다.",
+      "cascade_risks": {
+        "financial": "미확인 항목(냉동설비·소방·수전·바닥하중)의 잠재 비용이 컨버전 예산과 가격에 반영되지 않았을 수 있다.",
+        "lease": null,
+        "legal": null
+      },
+      "dd_checkpoints": [
+        "구조·기계·전기·소방 준공도면 일괄 요청(현 도면은 2021.03 설계 단계 건축도면)",
+        "건축물대장·사용승인서",
+        "확보 불가 항목은 현장 실사 범위에 포함"
+      ],
+      "inference_basis": "핵심 스펙 미확인 비율 0.2667(30개 중 8개: 램프 경사, 수직반송기, 지붕 패널 심재, 태양광, OHD 하부 살수장애, 냉매, 동상 방지, 수전 용량)이나 V02 임계값이 thresholds.yaml에 없어 판정 보류다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "B01",
+      "title": "동급 대비 스펙 열위",
+      "category": "benchmark",
+      "building_id": null,
+      "horizon": "now",
+      "now": {
+        "status": "not_triggered",
+        "severity": null,
+        "hold_reason": null,
+        "missing_inputs": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "benchmark_available": false
+        },
+        "fact_deps": {
+          "benchmark_available": []
+        },
+        "vector_inputs": []
+      },
+      "status": "not_triggered",
+      "severity_base": null,
+      "severity_exit": null,
+      "severity_final": null,
+      "adjustment": null,
+      "root_cause": "절대 임계 룰이 없는 필드에서 동급 세그먼트 대비 하위 구간에 있다. 절대 임계 룰이 있는 필드의 벤치마크 위치는 해당 룰의 맥락으로만 표시한다(이중 집계 방지).",
+      "cascade_risks": {
+        "financial": "임대료 경쟁력 열위",
+        "lease": "재임대 시 공실 기간 증가"
+      },
+      "dd_checkpoints": [
+        "열위 필드의 임차인 수요 영향",
+        "비교 세그먼트의 표본 수와 판정 방식"
+      ],
+      "inference_basis": null,
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "FR01",
+      "title": "패널 심재 가연성",
+      "category": "fire",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "building|main|-|roof_panel_core"
+        ],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "panel_combustibility": "불연",
+          "roof_panel_combustibility": null
+        },
+        "fact_deps": {
+          "panel_combustibility": [
+            "building|main|-|wall_panel_core"
+          ],
+          "roof_panel_combustibility": [
+            "building|main|-|roof_panel_core"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": null,
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "외벽은 불연 심재라 패널 연소 확대 위험은 낮다. 다만 지붕 슬래브 하부 THK250 우레탄뿜칠(저온 단열)은 패널이 아니어도 화재 하중이며, 이 부분은 FR04에서 다룬다.",
+      "cascade_risks": {
+        "financial": "지붕이 RC 슬래브로 확인되면 패널 연소 리스크는 외벽(불연)만 남는다.",
+        "lease": null,
+        "legal": "작업장·도크 구간 PIR 패널 벽체(A-702 'THK100 PIR패널' 기재) 등 내부 칸막이 패널 심재는 별도 확인."
+      },
+      "dd_checkpoints": [
+        "지붕 구조가 RC 슬래브로 전 구간 동일한지(패널 지붕 구간 유무) 확인 — 확인되면 roof_panel_core 비해당 처리",
+        "외벽 글라스울 패널 시험성적서·납품서",
+        "작업장·도크 벽체 PIR 패널 등 내부 패널 심재와 컨버전 후 재구획 패널 사양"
+      ],
+      "inference_basis": "외벽 패널 심재는 A-901 기준 글라스울(THK50 G/W, 불연)로 확인됐다. 지붕 패널 심재(roof_panel_core)는 미확인인데, A-312·A-601~606 기준 지붕은 RC 슬래브(옥상주차장·옥상정원)라 패널 지붕이 아닐 가능성이 크다. 그래도 필드가 비어 판정 보류다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "FR02",
+      "title": "방화구획 대면적",
+      "category": "fire",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "triggered",
+        "severity": "green",
+        "hold_reason": null,
+        "missing_inputs": [],
+        "levels_skipped": [
+          "red"
+        ],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [
+          {
+            "key": "fire_compartment_area.yellow",
+            "value": 3000,
+            "segment": "default",
+            "source": "건축물의 피난·방화구조 등의 기준에 관한 규칙 제14조제1항제1호 | 네플라 법령 본문 https://www.nepla.ai/law/건축물의 피난·방화구조 등의 기준에 관한 규칙 (원문 law.go.kr 재확인 필요)",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "fire_compartment_max_m2": 1925.27
+        },
+        "fact_deps": {
+          "fire_compartment_max_m2": [
+            "building|main|-|fire_compartment_max_m2"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "triggered",
+      "severity_base": "green",
+      "severity_exit": null,
+      "severity_final": "green",
+      "adjustment": null,
+      "root_cause": "현재 구획은 저온 챔버 벽 기준이다. 컨버전은 챔버 방화벽 철거 후 방화구획 재설치를 계획하므로(IM claim:1) 전환 후 구획 면적·방화셔터 위치는 지금 도면과 달라진다. 판정은 현 도면 기준이다.",
+      "cascade_risks": {
+        "financial": "전환 후 구획이 기준 상한 가까이 커지면 PML 증가·보험 조건 변화.",
+        "lease": "전환 후 한 층 복수 임차인 구조면 동시 피해 범위 확대.",
+        "legal": "재구획 대수선 인허가와 방화셔터 기준(전환 공사 시점 기준 적용) 반영 여부."
+      },
+      "dd_checkpoints": [
+        "컨버전 후 방화구획도(구획 면적·방화셔터·OHD 위치) 확보",
+        "화물주차장·차로·램프 구역 구획 면적(현 도면 면적 표기 없음)",
+        "방화셔터 작동 시험·장애물 적치 여부"
+      ],
+      "inference_basis": "방화구획도 A-152~156 표기 최대 구획 면적 1925.27㎡(A-154 저온창고 중앙 구획)가 기준 3000㎡ 이하라 🟢이다. 저온창고는 층마다 3구획, 작업장 구획이 별도다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "FR03",
+      "title": "스프링클러 형식 부적합",
+      "category": "fire",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "주장값 기반 🟢 격하(†IM 기준)",
+        "missing_inputs": [],
+        "levels_skipped": [],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "sprinkler_type"
+        ],
+        "thresholds": [
+          {
+            "key": "sprinkler_esfr_clear_height.red",
+            "value": 13.7,
+            "segment": "default",
+            "source": "창고시설의 화재안전성능기준(NFPC 609) 제7조제1항제4호, 소방청고시 제2023-39호(2023-10-06 제정, 2024-01-01 시행) | https://www.ulex.co.kr/%EB%B2%95%EB%A5%A0/2100000229924-86784-%EC%B0%BD%EA%B3%A0%EC%8B%9C%EC%84%A4%EC%9D%98 ; 국가법령정보센터 https://www.law.go.kr/LSW//admRulInfoP.do?admRulSeq=2100000229924&chrClsCd=010201",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "sprinkler_type": "준비작동식",
+          "warehouse_floors.clear_height_m.max": 8.55
+        },
+        "fact_deps": {
+          "sprinkler_type": [
+            "building|main|-|sprinkler_type"
+          ],
+          "warehouse_floors.clear_height_m.max": [
+            "floor|main|1F|clear_height_m",
+            "floor|main|1F|area_m2",
+            "floor|main|3F|clear_height_m",
+            "floor|main|3F|area_m2",
+            "floor|main|4F|clear_height_m",
+            "floor|main|4F|area_m2",
+            "floor|main|5F|clear_height_m",
+            "floor|main|5F|area_m2",
+            "floor|main|6F|clear_height_m",
+            "floor|main|6F|area_m2",
+            "floor|main|7F|clear_height_m",
+            "floor|main|7F|area_m2",
+            "floor|main|8F|clear_height_m",
+            "floor|main|8F|area_m2",
+            "floor|main|9F|clear_height_m",
+            "floor|main|9F|area_m2"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": null,
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "현 저온창고는 동파 방지 때문에 준비작동식을 쓰는 것이 일반적이다. 컨버전은 스프링클러·소방설비 설치를 계획한다(IM claim:1). 전환 후 헤드 형식·수원·펌프와 랙 계획이 맞는지가 실제 쟁점이다.",
+      "cascade_risks": {
+        "financial": "전환 후 인랙 헤드 추가·메자닌 하부 헤드 CAPEX(IM은 분기배관·밸브 선반영 주장, claim:11·14).",
+        "lease": "적재 높이·랙 형식 제한.",
+        "legal": "창고시설 화재안전성능기준(NFPC 609) 적합성 — 전환 후 소방 완공검사."
+      },
+      "dd_checkpoints": [
+        "소방 준공도면(헤드 형식·설치 높이·수원·펌프)",
+        "컨버전 소방설계와 임차인 랙·메자닌 계획 대비 인랙 헤드 추가 계획",
+        "IM의 In-Rack 분기배관·밸브 선반영 주장(claim:11·14) 현장 확인"
+      ],
+      "inference_basis": "스프링클러 형식은 소방도면이 없어 IM p36 '준비작동식' 주장값만 있다. 창고층 유효층고 상한 최대 8.55(보 하단)가 ESFR 기준 13.7 이하라 주장값 기준으로는 🟢이지만, 주장값 기반 🟢는 ⚪로 격하됐다.",
+      "reset_note": "IM은 In-Rack 스프링클러용 분기배관·밸브를 선반영했다고 주장(claim:11·14) — 소방도면·현장 확인 시 반영",
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "FR05",
+      "title": "창고 내부 깊이 과대 (소방대 진입 거리)",
+      "category": "fire",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "triggered",
+        "severity": "green",
+        "hold_reason": null,
+        "missing_inputs": [],
+        "levels_skipped": [
+          "yellow"
+        ],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [
+          {
+            "key": "warehouse_depth.red",
+            "value": 77,
+            "segment": "default",
+            "source": "사용자 결정(2026-10-13 채팅) — 인천 석남동 쿠팡 물류센터 화재 사례의 창고 내부 깊이 약 77m(그레이트 원창 IM v3.0 2026.09, 인쇄 p34 비교표)",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "warehouse_depth_m": 53.6
+        },
+        "fact_deps": {
+          "warehouse_depth_m": [
+            "building|main|-|warehouse_depth_m"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "triggered",
+      "severity_base": "green",
+      "severity_exit": null,
+      "severity_final": "green",
+      "adjustment": null,
+      "root_cause": "단일동·짧은 창고 깊이로 소방대 진입 거리는 불리하지 않다. 다만 지상 10층 높이라 상층부 발화 시 외부 직접 방수가 어렵다는 점은 깊이와 별개로 남는다.",
+      "cascade_risks": {
+        "financial": "깊이 측면 PML 가중 요인은 작다.",
+        "lease": null,
+        "legal": null
+      },
+      "dd_checkpoints": [
+        "IM의 '3면 도로 접한 단일동·소방차 진입/진출 분리 순환동선' 주장(claim:10·11) 현장 확인",
+        "고층부(상층 창고층) 외부 방수 가능 범위와 비상용 진입창 위치",
+        "IM 깊이 표기(약 53m)와 확정값 53.6m의 측정 기준 확인"
+      ],
+      "inference_basis": "창고 내부 깊이 53.6m(A-403·A-405 그리드 합, 하역장 측 작업장 벽~반대편 외벽, 힌트 재판독)가 석남동 화재 사례 기준 77m보다 짧아 🟢이다. 저온창고 구역만 보면 42.6m다.",
+      "reset_note": "IM은 3면 도로·단일동 구조로 화재 대응에 유리하다고 주장(claim:10) — 판정은 도면 깊이로만 했다",
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "FR06",
+      "title": "오버헤드도어 하부 살수장애",
+      "category": "fire",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "building|main|-|ohd_sprinkler_gap"
+        ],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "ohd_sprinkler_gap": null
+        },
+        "fact_deps": {
+          "ohd_sprinkler_gap": [
+            "building|main|-|ohd_sprinkler_gap"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": null,
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "각 창고층 하역장마다 도크 24개소(1F·3~9F)가 작업장 벽에 접안해 OHD 수가 많다. 컨버전은 OHD를 상온용으로 전면 교체하고 방화구획선을 옮길 계획이라(IM claim:1) 교체 후 도어와 헤드 간섭을 새로 확인해야 한다.",
+      "cascade_risks": {
+        "financial": "보완 비용은 작으나(헤드 추가) 하역장 발화 시 손실 확대.",
+        "lease": "전환 후 임차인 Fire Audit 지적 → 임대인 보완 요구.",
+        "legal": "소방 종합정밀점검 지적사항."
+      },
+      "dd_checkpoints": [
+        "소방 평면도의 OHD 하부(문 안쪽) 헤드 유무와 개방 시 간섭",
+        "컨버전 OHD 교체 설계에 하부 헤드(측벽형·드라이펜던트) 반영 여부",
+        "현 저온 운영 중 출입문·유니트쿨러 주변 미경계구역"
+      ],
+      "inference_basis": "소방도면이 없어 OHD 하부 헤드 유무(ohd_sprinkler_gap)를 확인할 수 없다(A-702~709·A-721·722에는 도크 개구부 오버헤드도어+스크린 방화셔터 표기만). 판정 보류.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "FR04",
+      "title": "저온동 단열재 화재",
+      "category": "fire",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "triggered",
+        "severity": "red",
+        "hold_reason": null,
+        "missing_inputs": [],
+        "levels_skipped": [],
+        "input_grade": "claimed",
+        "claimed_inputs": [
+          "cold_ratio",
+          "has_cold"
+        ],
+        "thresholds": [],
+        "facts": {
+          "cold_insulation_combustibility": "난연",
+          "cold_ratio": 1.0,
+          "has_cold": true
+        },
+        "fact_deps": {
+          "cold_insulation_combustibility": [
+            "building|main|-|cold_insulation_material"
+          ],
+          "cold_ratio": [
+            "building|main|-|cold_ratio_pct"
+          ],
+          "has_cold": [
+            "building|main|-|cold_ratio_pct"
+          ]
+        },
+        "vector_inputs": [],
+        "merged_from": "yellow"
+      },
+      "status": "triggered",
+      "severity_base": "red",
+      "severity_exit": null,
+      "merged_from": {
+        "severity_base": "yellow"
+      },
+      "severity_final": "red",
+      "adjustment": null,
+      "root_cause": "8개 창고층 전체가 두꺼운 우레탄 뿜칠 단열로 덮여 화재 하중이 크다. 이 자산은 특히 컨버전 공사에서 단열재·챔버를 대량 철거할 예정이라(IM claim:1) 철거 중 절단·용접 화기 작업이 시공 중 화재 위험을 키운다.",
+      "cascade_risks": {
+        "financial": "저온동 전손 리스크와 보험료. 철거 공사 기간 화재 시 공사보험·재산보험 책임 구분. 단열재 소유는 건물 일부(임대인)로 보이나 미확인 — DD.",
+        "lease": "전환 완료 전 남는 저온층 임차인 운영 중단 위험.",
+        "legal": "철거 공사 중 화재 시 시공사·발주자 책임."
+      },
+      "dd_checkpoints": [
+        "저온 단열재 종류·두께와 난연 성능 시험서",
+        "컨버전 철거 공사의 화기 작업 관리 계획·감시인 배치와 공사보험 조건",
+        "철거 후 남는 단열재 범위(기둥 마감 미철거 시 잔존 우레탄)",
+        "단계 전환 기간 운영 중인 저온층과 공사층의 화재 구획"
+      ],
+      "inference_basis": "저온 단열재는 A-185 기준 우레탄(천정 THK250 뿜칠, 바닥 THK200)으로 난연 분류되고, 저온 비율 1.0(IM cold_ratio_pct 100 주장값, 도면도 창고 전부 저온창고)이다. 난연 조건으로 🟡, 단일 등급 정책으로 🔴 병합.",
+      "reset_note": "IM은 컨버전으로 내부 단열재를 철거한다고 주장(claim:1, 미시공) — 철거 완료 확인 시 하향 가능. 현재는 저온 단열재가 전 창고층에 있는 상태로 판정",
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "SP01",
+      "title": "바닥하중 미달",
+      "category": "spec",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "floor|main|1F|floor_load_tpm2",
+          "floor|main|3F|floor_load_tpm2",
+          "floor|main|4F|floor_load_tpm2",
+          "floor|main|5F|floor_load_tpm2",
+          "floor|main|6F|floor_load_tpm2",
+          "floor|main|7F|floor_load_tpm2",
+          "floor|main|8F|floor_load_tpm2",
+          "floor|main|9F|floor_load_tpm2"
+        ],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "warehouse_floors.floor_load_tpm2.min": null
+        },
+        "fact_deps": {
+          "warehouse_floors.floor_load_tpm2.min": [
+            "floor|main|1F|floor_load_tpm2",
+            "floor|main|1F|area_m2",
+            "floor|main|3F|floor_load_tpm2",
+            "floor|main|3F|area_m2",
+            "floor|main|4F|floor_load_tpm2",
+            "floor|main|4F|area_m2",
+            "floor|main|5F|floor_load_tpm2",
+            "floor|main|5F|area_m2",
+            "floor|main|6F|floor_load_tpm2",
+            "floor|main|6F|area_m2",
+            "floor|main|7F|floor_load_tpm2",
+            "floor|main|7F|area_m2",
+            "floor|main|8F|floor_load_tpm2",
+            "floor|main|8F|area_m2",
+            "floor|main|9F|floor_load_tpm2",
+            "floor|main|9F|area_m2"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": null,
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "설계하중은 사후 보강이 사실상 불가능하다. 저온 설계(파렛트 보관 위주)에서 상온 전환 후 중량물·고단 랙 임차인을 받으려면 하중 여유가 핵심이다.",
+      "cascade_risks": {
+        "financial": "하중이 낮으면 상온 전환 후 임대료 가정(프라임급, IM claim:7) 하향.",
+        "lease": "중량물 임차인 유치 제약.",
+        "legal": null
+      },
+      "dd_checkpoints": [
+        "구조일반사항 설계하중표의 층별 값(1F·3~9F)",
+        "저온 단열층(바닥 THK200 우레탄) 위 슬래브 마감 하중과 전환 후 바닥 재시공 여부",
+        "바닥 균열·처짐 흔적"
+      ],
+      "inference_basis": "구조도면(구조일반사항)이 없고 A-011 건축일반사항·평면 주기에도 하중 표기가 없어 창고층(1F·3~9F) 바닥하중이 전부 미확인 — 판정 보류.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "SP02",
+      "title": "유효층고 미달",
+      "category": "spec",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "triggered",
+        "severity": "red",
+        "hold_reason": null,
+        "missing_inputs": [],
+        "levels_skipped": [
+          "red"
+        ],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [
+          {
+            "key": "clear_height.yellow",
+            "value": 8.5,
+            "segment": "default",
+            "source": "정휘철, '물류센터 층고 설정 관련 자료', LinkedIn, 2022-04-04 — 층고 10m 내역(적재 8m + 4단 인상 0.5m + 소방배관 1.5m)에서 배관 하단까지 = 8.5m | https://kr.linkedin.com/pulse/%EB%AC%BC%EB%A5%98%EC%84%BC%ED%84%B0-%EC%B8%B5%EA%B3%A0-%EC%84%A4%EC%A0%95-%EA%B4%80%EB%A0%A8-%EC%9E%90%EB%A3%8C-%ED%9C%98%EC%B2%A0-%EC%A0%95",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "warehouse_floors.clear_height_m": [
+            {
+              "floor": "1F",
+              "value": 8.55,
+              "area": 13343.91,
+              "precision": "upper_bound",
+              "basis": "보 하단",
+              "slot": "floor|main|1F|clear_height_m"
+            },
+            {
+              "floor": "3F",
+              "value": 8.55,
+              "area": 13316.91,
+              "precision": "upper_bound",
+              "basis": "보 하단",
+              "slot": "floor|main|3F|clear_height_m"
+            },
+            {
+              "floor": "4F",
+              "value": 8.55,
+              "area": 13316.91,
+              "precision": "upper_bound",
+              "basis": "보 하단",
+              "slot": "floor|main|4F|clear_height_m"
+            },
+            {
+              "floor": "5F",
+              "value": 8.55,
+              "area": 13316.91,
+              "precision": "upper_bound",
+              "basis": "보 하단",
+              "slot": "floor|main|5F|clear_height_m"
+            },
+            {
+              "floor": "6F",
+              "value": 8.55,
+              "area": 13316.91,
+              "precision": "upper_bound",
+              "basis": "보 하단",
+              "slot": "floor|main|6F|clear_height_m"
+            },
+            {
+              "floor": "7F",
+              "value": 8.55,
+              "area": 13316.91,
+              "precision": "upper_bound",
+              "basis": "보 하단",
+              "slot": "floor|main|7F|clear_height_m"
+            },
+            {
+              "floor": "8F",
+              "value": 8.55,
+              "area": 13316.91,
+              "precision": "upper_bound",
+              "basis": "보 하단",
+              "slot": "floor|main|8F|clear_height_m"
+            },
+            {
+              "floor": "9F",
+              "value": 8.35,
+              "area": 13316.91,
+              "precision": "upper_bound",
+              "basis": "보 하단",
+              "slot": "floor|main|9F|clear_height_m"
+            }
+          ]
+        },
+        "fact_deps": {
+          "warehouse_floors.clear_height_m": [
+            "floor|main|1F|clear_height_m",
+            "floor|main|1F|area_m2",
+            "floor|main|3F|clear_height_m",
+            "floor|main|3F|area_m2",
+            "floor|main|4F|clear_height_m",
+            "floor|main|4F|area_m2",
+            "floor|main|5F|clear_height_m",
+            "floor|main|5F|area_m2",
+            "floor|main|6F|clear_height_m",
+            "floor|main|6F|area_m2",
+            "floor|main|7F|clear_height_m",
+            "floor|main|7F|area_m2",
+            "floor|main|8F|clear_height_m",
+            "floor|main|8F|area_m2",
+            "floor|main|9F|clear_height_m",
+            "floor|main|9F|area_m2"
+          ]
+        },
+        "vector_inputs": [],
+        "merged_from": "yellow"
+      },
+      "status": "triggered",
+      "severity_base": "red",
+      "severity_exit": null,
+      "merged_from": {
+        "severity_base": "yellow"
+      },
+      "severity_final": "red",
+      "adjustment": null,
+      "root_cause": "층고(FL~FL) 10.0m에서 보 깊이를 뺀 값이 이미 기준 언저리이고, 스프링클러·덕트·조명 배관과 저온 유니트쿨러가 그 아래를 더 깎는다. 최상층 9F는 지붕 슬래브(옥상주차장) 보가 깊어 더 낮다.",
+      "cascade_risks": {
+        "financial": "랙 단수 제약으로 평당 보관량·임대료 경쟁력 저하. IM의 '프라임급 상온 전환' 가정(claim:7)과 충돌할 수 있다.",
+        "lease": "자동화·고단 랙 임차인 유치 제약, 특히 9F.",
+        "legal": null
+      },
+      "dd_checkpoints": [
+        "층별 스프링클러·덕트·조명 배관 하단 실측 유효고(보 하단 상한값만 있음)",
+        "9F 유효고 실측과 해당 층 랙 계획",
+        "저온 유니트쿨러(배관) 하단 높이 — 전환 후 철거 시 회복 범위 실측",
+        "컨버전 후 신설 스프링클러 배관 높이가 유효고를 다시 깎는지(전환 설계도)",
+        "도면 표제란 '북항물류센터' — 룰 사례(golden bukhang)와 같은 건물이면 실측 배관 하단값 대조"
+      ],
+      "inference_basis": "A-601 확대단면도 보 하단 기준 유효층고가 1F·3~8F 8.55, 9F 8.35다. 보 하단은 배관·덕트를 반영하지 않은 상한(upper_bound)인데 9F 상한이 기준 8.5 미만이라 🔴가 확정됐다(🟡→🔴 단일 등급 병합). 다른 층 상한 8.55는 기준을 넘지만 배관 하단을 빼면 그 아래일 수 있다.",
+      "reset_note": "IM은 컨버전 시 방화벽·저온설비 철거로 더 높은 유효층고를 확보한다고 주장(claim:8, 수치 없음) — 전환 후 실측 증빙 확인 시 재판정 가능. 보 하단 상한값 자체는 철거로 바뀌지 않는다",
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "SP03",
+      "title": "기둥 스팬·랙 효율",
+      "category": "spec",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "triggered",
+        "severity": "green",
+        "hold_reason": null,
+        "missing_inputs": [],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [
+          {
+            "key": "column_span.yellow",
+            "value": 11.0,
+            "segment": "default",
+            "source": "물류신문, 이승환, '기둥 간격의 혁신, 물류센터의 경쟁력 높일 수 있어', 2020-07-15 | https://www.klnews.co.kr/news/articleView.html?idxno=121614",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "column_span_x_m": 11.0,
+          "column_span_y_m": 11.0
+        },
+        "fact_deps": {
+          "column_span_x_m": [
+            "building|main|-|column_span_x_m"
+          ],
+          "column_span_y_m": [
+            "building|main|-|column_span_y_m"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "triggered",
+      "severity_base": "green",
+      "severity_exit": null,
+      "severity_final": "green",
+      "adjustment": null,
+      "root_cause": "창고 그리드는 11m 정방형 모듈로 표준 랙 배치에 큰 무리는 없으나 기준값과 같아 여유가 없다. 외벽 쪽 좁은 베이에서 랙 배치 손실이 생길 수 있다.",
+      "cascade_risks": {
+        "financial": "외벽 측 베이 랙 손실 면적은 제한적.",
+        "lease": "전환 후 임차인 레이아웃(통로 폭·랙 방향) 제약 가능.",
+        "legal": null
+      },
+      "dd_checkpoints": [
+        "Y1~Y2 외벽 측 9,600 베이의 랙 배치 시뮬레이션",
+        "작업장(Y5~Y6)·하역장 구간 기둥 간섭",
+        "기둥 단열 마감 철거 여부(컨버전 견적 범위)에 따른 실제 기둥 간 순폭"
+      ],
+      "inference_basis": "A-302 기준 창고 구간 기둥 스팬 X 11.0(X6~X18 균등)·Y 11.0(Y2~Y6 균등)으로 기준 11.0 미만이 아니라 🟢이다. 다만 외벽 쪽 Y1~Y2 한 베이는 9,600으로 대표값보다 좁다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "SP04",
+      "title": "도크 부족",
+      "category": "spec",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "triggered",
+        "severity": "green",
+        "hold_reason": null,
+        "missing_inputs": [],
+        "levels_skipped": [
+          "yellow"
+        ],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [
+          {
+            "key": "dock_density.red",
+            "value": 50,
+            "segment": "default",
+            "source": "사용자",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "dock_density": 56.7
+        },
+        "fact_deps": {
+          "dock_density": [
+            "building|main|-|gross_floor_area_m2",
+            "building|main|-|dock_count"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "triggered",
+      "severity_base": "green",
+      "severity_exit": null,
+      "severity_final": "green",
+      "adjustment": null,
+      "root_cause": "도크 수는 충분하지만 대부분 고정 높이 도크(화물주차장 FL -1,000)이고 레벨러가 16개라 차종이 섞이는 상온 운영에서 접안 효율이 떨어질 수 있다. 화물 구획 3.1×11.0m는 저온 운영 차량 기준 크기다.",
+      "cascade_risks": {
+        "financial": "전환 후 레벨러 추가 설치 CAPEX 가능성. 도크설비 소유 미확인 — 임대인 소유면 CAPEX, 임차인 소유면 원상복구 대상. DD.",
+        "lease": "대형·소형 차종 혼용 시 접안 지연.",
+        "legal": null
+      },
+      "dd_checkpoints": [
+        "도크·도크레벨러 실제 수량과 층별 배치(레벨러 16개 위치)",
+        "컨버전 OHD 교체 시 도크씰·레벨러 교체 범위와 소유",
+        "층별 접안 가능 대수 현장 확인(도크 수 해석 필요 플래그)"
+      ],
+      "inference_basis": "접안 도크 192개(A-131: 1F 24 + 3~9F 각 24, 10F 옥상 화물 28·1F 대기 27 제외)와 연면적 111,934.06㎡로 dock_density 56.7이 기준 50 이상이라 🟢이다. 도크레벨러는 A-731 기준 16 SET뿐이다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "SP05",
+      "title": "램프·차량 접근 제약",
+      "category": "spec",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "building|main|-|ramp_slope_pct"
+        ],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [
+          {
+            "key": "ramp_width.red",
+            "value": 7.5,
+            "segment": "ramp_type=양방향",
+            "source": "도로의 구조·시설 기준에 관한 규칙 제34조제3항 연결로 C기준 — 차로 3.25×2 + 양방향 다차로 길어깨 오른쪽 0.50×2",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "floors_above": 10,
+          "ramp_slope_pct": null,
+          "ramp_type": "양방향",
+          "ramp_width_m": 14.0
+        },
+        "fact_deps": {
+          "floors_above": [
+            "building|main|-|floors_above"
+          ],
+          "ramp_slope_pct": [
+            "building|main|-|ramp_slope_pct"
+          ],
+          "ramp_type": [
+            "building|main|-|ramp_type"
+          ],
+          "ramp_width_m": [
+            "building|main|-|ramp_width_m"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": null,
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "지상 10층까지 오르는 나선형 램프라 경사와 곡선부 편경사가 대형차 통행 안전을 좌우한다. 폭은 충분하다. 저온 운영 차량 위주에서 상온 전환 후 40FT·세미트레일러가 늘면 경사·곡선부 제약이 새로 드러날 수 있다.",
+      "cascade_risks": {
+        "financial": "상층부 임대료 할인 요인 여부는 경사 확인 후 판단.",
+        "lease": "동절기 램프 결빙·사고 리스크, 대형차 운용 제약.",
+        "legal": "램프 차량 사고 시 시설 책임."
+      },
+      "dd_checkpoints": [
+        "램프 확대평면·단면도(A-1201~1208) 또는 준공도면으로 경사(곡선 내측·외측·직선부) 확인",
+        "램프 결빙 방지(열선) 설비 유무",
+        "IM '1방향 램프' 기재와 도면 양방향 표기 차이 현장 확인",
+        "40FT·세미트레일러의 곡선부 교행과 램프→하역장 진입 회전"
+      ],
+      "inference_basis": "램프는 양방향 나선형(A-132, 힌트 재판독)이고 폭 14.0m(A-108 순수램프폭원)로 양방향 기준 7.5 이상이다. 경사(ramp_slope_pct)는 A-108·A-131~133·단면도에 표기가 없고, 도면목록의 램프 확대평면·단면도(A-1201~1208)가 PDF에 없어 판정 보류다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "SP06",
+      "title": "트럭야드 협소",
+      "category": "spec",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "triggered",
+        "severity": "green",
+        "hold_reason": null,
+        "missing_inputs": [],
+        "levels_skipped": [
+          "yellow"
+        ],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [
+          {
+            "key": "truck_yard_depth.red",
+            "value": 13,
+            "segment": "default",
+            "source": "사용자",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "truck_yard_depth_m": 13.0
+        },
+        "fact_deps": {
+          "truck_yard_depth_m": [
+            "asset|-|-|truck_yard_depth_m"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "triggered",
+      "severity_base": "green",
+      "severity_exit": null,
+      "severity_final": "green",
+      "adjustment": null,
+      "root_cause": "접안 구획은 기준에 딱 맞아 여유가 없다. 화물 구획 3.1×11.0m는 저온 운영 차량에 맞춘 크기라, 상온 전환 후 긴 차량이 접안하면 차체 뒤가 차로를 점유할 수 있다.",
+      "cascade_risks": {
+        "financial": "대형차 임차인 유치 제약 가능성.",
+        "lease": "긴 차량 접안 시 차로 점유로 층 내 정체.",
+        "legal": null
+      },
+      "dd_checkpoints": [
+        "층별 화물주차장 TYPE별(A~H TYPE, A-701~709) 접안 깊이 — A TYPE 외 구획이 더 짧은지",
+        "전환 후 예상 차량 구성(40FT·세미트레일러 비중)에서 접안 차량 뒤 차로 통행 가능 여부",
+        "실내 하역장 주차 구획별 대형차 출차 회전 궤적"
+      ],
+      "inference_basis": "실내 하역장 접안 구획 깊이 13.0m(A-702 'A TYPE 화물주차장 Y6~Y7 13,000', 차로 Y7~Y8 14,000 제외)가 기준 13과 같아 미만이 아니므로 🟢이다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "SP08",
+      "title": "대형차 회전반경 부족",
+      "category": "spec",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "triggered",
+        "severity": "green",
+        "hold_reason": null,
+        "missing_inputs": [],
+        "levels_skipped": [
+          "yellow"
+        ],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [
+          {
+            "key": "turning_radius.red",
+            "value": 12.0,
+            "segment": "default",
+            "source": "도로의 구조·시설 기준에 관한 규칙 제5조제2항 표(설계기준자동차 제원) — 세미트레일러·대형자동차 최소회전반지름 12.0m (국토교통부령 제1588호, 시행 2026-06-03) | 국가법령정보센터 https://www.law.go.kr/법령/도로의구조·시설기준에관한규칙",
+            "verified": true
+          }
+        ],
+        "facts": {
+          "turning_radius_m": 12.5
+        },
+        "fact_deps": {
+          "turning_radius_m": [
+            "building|main|-|turning_radius_m"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "triggered",
+      "severity_base": "green",
+      "severity_exit": null,
+      "severity_final": "green",
+      "adjustment": null,
+      "root_cause": "램프 곡선 R은 기준을 조금 넘지만 여유가 작다. R은 곡선 반경이지 차량 회전 궤적이 아니라서 40FT 컨테이너가 실제로 한 번에 도는지는 별도 검토가 필요하다.",
+      "cascade_risks": {
+        "financial": "전환 후 대형차 임차인 유치 시 동선 개선 비용 가능성.",
+        "lease": "곡선부·진출입부 출차 지연.",
+        "legal": "회전 중 충돌 사고 시 시설 책임."
+      },
+      "dd_checkpoints": [
+        "A-108의 R=12.0m 표기 위치(1F 램프 시점부 vs 10층 진출입부) 확인",
+        "40FT·세미트레일러 회전 궤적 검토(AutoTURN 등) — 저온층 상온 전환 후 대형차 운행 가능 여부",
+        "현장 주차 위치가 준공도면과 같은지"
+      ],
+      "inference_basis": "A-108 교통 종합개선안도의 램프 곡선부 R=12.5m가 기준 12.0 이상이라 🟢이다. 같은 도면에 '지상10층 주차장 진출입 곡선부' R=12.0m 표기도 있어 해석 필요 후보로 남아 있다(G2에서 12.5 채택).",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "SP09",
+      "title": "하역 동선 기둥 간섭",
+      "category": "spec",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "hold",
+        "severity": "hold",
+        "hold_reason": "입력 미확인",
+        "missing_inputs": [
+          "floor|main|3F|dock_route_column_conflict",
+          "floor|main|4F|dock_route_column_conflict",
+          "floor|main|5F|dock_route_column_conflict",
+          "floor|main|6F|dock_route_column_conflict",
+          "floor|main|7F|dock_route_column_conflict",
+          "floor|main|8F|dock_route_column_conflict",
+          "floor|main|9F|dock_route_column_conflict"
+        ],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "floors_with_dock_column_conflict": null
+        },
+        "fact_deps": {
+          "floors_with_dock_column_conflict": [
+            "floor|main|1F|dock_route_column_conflict",
+            "floor|main|3F|dock_route_column_conflict",
+            "floor|main|4F|dock_route_column_conflict",
+            "floor|main|5F|dock_route_column_conflict",
+            "floor|main|6F|dock_route_column_conflict",
+            "floor|main|7F|dock_route_column_conflict",
+            "floor|main|8F|dock_route_column_conflict",
+            "floor|main|9F|dock_route_column_conflict"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "hold",
+      "severity_base": "hold",
+      "severity_exit": null,
+      "severity_final": "hold",
+      "adjustment": null,
+      "root_cause": "개구부 안에는 기둥이 없어 간섭 가능성은 낮아 보이나, 개구부 양끝 X5/Y7·X5/Y8 기둥과 차로 회전 동선의 관계는 궤적 검토 없이는 알 수 없다.",
+      "cascade_risks": {
+        "financial": "간섭이 있으면 구조 기둥이라 사후 개선이 어렵다.",
+        "lease": "대형차 진입 지연·다른 층 유도로 층별 운영 제약.",
+        "legal": "기둥·차량 충돌 사고 시 시설 책임."
+      },
+      "dd_checkpoints": [
+        "3~9F 램프 착지부→하역장 차로 진입 구간 대형차 회전 궤적",
+        "개구부 양끝 기둥의 기둥보호대 설치 여부",
+        "전환 후 층별 임차인 차량 구성(40FT 비중)"
+      ],
+      "inference_basis": "1F는 A-131 동선 표기로 간섭 없음(false)이 확정됐다. 3~9F는 A-132·A-304~310에서 램프 착지부→차로 진입 개구부(X5열, Y7~Y8 14,000)에 기둥이 없지만 차로 동선 표시가 방향 화살표뿐이라 판정 불가로 남아 보류다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "SP07",
+      "title": "수직반송 의존",
+      "category": "spec",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "triggered",
+        "severity": "green",
+        "hold_reason": null,
+        "missing_inputs": [],
+        "levels_skipped": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "handling_type": "다층 램프형"
+        },
+        "fact_deps": {
+          "handling_type": [
+            "building|main|-|floors_above",
+            "building|main|-|ramp_type"
+          ]
+        },
+        "vector_inputs": []
+      },
+      "status": "triggered",
+      "severity_base": "green",
+      "severity_exit": null,
+      "severity_final": "green",
+      "adjustment": null,
+      "root_cause": "모든 창고층에 트럭이 직접 올라가 수직반송 병목은 없다. 화물용 승강기는 0대(A-141, 승용만)다.",
+      "cascade_risks": {
+        "financial": "상층부 임대료 할인 요인은 작다.",
+        "lease": "램프 보수·사고 시 상층부 진입 차질이 승강기 고장보다 큰 변수.",
+        "legal": null
+      },
+      "dd_checkpoints": [
+        "램프 단일 동선 차단 시 상층부 대체 진입 방법",
+        "IM '전층 자주식 접안구조' 주장(claim:6·13)과 도면 일치 — 현장 확인"
+      ],
+      "inference_basis": "지상 10층·양방향 램프로 handling_type이 '다층 램프형'이고 창고층 1F·3~9F 모두 직접 접안(direct_truck_access true, A-131·A-132)이라 🟢이다.",
+      "reset_note": null,
+      "dd_on_green": false
+    },
+    {
+      "rule_id": "SP10",
+      "title": "창고 상부 데크 야드 (하역장 하부)",
+      "category": "spec",
+      "building_id": "main",
+      "horizon": "now",
+      "now": {
+        "status": "not_triggered",
+        "severity": null,
+        "hold_reason": null,
+        "missing_inputs": [],
+        "input_grade": "verified",
+        "claimed_inputs": [],
+        "thresholds": [],
+        "facts": {
+          "floors_with_under_yard": []
+        },
+        "fact_deps": {
+          "floors_with_under_yard": []
+        },
+        "vector_inputs": []
+      },
+      "status": "not_triggered",
+      "severity_base": null,
+      "severity_exit": null,
+      "severity_final": null,
+      "adjustment": null,
+      "root_cause": "경사지 다층 지형접안형은 위층 야드(트럭 주행·접안 데크)가 아래층 창고 위에 얹힌다. 차량 반복 하중·제동, 방수층 손상, 배수 구배·드레인 불량이 겹치면 아래 창고로 누수가 생기기 쉽고, 데크를 받치는 보·슬래브가 깊어 하역장 하부 구역의 유효층고가 일반 구역보다 낮다.",
+      "cascade_risks": {
+        "financial": "데크 방수 재시공·균열 보수 CAPEX(보수 중 야드 일부 폐쇄)",
+        "lease": "하부 창고 누수로 화물 손상 클레임, 하부 구역 랙 단수 제약",
+        "legal": "하자담보 기간 내 누수 하자 청구 시한"
+      },
+      "dd_checkpoints": [
+        "데크 야드 방수층 사양과 보호층(보호 콘크리트·아스팔트), 신축이음·트렌치·루프드레인 위치와 바로 아래 창고 천장의 누수 흔적",
+        "누수 사고·하자 처리 이력(준공 후 첫 장마·첫 겨울), 같은 부위 재발 여부 — 하자·누수 펀치리스트가 있으면 데크 하부 구역 항목을 대조",
+        "데크 설계 차량하중(예: DB-24)과 포장 균열·처짐, 제설제 사용에 따른 방수층·철근 부식",
+        "하역장 하부 구역 유효층고 실측과 그 구역 랙 배치·단수(층 대표 유효층고와 별도로 판단)"
+      ],
+      "inference_basis": null,
+      "reset_note": null,
+      "dd_on_green": true
+    }
+  ],
+  "rejected_adjustments": [],
+  "uncovered": []
+}

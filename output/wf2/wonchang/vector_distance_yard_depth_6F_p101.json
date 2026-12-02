@@ -1,0 +1,53 @@
+{
+  "file": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+  "page": 101,
+  "name": "yard_depth_6F_p101",
+  "method": "vector",
+  "precision": "approx",
+  "scale_mm_per_pt": 282.22,
+  "scale_source": "A3 : 1/800 · 용지 A3",
+  "coord": "PDF 원본(회전 전) pt",
+  "d1": {
+    "mode": "min_over_frontage",
+    "distance_m": 25.81,
+    "distance_pt": 91.44,
+    "max_m": 25.81,
+    "frontage_m": 101.32,
+    "coverage": 1.0,
+    "seg_a": {
+      "pt": [
+        594.36,
+        429.26,
+        600.84,
+        429.26
+      ],
+      "length_m": 1.83,
+      "angle_deg": 0.0
+    },
+    "boundary_paths": 1,
+    "boundary_segments": 1,
+    "min_at": [
+      465.0,
+      337.82
+    ],
+    "foot_on_a": [
+      465.0,
+      429.26
+    ]
+  },
+  "distance_m": 25.81,
+  "overlay": "output/wf2/wonchang/crops/vector_yard_depth_6F_p101.png",
+  "bbox": [
+    311.9,
+    337.8,
+    850.5,
+    429.3
+  ],
+  "bbox_raw": [
+    311.9,
+    337.8,
+    850.5,
+    429.3
+  ],
+  "note": "벡터 좌표 측정: 접안 구간 101.32m 전체에서 도크면~경계 수직거리 최솟값 25.81m (최대 25.81m). 축척 282.2mm/pt(A3 : 1/800 · 용지 A3). 도면 치수 표기 아님"
+}

@@ -1,0 +1,107 @@
+{
+  "file": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+  "page": 105,
+  "name": "under_yard_9F_part2_Y6_Y5",
+  "method": "vector",
+  "precision": "approx",
+  "scale_mm_per_pt": 282.22,
+  "scale_source": "A3 : 1/800 · 용지 A3",
+  "coord": "PDF 원본(회전 전) pt",
+  "d1": {
+    "mode": "parallel",
+    "distance_m": 10.31,
+    "distance_pt": 36.54,
+    "angle_diff_deg": 0.0,
+    "seg_a": {
+      "pt": [
+        579.42,
+        431.6,
+        621.9,
+        431.6
+      ],
+      "length_m": 11.99,
+      "angle_deg": 0.0
+    },
+    "seg_b": {
+      "pt": [
+        723.42,
+        468.14,
+        576.0,
+        468.14
+      ],
+      "length_m": 41.61,
+      "angle_deg": 0.0
+    },
+    "snap_pt": [
+      [
+        600.0,
+        431.6
+      ],
+      [
+        600.0,
+        468.14
+      ]
+    ],
+    "snap_dist_pt": [
+      0.0,
+      0.0
+    ],
+    "dir_deg": 0.0
+  },
+  "d2": {
+    "mode": "parallel",
+    "distance_m": 92.25,
+    "distance_pt": 326.88,
+    "angle_diff_deg": 0.0,
+    "seg_a": {
+      "pt": [
+        423.0,
+        415.4,
+        423.0,
+        467.42
+      ],
+      "length_m": 14.68,
+      "angle_deg": 90.0
+    },
+    "seg_b": {
+      "pt": [
+        749.88,
+        459.68,
+        749.88,
+        450.32
+      ],
+      "length_m": 2.64,
+      "angle_deg": 90.0
+    },
+    "snap_pt": [
+      [
+        423.0,
+        450.0
+      ],
+      [
+        749.88,
+        455.0
+      ]
+    ],
+    "snap_dist_pt": [
+      0.0,
+      0.0
+    ],
+    "dir_deg": 90.0
+  },
+  "area_m2": 951.1,
+  "overlay": "output/wf2/wonchang/crops/vector_under_yard_9F_part2_Y6_Y5.png",
+  "bbox": [
+    423.0,
+    431.6,
+    749.9,
+    468.1
+  ],
+  "bbox_raw": [
+    423.0,
+    431.6,
+    749.9,
+    468.1
+  ],
+  "note": "벡터 좌표 측정: 선 사이 수직거리 10.31m × 92.25m = 951.1㎡. 축척 282.2mm/pt(A3 : 1/800 · 용지 A3). 도면 치수 표기 아님"
+}

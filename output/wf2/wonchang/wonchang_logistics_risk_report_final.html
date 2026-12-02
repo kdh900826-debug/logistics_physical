@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wonchang_logistics_risk_report_final · 물류센터 물리 리스크</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--fg:#1f2328;--muted:#656d76;--line:#d8dee4;--accent:#0b62c4;
+--red:#c62828;--yellow:#b7791f;--green:#2e7d32;--hold:#6e7781;--chip:#eef1f4;--warn:#fff4e5}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1d2025;--fg:#e6e8eb;--muted:#9aa4ae;--line:#30363d;
+--accent:#5aa2ff;--chip:#262b31;--warn:#3a2e1c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.55 -apple-system,"Segoe UI","Malgun Gothic",sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header h1{font-size:16px;margin:0}
+main{max-width:1080px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:10px 0}
+.chip{display:inline-block;padding:1px 8px;border-radius:999px;background:var(--chip);font-size:12px;color:var(--muted);margin-right:4px}
+.chip.sens{background:#ffe3e3;color:#a01d1d}.chip.over{background:#fff0d6;color:#8a5300}
+@media (prefers-color-scheme:dark){.chip.sens{background:#4a1f1f;color:#ffb3b3}.chip.over{background:#4a3818;color:#ffd38a}}
+.muted{color:var(--muted)}.small{font-size:12px}
+.cands{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px;margin-top:8px}
+.opt{border:1px solid var(--line);border-radius:6px;padding:8px;cursor:pointer;display:block}
+.opt:has(input:checked){border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.opt img{max-width:100%;max-height:220px;display:block;margin-top:6px;border:1px solid var(--line)}
+.opt:has(figure.extra){grid-column:1/-1}
+figure.extra{margin:10px 0 0}
+figure.extra img{max-height:none;width:100%;max-width:1100px}
+figure.extra figcaption{margin-top:4px;line-height:1.5}
+.val{font-size:16px;font-weight:600}
+input[type=text],input[type=number],textarea,select{background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:4px;padding:4px 6px;font:inherit}
+textarea{width:100%;min-height:52px}
+button{background:var(--accent);color:#fff;border:0;border-radius:6px;padding:8px 16px;font:inherit;cursor:pointer}
+button.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+details>summary{cursor:pointer;font-weight:600;padding:6px 0}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}
+.sev-red{color:var(--red)}.sev-yellow{color:var(--yellow)}.sev-green{color:var(--green)}.sev-hold{color:var(--hold)}
+.banner{background:var(--warn);border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:8px 0}
+a{color:var(--accent)}
+.report img{max-width:100%}
+@media (max-width:600px){main{padding:10px}.cands{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><h1>wonchang_logistics_risk_report_final</h1></header>
+<main><div class="card report"><h1>[그레이트 원창 물류센터] 물리적 리스크 분석 보고서</h1>
+<blockquote>
+<p>분석 모드: 정규 · 기준일: 미입력(실행일 기준) · 보유기간: 미입력(exit 평가 생략)
+룰셋: ruleset-untagged@7fb5838 · 임계값 검증: 참조 21건 중 verified 21건 · 벤치마크: 미적용 · 입지 조회: 미조회
+한계: 본 보고서는 IM과 도면 기반의 스크리닝 결과이며 PCA·현장 실사를 대체하지 않는다. ⚪ 판정 보류 항목은 '정상'이 아니라 입력이 확인되지 않아 평가하지 않은 항목이다.</p>
+</blockquote>
+<h2>0. 요약 대시보드</h2>
+<table>
+<thead>
+<tr>
+<th>🔴</th>
+<th>🟡</th>
+<th>🟢</th>
+<th>⚪ 판정 보류</th>
+<th>미발동</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>0</td>
+<td>10</td>
+<td>20</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>등급 정책: 단일 등급 — 🔴·🟡 구분 없이 발동은 모두 🔴 (severity_policy.yaml)</li>
+<li>검증 입력 기준: 🔴 3 · 🟡 0 · 🟢 10 · ⚪ 7 / †IM 기준(주장값 포함): 🔴 2 · 🟡 0 · ⚪ 13</li>
+<li>보유 중 심각도 상승 예정: 0건</li>
+<li>IM–도면 불일치: 10건 (IM 과장 0 · IM 보수 2 · 방향 없음 8)</li>
+<li>스펙 확정 현황: 확정(교차) 45 · 주장값 4 · 확정 74</li>
+<li>📐벡터 측정값 사용 판정: 2건 — 🟢 SP10(main), 🟢 SP14(main) (도면에 치수로 적힌 값이 아니라 벡터 PDF 좌표로 잰 값을 입력으로 씀)</li>
+</ul>
+<p><strong>우선 확인 Top 3</strong> (정렬: 심각도 → V01 연관 → 상관관계 연결 수 → 카테고리 우선순위)</p>
+<ol>
+<li>🔴 <strong>FR04</strong> 저온동 단열재 화재 [main] — 🔴 중 카테고리 우선순위(화재)로 1위. 8개 창고층 전체가 우레탄 뿜칠 단열(난연)로 덮여 화재 하중이 크고, 사업계획상 이 단열재를 대량 철거하는 전환 공사가 예정돼 화기 작업 위험이 겹친다(저온 비율은 IM 주장값).</li>
+<li>🔴 <strong>CL04</strong> 온도대 전환 유연성 [main] — 사업계획 전체가 저온→상온 전환(미시공·미확정)에 기대지만 냉동·소방·전기 도면이 없어 전환 범위·비용·인허가를 도면으로 검증할 수 없다(냉매 미확인). 전환 후 대형차 비중이 커지면 진입로(SP13)·램프 제약도 함께 드러난다.</li>
+<li>🔴 <strong>SP02</strong> 유효층고 미달 [main] — A-601 보 하단 기준 유효층고 상한이 9F 8.35m로 기준 8.5m 미만이고, 1F·3~8F 상한 8.55m도 배관 하단을 빼면 기준 아래일 수 있어 전환 후 '프라임급 상온' 가정과 충돌한다. 9F는 위가 옥상주차장 데크(SP10)라 데크 보 때문에 더 낮다.</li>
+</ol>
+<p>판정 보류(⚪)가 20건으로 발동 룰보다 많다 — 도면이 2021.03 설계 단계 건축도면뿐이고 구조·기계·전기·소방 도면이 없어 바닥 설계하중·냉매·OHD 하부 살수·바닥 동상 방지 같은 핵심 입력을 확인하지 못했고, 준공연도도 IM 주장값(2023)이라 연식 룰 G01~G10이 †IM 기준으로 보류됐다. 본건은 지상 10층·연면적 111,934.06㎡의 다층 램프형(양방향 나선형 램프) 물류센터로, 창고층 1F·3~9F가 모두 도면상 저온창고다. 이번 재판정(신규 룰 SP10~SP14 반영, 새 필드도 같은 2021.03 설계 단계 건축도면에서 판독)으로 🔴가 5건이 됐다 — 기존 FR04·CL04·SP02·V01에 단지 진입로 제약(SP13)이 더해졌다. SP13은 A-108의 방향별 1차로 진출 차로 4.0m를 교행 기준 8.0m와 비교한 결과인데, 진입 4.5 / 진출 4.0으로 방향이 분리된 일방 차로라 양방향 교행 기준을 그대로 적용하는 데 한계가 있다(판정은 스크립트 값 유지, 대형차 궤적·교행·접속부는 DD). 🟢 10건 중 SP10(9F 창고 위 10F 옥상주차장 데크, 📐벡터 측정 하부 면적)·SP12(최상부 오픈 램프, 스노우멜팅은 설계 단계 표기라 용량·준공 반영 미확인)·SP14(1F 화물주차장 통과 높이 4.9m, 📐벡터 측정)는 등급 없이 실사 포인트로 표시했고, 트럭야드 13.0m·회전반경 12.5m·기둥 스팬 11.0m는 기준에 붙어 여유가 거의 없다. IM은 인출 후 100% 상온 전환을 전제로 사업계획을 세웠으나 미시공·미확정이라 모든 판정은 현재 저온 상태 기준이며, 전환 계획은 심각도 하향 근거로 쓰지 않았다(벤치마크 미적용·입지 미조회).</p>
+<h2>1. 자산 프로파일</h2>
+<h3>주건축물 (물류센터) [main]</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>값</th>
+<th>상태</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>기둥 스팬(장변)</td>
+<td>11.0m</td>
+<td>확정(교차)</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 96, sheet_no A-302 <a href="crops/building_main_x_column_span_x_m_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>지상층수</td>
+<td>10층</td>
+<td>확정(교차)</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 6, sheet_no A-101 <a href="crops/building_main_x_floors_above_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>지하층수</td>
+<td>1층</td>
+<td>확정(교차)</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 6, sheet_no A-101 <a href="crops/building_main_x_floors_below_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>연면적</td>
+<td>111,934.06㎡</td>
+<td>확정(교차)</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 6, sheet_no A-101 <a href="crops/building_main_x_gross_floor_area_m2_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>저온·냉동 면적</td>
+<td>37,894.213㎡</td>
+<td>주장값</td>
+<td>[NHIS] 그레이트 원창 물류센터 매입 담보대출_ · page 14, table 1</td>
+</tr>
+<tr>
+<td>저온동 단열재 종류</td>
+<td>우레탄</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 49, sheet_no A-185 <a href="crops/building_main_x_cold_insulation_material_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>저온·냉동 면적 비율(기재값)</td>
+<td>100.0%</td>
+<td>주장값</td>
+<td>[NHIS] 그레이트 원창 물류센터 매입 담보대출_ · page 6, table 1</td>
+</tr>
+<tr>
+<td>기둥 스팬(단변)</td>
+<td>11.0m</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 96, sheet_no A-302 <a href="crops/building_main_x_column_span_y_m_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>도크 수</td>
+<td>192</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 22, sheet_no A-131 <a href="crops/building_main_x_dock_count_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>도크레벨러 수</td>
+<td>16</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 188, sheet_no A-731 <a href="crops/building_main_x_dock_leveler_count_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>방화구획 최대 면적</td>
+<td>1,925.27㎡</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 31, sheet_no A-154 <a href="crops/building_main_x_fire_compartment_max_m2_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>화물용 승강기 대수</td>
+<td>0</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 26, sheet_no A-141 <a href="crops/building_main_x_freight_elevator_count_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>램프 형상</td>
+<td>나선형</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 23, sheet_no A-132 <a href="crops/building_main_x_ramp_form_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>오픈(지붕 없는) 램프 구간</td>
+<td>있음</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 112, sheet_no A-334 <a href="crops/building_main_x_ramp_open_section_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>오픈 램프 스노우멜팅(로드히팅·열선) 설비</td>
+<td>있음</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 24, sheet_no A-133 <a href="crops/building_main_x_ramp_snow_melting_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>램프 폭</td>
+<td>14.0m</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 13, sheet_no A-108 <a href="crops/building_main_x_ramp_width_m_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>스프링클러 형식</td>
+<td>준비작동식</td>
+<td>주장값</td>
+<td>[NHIS] 그레이트 원창 물류센터 매입 담보대출_ · page 36</td>
+</tr>
+<tr>
+<td>구조형식</td>
+<td>복합</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 6, sheet_no A-101 <a href="crops/building_main_x_structure_type_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>지형 단차 진입도로로 여러 층 직접 접안</td>
+<td>없음</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 10, sheet_no A-105 <a href="crops/building_main_x_terrain_multi_level_access_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>화물차 동선 최소 통과 높이</td>
+<td>4.9m</td>
+<td>확정 📐벡터 측정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 176, sheet_no A-606 <a href="crops/vector_truck_clearance_1F_dock_A606.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>준공연도(사용승인)</td>
+<td>2023</td>
+<td>주장값</td>
+<td>[NHIS] 그레이트 원창 물류센터 매입 담보대출_ · page 42, table 1</td>
+</tr>
+<tr>
+<td>램프 통행 방향</td>
+<td>양방향</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 23, sheet_no A-132 <a href="crops/building_main_x_ramp_type_1.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>대형차 최소 회전반경(램프·하역장 동선)</td>
+<td>12.5m</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 13, sheet_no A-108 <a href="crops/building_main_x_turning_radius_m_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>외벽 패널 심재</td>
+<td>글라스울</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 206, sheet_no A-901 <a href="crops/building_main_x_wall_panel_core_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>창고 내부 깊이(하역장 측 벽~반대편 벽)</td>
+<td>53.6m</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 115, sheet_no A-403 <a href="crops/building_main_x_warehouse_depth_m_1.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>저온동 단열재 두께</td>
+<td>250.0mm</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 49, sheet_no A-185 <a href="crops/building_main_x_cold_insulation_thickness_mm_0.png" target="_blank">근거</a></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>층</th>
+<th>용도</th>
+<th>면적</th>
+<th>설계하중</th>
+<th>유효층고</th>
+<th>직접접안</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1</td>
+<td>기계</td>
+<td>1,377.11㎡</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>1F</td>
+<td>창고</td>
+<td>13,343.91㎡</td>
+<td>—</td>
+<td>≤8.55m (보 하단)</td>
+<td>있음</td>
+</tr>
+<tr>
+<td>2F</td>
+<td>사무</td>
+<td>2,036.97㎡</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>3F</td>
+<td>창고</td>
+<td>13,316.91㎡</td>
+<td>—</td>
+<td>≤8.55m (보 하단)</td>
+<td>있음</td>
+</tr>
+<tr>
+<td>4F</td>
+<td>창고</td>
+<td>13,316.91㎡</td>
+<td>—</td>
+<td>≤8.55m (보 하단)</td>
+<td>있음</td>
+</tr>
+<tr>
+<td>5F</td>
+<td>창고</td>
+<td>13,316.91㎡</td>
+<td>—</td>
+<td>≤8.55m (보 하단)</td>
+<td>있음</td>
+</tr>
+<tr>
+<td>6F</td>
+<td>창고</td>
+<td>13,316.91㎡</td>
+<td>—</td>
+<td>≤8.55m (보 하단)</td>
+<td>있음</td>
+</tr>
+<tr>
+<td>7F</td>
+<td>창고</td>
+<td>13,316.91㎡</td>
+<td>—</td>
+<td>≤8.55m (보 하단)</td>
+<td>있음</td>
+</tr>
+<tr>
+<td>8F</td>
+<td>창고</td>
+<td>13,316.91㎡</td>
+<td>—</td>
+<td>≤8.55m (보 하단)</td>
+<td>있음</td>
+</tr>
+<tr>
+<td>9F</td>
+<td>창고</td>
+<td>13,316.91㎡</td>
+<td>—</td>
+<td>≤8.35m (보 하단)</td>
+<td>있음</td>
+</tr>
+<tr>
+<td>10F</td>
+<td>사무</td>
+<td>1,982.88㎡</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>하역장·야드</strong> (하역장 하부 = 위층 야드 데크 아래 구역. 층 대표 유효층고는 일반 구역 값. 램프 접합·하부 = 건물 램프가 이 층 창고 위·옆에 붙은 구역)</p>
+<table>
+<thead>
+<tr>
+<th>층</th>
+<th>접안 구획 폭×깊이</th>
+<th>야드 깊이</th>
+<th>하역장 하부 층고 / 유효층고</th>
+<th>하역장 하부 면적 (층 면적 대비)</th>
+<th>램프 접합·하부 (면적)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1F</td>
+<td>3.1m × 11.0m</td>
+<td>25.65m 📐벡터 측정</td>
+<td>— / —</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>3F</td>
+<td>3.1m × 11.0m</td>
+<td>25.6m 📐벡터 측정</td>
+<td>— / —</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>4F</td>
+<td>3.1m × 11.0m</td>
+<td>25.7m 📐벡터 측정</td>
+<td>— / —</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>5F</td>
+<td>3.1m × 11.0m</td>
+<td>25.7m 📐벡터 측정</td>
+<td>— / —</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>6F</td>
+<td>3.1m × 11.0m</td>
+<td>25.81m 📐벡터 측정</td>
+<td>— / —</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>7F</td>
+<td>3.1m × 11.0m</td>
+<td>25.81m 📐벡터 측정</td>
+<td>— / —</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>8F</td>
+<td>3.1m × 11.0m</td>
+<td>25.81m 📐벡터 측정</td>
+<td>— / —</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>9F</td>
+<td>3.1m × 11.0m</td>
+<td>25.81m 📐벡터 측정</td>
+<td>10.0m / ≤8.35m (보 하단)</td>
+<td>3,619.1㎡ 📐벡터 측정 (27.2%)</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>부속건축물 (경비동) [guard]</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>값</th>
+<th>상태</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>연면적</td>
+<td>25.18㎡</td>
+<td>확정(교차)</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 6, sheet_no A-101 <a href="crops/building_guard_x_gross_floor_area_m2_0.png" target="_blank">근거</a></td>
+</tr>
+</tbody>
+</table>
+<h3>단지 공용</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>값</th>
+<th>상태</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>대지면적</td>
+<td>27,351.5㎡</td>
+<td>확정(교차)</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 6, sheet_no A-101 <a href="crops/asset_x_x_site_area_m2_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>단지 진입로 차도 폭(최소)</td>
+<td>4.0m</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 13, sheet_no A-108 <a href="crops/asset_x_x_access_road_width_m_0.png" target="_blank">근거</a></td>
+</tr>
+<tr>
+<td>트럭야드 깊이</td>
+<td>13.0m</td>
+<td>확정</td>
+<td>건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 178, sheet_no A-702 <a href="crops/asset_x_x_truck_yard_depth_m_0.png" target="_blank">근거</a></td>
+</tr>
+</tbody>
+</table>
+<h2>2. 스펙 경쟁력 — 벤치마크 포지셔닝</h2>
+<p>벤치마크 미적용 — WF1 벤치마크 DB가 아직 없다(구현 3단계).</p>
+<h2>3. IM–도면 정합성</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>IM 기재</th>
+<th>도면</th>
+<th>확정값</th>
+<th>방향</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>저온동 단열재 두께 (main)</td>
+<td>—</td>
+<td>250.0mm, 200.0mm, 100.0mm</td>
+<td>250.0mm (확정)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>램프 통행 방향 (main)</td>
+<td>단방향</td>
+<td>양방향</td>
+<td>양방향 (확정)</td>
+<td>IM 보수</td>
+</tr>
+<tr>
+<td>대형차 최소 회전반경(램프·하역장 동선) (main)</td>
+<td>—</td>
+<td>12.5m, 12.0m</td>
+<td>12.5m (확정)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>외벽 패널 심재 (main)</td>
+<td>글라스울, 글라스울</td>
+<td>글라스울, 우레탄</td>
+<td>글라스울 (확정)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>창고 내부 깊이(하역장 측 벽~반대편 벽) (main)</td>
+<td>53.0m</td>
+<td>42.6m</td>
+<td>53.6m (확정)</td>
+<td>IM 보수</td>
+</tr>
+<tr>
+<td>층 온도대 (main 1F)</td>
+<td>저온, 상온</td>
+<td>저온</td>
+<td>저온 (확정)</td>
+<td>방향 없음</td>
+</tr>
+<tr>
+<td>층 온도대 (main 3F)</td>
+<td>저온, 상온</td>
+<td>저온</td>
+<td>저온 (확정)</td>
+<td>방향 없음</td>
+</tr>
+<tr>
+<td>층 온도대 (main 4F)</td>
+<td>저온, 상온</td>
+<td>저온</td>
+<td>저온 (확정)</td>
+<td>방향 없음</td>
+</tr>
+<tr>
+<td>층 온도대 (main 5F)</td>
+<td>저온, 상온</td>
+<td>저온</td>
+<td>저온 (확정)</td>
+<td>방향 없음</td>
+</tr>
+<tr>
+<td>층 온도대 (main 6F)</td>
+<td>저온, 상온</td>
+<td>저온</td>
+<td>저온 (확정)</td>
+<td>방향 없음</td>
+</tr>
+<tr>
+<td>층 온도대 (main 7F)</td>
+<td>저온, 상온</td>
+<td>저온</td>
+<td>저온 (확정)</td>
+<td>방향 없음</td>
+</tr>
+<tr>
+<td>층 온도대 (main 8F)</td>
+<td>저온, 상온</td>
+<td>저온</td>
+<td>저온 (확정)</td>
+<td>방향 없음</td>
+</tr>
+<tr>
+<td>유효층고(천정·보·배관 하단) (main 9F)</td>
+<td>—</td>
+<td>8.35m, 8.87m, 8.55m</td>
+<td>8.35m (확정)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>층 온도대 (main 9F)</td>
+<td>저온, 상온</td>
+<td>저온</td>
+<td>저온 (확정)</td>
+<td>방향 없음</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>층 온도대 8건(방향 없음):</strong> IM p15 면적표가 1F·3~9F를 '상온창고'로 적었지만 이는 전환 후(To-be) 기준이고 현 도면은 전 창고층이 저온창고다. 시점 차이라 방향은 없고, 판정은 도면 값(저온)으로 했다 — CL04·FR04·CL01~CL03이 저온 기준으로 평가된 이유다. As-is·To-be 면적표 분리 요청이 DD다.</li>
+<li><strong>램프 통행 방향(IM 보수):</strong> IM p42 '1방향 램프' vs 도면 A-132 양방향. SP05 폭 기준이 양방향(7.5m)으로 적용돼 판정에는 더 엄격한 쪽이 쓰였고, 램프 폭 14.0m는 어느 기준으로도 넘는다(SP05는 경사 미확인으로 ⚪).</li>
+<li><strong>창고 내부 깊이(표상 IM 보수 / V01상 과장 1건):</strong> 표의 방향은 IM 53m를 블라인드 판독값 42.6m(저온창고 구역만, A-405)와 비교한 결과다. 힌트 재판독으로 확정한 53.6m(작업장 포함, A-403·A-405) 기준으로는 IM이 깊이를 짧게 적은 매도자 유리 방향이라 V01이 과장 1건(overstated_count 1)으로 셌다 — 대시보드 'IM 과장 0'은 대조 단계 집계라 V01 판정 입력과 기준이 다르다. 차이가 작고 FR05 기준(77m)에 비해 어느 값이든 짧아 판정 파급은 없다.</li>
+<li><strong>도면상충 4건(IM 비교 없음):</strong> 저온 단열재 두께는 천정 250·바닥 200·벽 100mm가 부위별로 갈려 천정 250.0mm를 대표값으로 채택했다(FR04 판정은 재질 기준이라 영향 없음). 회전반경은 A-108에 R=12.5m(램프 곡선부)와 R=12.0m(10층 진출입 곡선부 문구) 표기가 함께 있어 12.5를 채택했다 — 12.0을 택해도 기준 미만은 아니라 SP08 🟢는 유지되지만 여유가 없어진다. 외벽 심재는 주 외벽 글라스울(A-901, IM도 글라스울)과 도크 벽 PIR(A-902, 우레탄 계열)이 병존해 글라스울을 채택했다 — FR01 외벽 불연 판정이 이 선택에 기대므로 도크 벽 PIR 패널 범위·시험성적서가 DD다. 9F 유효층고는 단면마다 8.35(A-601)·8.87(A-602)·8.55(A-603)로 갈려 최솟값 8.35를 채택했고, 이 선택이 SP02 🔴를 가른다.</li>
+</ul>
+<h2>4. 입지 리스크</h2>
+<p>입지 조회 미실행 — 입지 룰(LC)은 구현 2단계에서 추가된다.</p>
+<h2>5. 리스크 평가 결과</h2>
+<h3>🔴 CL04. 온도대 전환 유연성 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 입력:</strong> has_cold=있음, refrigerant=—</li>
+<li><strong>추론 근거:</strong> has_cold true(IM cold_ratio_pct 100 주장값, 도면 1F·3~9F 실명 '저온창고')이고 냉매(refrigerant)가 기계도면 부재로 미확인이라 🟡 조건이 걸렸고, 단일 등급 정책으로 🔴로 병합됐다. 이 자산의 사업계획 전체가 저온→상온 전환(IM claim:0~5)에 기대고 있는데, 그 전환 근거(냉동설비·소방·전기)를 도면으로 확인할 수 없다.</li>
+<li><strong>근본 원인:</strong> 도면은 2021.03 설계 단계 저온 기준 건축도면뿐이고 구조·기계·전기·소방 도면이 없다. IM은 인출 후 12개월 내 컨버전 완료·사용승인(claim:5), 1차 1·3·4·8·9층·2차 5·6·7층 단계 공사(claim:2·3), 해체심의 완료·대수선 접수(claim:4)를 적었지만 모두 미시공·미확정이다. 전환 공사 범위(단열재·챔버 철거, 방화구획 재설치, OHD 교체, 냉동설비 철거, 스프링클러 신설 — claim:1)의 비용과 기간을 도면으로 검증할 수 없다. (리셋 메모: IM은 인출 후 12개월 내 100% 상온 전환(claim:0~5)과 시장 범위 내 공사비를 주장 — 대수선 허가·도급계약·준공(사용승인) 증빙 확인 시 전환 리스크 하향 가능. 현재는 미시공 계획이라 심각도를 낮추지 않는다)</li>
+<li><strong>연쇄 리스크:</strong> 재무: 전환 공사비·예비비와 공사 기간 공실, 인허가 지연 시 임대 개시 지연. 냉동설비·도크설비 소유 미확인 — 임대인 소유면 철거비가 CAPEX, 임차인 소유면 원상복구 협의 대상(DD). 원창 IM 사례표(인쇄 p33, IM주장·견적 표기)는 본건 평단가 견적이 시장 사례 범위 안이라고 제시하나, 사례는 전환 대상 창고면적 기준·예비비 별도이고 범위가 서로 달라 심각도 근거로 쓰지 않는다. / 임대: 인출 선행조건이 전 임차인 계약 해지·명도(claim:15)라 전환 완료 전까지 사실상 공실. 전환 후 임차 수요는 IM 주장(claim:13)이며 상온 대형차(40FT) 운행 시 램프·하역장 제약이 새로 드러날 수 있다. / 법률: 대수선 허가 미취득(접수 단계)·사용승인 조건(claim:5) — 미충족 시 대출 후행조건 위반.</li>
+<li><strong>DD 확인 포인트:</strong> 대수선 허가서·해체심의 결과 원본과 착공필증 — IM 일정상 착공신고 2026.09 예정(conversion_cases.yaml permit_process, IM주장); 컨버전 도급 견적서: 소방설비 전면 교체/부분 수정, 기둥 단열 마감 철거 여부, 챔버 구획 유지 여부, 예비비, 사업주 직발주분(설계·인허가·감리·전기·소방) 범위 — conversion_cases.yaml estimate_review_checklist로 검토; 냉동설비(냉매 종류 포함)·도크설비 소유와 철거·폐기 책임, 냉매 회수·고압가스 폐지 인허가; 저온·상온 바닥 마감이 같은 설계인지(다르면 창고와 ELEV홀·작업장 경계 단차), 1F 바닥 동상 피해 여부; 방화구획선 이동: 도크 저온 OHD ↔ 방화셔터 맞교체, OHD 철거부 상부 방화벽 신설이 견적에 있는지; 단계 전환 기간 남는 저온층과 상온층 경계의 열교·결로 대책; 전환 후 40FT·세미트레일러 운행 시 하역장 접안 구획(13.0m)·램프 곡선부 R(12.5m)·단지 진입로 방향별 1차로(진입 4.5 / 진출 4.0, SP13) 여유 — 저온 운영 때 드러나지 않던 제약; 저온 전용 수전·변압기 휴지와 계약전력 하향 계획(전기도면 없음)</li>
+</ul>
+<h3>🔴 FR04. 저온동 단열재 화재 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 입력:</strong> cold_insulation_combustibility=난연, cold_ratio=1.0, has_cold=있음</li>
+<li><strong>추론 근거:</strong> 저온 단열재는 A-185 기준 우레탄(천정 THK250 뿜칠, 바닥 THK200)으로 난연 분류되고, 저온 비율 1.0(IM cold_ratio_pct 100 주장값, 도면도 창고 전부 저온창고)이다. 난연 조건으로 🟡, 단일 등급 정책으로 🔴 병합.</li>
+<li><strong>근본 원인:</strong> 8개 창고층 전체가 두꺼운 우레탄 뿜칠 단열로 덮여 화재 하중이 크다. 이 자산은 특히 컨버전 공사에서 단열재·챔버를 대량 철거할 예정이라(IM claim:1) 철거 중 절단·용접 화기 작업이 시공 중 화재 위험을 키운다. (리셋 메모: IM은 컨버전으로 내부 단열재를 철거한다고 주장(claim:1, 미시공) — 철거 완료 확인 시 하향 가능. 현재는 저온 단열재가 전 창고층에 있는 상태로 판정)</li>
+<li><strong>연쇄 리스크:</strong> 재무: 저온동 전손 리스크와 보험료. 철거 공사 기간 화재 시 공사보험·재산보험 책임 구분. 단열재 소유는 건물 일부(임대인)로 보이나 미확인 — DD. / 임대: 전환 완료 전 남는 저온층 임차인 운영 중단 위험. / 법률: 철거 공사 중 화재 시 시공사·발주자 책임.</li>
+<li><strong>DD 확인 포인트:</strong> 저온 단열재 종류·두께와 난연 성능 시험서; 컨버전 철거 공사의 화기 작업 관리 계획·감시인 배치와 공사보험 조건; 철거 후 남는 단열재 범위(기둥 마감 미철거 시 잔존 우레탄); 단계 전환 기간 운영 중인 저온층과 공사층의 화재 구획</li>
+</ul>
+<h3>🔴 SP02. 유효층고 미달 [main]</h3>
+<ul>
+<li><strong>판정 입력:</strong> warehouse_floors.clear_height_m=[9F ≤8.35 (보 하단); 1F ≤8.55 (보 하단); 3F ≤8.55 (보 하단); 4F ≤8.55 (보 하단); 5F ≤8.55 (보 하단); 6F ≤8.55 (보 하단); 7F ≤8.55 (보 하단); 8F ≤8.55 (보 하단)]</li>
+<li><strong>적용 임계값:</strong> clear_height.yellow=8.5 (default, 검증)</li>
+<li><strong>추론 근거:</strong> A-601 확대단면도 보 하단 기준 유효층고가 1F·3~8F 8.55, 9F 8.35다. 보 하단은 배관·덕트를 반영하지 않은 상한(upper_bound)인데 9F 상한이 기준 8.5 미만이라 🔴가 확정됐다(🟡→🔴 단일 등급 병합). 다른 층 상한 8.55는 기준을 넘지만 배관 하단을 빼면 그 아래일 수 있다.</li>
+<li><strong>근본 원인:</strong> 층고(FL~FL) 10.0m에서 보 깊이를 뺀 값이 이미 기준 언저리이고, 스프링클러·덕트·조명 배관과 저온 유니트쿨러가 그 아래를 더 깎는다. 최상층 9F는 지붕 슬래브(옥상주차장) 보가 깊어 더 낮다. (리셋 메모: IM은 컨버전 시 방화벽·저온설비 철거로 더 높은 유효층고를 확보한다고 주장(claim:8, 수치 없음) — 전환 후 실측 증빙 확인 시 재판정 가능. 보 하단 상한값 자체는 철거로 바뀌지 않는다)</li>
+<li><strong>연쇄 리스크:</strong> 재무: 랙 단수 제약으로 평당 보관량·임대료 경쟁력 저하. IM의 '프라임급 상온 전환' 가정(claim:7)과 충돌할 수 있다. / 임대: 자동화·고단 랙 임차인 유치 제약, 특히 9F.</li>
+<li><strong>DD 확인 포인트:</strong> 층별 스프링클러·덕트·조명 배관 하단 실측 유효고(보 하단 상한값만 있음); 9F 유효고 실측과 해당 층 랙 계획; 저온 유니트쿨러(배관) 하단 높이 — 전환 후 철거 시 회복 범위 실측; 컨버전 후 신설 스프링클러 배관 높이가 유효고를 다시 깎는지(전환 설계도); 도면 표제란 '북항물류센터' — 룰 사례(golden bukhang)와 같은 건물이면 실측 배관 하단값 대조</li>
+</ul>
+<h3>🔴 SP13. 단지 진입로 제약</h3>
+<ul>
+<li><strong>판정 입력:</strong> access_road_width_m=4.0</li>
+<li><strong>적용 임계값:</strong> access_road_width.red=8 (default, 검증)</li>
+<li><strong>추론 근거:</strong> access_road_width_m 4.0(A-108 교통 종합개선안도 사업지 확대평면, 냉각탑 아일랜드 북측 진출 차로 표기값)이 기준 8.0 미만이라 🔴다. 이 값은 화물차 동선상 방향별 차도 중 가장 좁은 1차로 폭이다 — 1F 하역장·램프 접근부는 진입 4.5 / 진출 4.0으로 방향 분리돼 있고, 서측 대지 내부 도로는 3.5m 3.5m 2차로 북행 일방('일방통행체계 2개차로 계획'), 북측 구간은 5.0m 5.0m다. 공로 접속은 남측 20m도로 진입 전용(우회전 진입)·북측 15m도로 출구로 분리돼 있다. thresholds.yaml 기준 8.0은 세미트레일러 양방향 교행 폭(연결로 C기준) 근거라, note가 밝히듯 진입·진출 분리 일방 1차로에는 그대로 맞지 않는다. 판정은 스크립트 값 그대로 두고, 기준 적용 한계는 DD 확인으로 넘긴다.</li>
+<li><strong>근본 원인:</strong> 단지 동선이 진입·진출 분리 일방통행이라 대향 교행은 생기지 않지만, 방향별 차로가 1개라 고장·대기 차량 하나가 그 방향 동선 전체를 막고 추월·우회 공간이 없다. 냉각탑 아일랜드를 도는 진입 4.5 / 진출 4.0 구간과 진출입구 R=13.0m, 1F 램프 전면 평탄구간 L=13.5m에서 세미트레일러·40FT가 한 번에 돌 수 있는지는 궤적 검토 없이 알 수 없다. 현재 저온 운영 차량 위주에서 상온 전환 후 대형차 비중이 커지면(CL04) 이 제약이 새로 드러날 수 있다. (리셋 메모: IM은 차량 입구와 출구가 분리돼 혼잡을 최소화한다고 주장(claim:9) — 도면에도 진입·진출 분리가 표기돼 있으나 이 룰은 하향 조정을 허용하지 않아(llm_adjust up_one) 판정은 🔴 유지. 일방 분리 차로에 맞는 기준 적용은 룰·임계값 차원에서 사용자가 결정할 사항이다)</li>
+<li><strong>연쇄 리스크:</strong> 재무: 진입로 확폭이 필요해지면 대지 내 배치(냉각탑 아일랜드·서측 도로) 변경을 동반해 비용이 크다. 진입로 확보 근거(자기 대지 여부)는 도면에 도로 점용·기부채납·비관리청 표기가 없어 DD. / 임대: 피크 시간 진입 대기가 남측 20m도로(우회전 진입 전용)까지 밀리면 입출고 정체와 인근 민원. 대형차 위주 상온 임차인 유치 시 동선 제약으로 작용할 수 있다. / 법률: 공로 대기 차량 관련 행정 지적, 진입로가 대지 밖 점용·사용 승낙에 기대는 구간이 있으면 점용 기간·갱신 조건.</li>
+<li><strong>DD 확인 포인트:</strong> 세미트레일러·40FT 진입·진출 궤적 검토 — 남측 20m도로 우회전 진입, 냉각탑 아일랜드 주변 진입 4.5 / 진출 4.0 차로, 진출입구 R=13.0m, 1F 램프 전면 평탄구간; 방향별 1차로 구간에서 고장·대기 차량 발생 시 추월·교행·우회 가능 여부(서측 3.5m 3.5m 2차로 일방 구간 포함); 공로 접속부(남측 20m 진입·북측 15m 출구)의 가감속차로·신호와 출입 통제(차단기·경비실) 앞 대기 공간 — 대기 차량이 공로까지 밀리는지; 진입로 확보 근거: 토지이용계획확인원·도로점용허가서로 진입로 전 구간이 자기 대지인지 확인; 진입로 포장 균열·침하와 유도등·볼라드 상태; IM '차량 입구·출구 분리로 혼잡 최소화' 주장(claim:9)의 현장 운영 확인; 기준 적용 한계: 8.0은 양방향 교행 폭 기준 — 일방 분리 차로 구간을 별도 기준으로 볼지는 사용자 판단 사항</li>
+</ul>
+<h3>🔴 V01. IM–도면 스펙 불일치</h3>
+<ul>
+<li><strong>판정 입력:</strong> v01.discrepancy_count=10, v01.overstated_count=1, v01.overstated_sensitive_count=0</li>
+<li><strong>추론 근거:</strong> IM–확정값 불일치 10건(v01.discrepancy_count 10), 그중 매도자 유리 과장 1건(창고 내부 깊이 IM 53 vs 확정 53.6, p35), 판정을 바꾸는 과장 0건이다. 과장 1건으로 🟡 조건이 걸렸고 단일 등급 정책으로 🔴 병합됐다. 나머지는 램프 통행 IM '1방향' vs 도면 양방향(보수적 방향, p42)과 층 온도대 8건(IM p15 표 '상온' vs 도면 '저온', 중립)이다.</li>
+<li><strong>근본 원인:</strong> IM이 현재(As-is) 저온 상태와 전환 후(To-be) 상온 계획을 한 문서에 섞어 적었다. p15 면적표의 '상온창고'는 전환 후 기준이라 현 도면(저온)과 시점이 다르고, 창고 깊이는 '약 53m' 반올림 표기로 소방 접근성 비교(석남동 사례)에 유리하게 쓰였다. 과장 폭은 작고 FR05 판정(🟢)을 바꾸지 않는다.</li>
+<li><strong>연쇄 리스크:</strong> 재무: To-be 기준 면적·스펙이 가격·임대료 가정에 쓰였다면 전환 실패·지연 시 가정이 흔들린다. / 임대: 임차인에게 제시하는 스펙이 전환 완료를 전제로 함. / 법률: 매매계약 진술·보장에 현재 상태(저온)와 전환 후 상태를 구분해 명시할 필요.</li>
+<li><strong>DD 확인 포인트:</strong> IM p15 면적표 '상온창고' 수치가 전환 후 기준임을 매도측에 확인하고 As-is·To-be 면적표를 분리 요청; 창고 내부 깊이 기준(작업장 포함 53.6 vs 저온창고 구역만 42.6) 매도측 소명; 램프 통행 방식(IM '1방향' vs 도면 양방향) 현장 확인; 진술·보장 조항에 현재 온도대·전환 완료 조건 명시</li>
+</ul>
+<h3>🟢 FR02. 방화구획 대면적 [main]</h3>
+<ul>
+<li><strong>판정 입력:</strong> fire_compartment_max_m2=1,925.27</li>
+<li><strong>적용 임계값:</strong> fire_compartment_area.yellow=3000 (default, 검증)</li>
+<li><strong>추론 근거:</strong> 방화구획도 A-152~156 표기 최대 구획 면적 1925.27㎡(A-154 저온창고 중앙 구획)가 기준 3000㎡ 이하라 🟢이다. 저온창고는 층마다 3구획, 작업장 구획이 별도다.</li>
+</ul>
+<h3>🟢 FR05. 창고 내부 깊이 과대 (소방대 진입 거리) [main]</h3>
+<ul>
+<li><strong>판정 입력:</strong> warehouse_depth_m=53.6</li>
+<li><strong>적용 임계값:</strong> warehouse_depth.red=77 (default, 검증)</li>
+<li><strong>추론 근거:</strong> 창고 내부 깊이 53.6m(A-403·A-405 그리드 합, 하역장 측 작업장 벽~반대편 외벽, 힌트 재판독)가 석남동 화재 사례 기준 77m보다 짧아 🟢이다. 저온창고 구역만 보면 42.6m다.</li>
+</ul>
+<h3>🟢 SP03. 기둥 스팬·랙 효율 [main]</h3>
+<ul>
+<li><strong>판정 입력:</strong> column_span_x_m=11.0, column_span_y_m=11.0</li>
+<li><strong>적용 임계값:</strong> column_span.yellow=11.0 (default, 검증)</li>
+<li><strong>추론 근거:</strong> A-302 기준 창고 구간 기둥 스팬 X 11.0(X6~X18 균등)·Y 11.0(Y2~Y6 균등)으로 기준 11.0 미만이 아니라 🟢이다. 다만 외벽 쪽 Y1~Y2 한 베이는 9,600으로 대표값보다 좁다.</li>
+</ul>
+<h3>🟢 SP04. 도크 부족 [main]</h3>
+<ul>
+<li><strong>판정 입력:</strong> dock_density=56.7</li>
+<li><strong>적용 임계값:</strong> dock_density.red=50 (default, 검증)</li>
+<li><strong>추론 근거:</strong> 접안 도크 192개(A-131: 1F 24 + 3~9F 각 24, 10F 옥상 화물 28·1F 대기 27 제외)와 연면적 111,934.06㎡로 dock_density 56.7이 기준 50 이상이라 🟢이다. 도크레벨러는 A-731 기준 16 SET뿐이다.</li>
+</ul>
+<h3>🟢 SP06. 트럭야드 협소 [main]</h3>
+<ul>
+<li><strong>판정 입력:</strong> truck_yard_depth_m=13.0</li>
+<li><strong>적용 임계값:</strong> truck_yard_depth.red=13 (default, 검증)</li>
+<li><strong>추론 근거:</strong> 실내 하역장 접안 구획 깊이 13.0m(A-702 'A TYPE 화물주차장 Y6~Y7 13,000', 차로 Y7~Y8 14,000 제외)가 기준 13과 같아 미만이 아니므로 🟢이다.</li>
+</ul>
+<h3>🟢 SP07. 수직반송 의존 [main]</h3>
+<ul>
+<li><strong>판정 입력:</strong> handling_type=다층 램프형</li>
+<li><strong>추론 근거:</strong> 지상 10층·양방향 램프로 handling_type이 '다층 램프형'이고 창고층 1F·3~9F 모두 직접 접안(direct_truck_access true, A-131·A-132)이라 🟢이다.</li>
+</ul>
+<h3>🟢 SP08. 대형차 회전반경 부족 [main]</h3>
+<ul>
+<li><strong>판정 입력:</strong> turning_radius_m=12.5</li>
+<li><strong>적용 임계값:</strong> turning_radius.red=12.0 (default, 검증)</li>
+<li><strong>추론 근거:</strong> A-108 교통 종합개선안도의 램프 곡선부 R=12.5m가 기준 12.0 이상이라 🟢이다. 같은 도면에 '지상10층 주차장 진출입 곡선부' R=12.0m 표기도 있어 해석 필요 후보로 남아 있다(G2에서 12.5 채택).</li>
+</ul>
+<h3>🟢 SP10. 창고 상부 데크 야드·램프 (하부·접합부 누수) [main] 📐벡터 측정</h3>
+<ul>
+<li><strong>📐벡터 측정 입력:</strong> 하역장 하부 면적(위층 야드 데크 아래 구역) (main 9F) = 3,619.1㎡ — 건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 105, sheet_no A-311 <a href="crops/vector_under_yard_9F_part1_Y5_to_garden.png" target="_blank">근거</a> (도면에 치수로 적힌 값이 아니라 벡터 PDF 좌표로 잰 값)</li>
+<li><strong>판정 입력:</strong> floors_with_under_ramp=[], floors_with_under_yard=[9F]</li>
+<li><strong>추론 근거:</strong> 9F 저온창고(Y1~Y5)·작업장(Y5~Y6) 바로 위가 10F 옥상주차장 데크다(yard_deck_over_warehouse 9F true — A-331 종단면도-1, A-311·A-133 옥상주차장 107대, A-601 마감 주기). 하부 구역 면적 3,619.1㎡는 A-311 벡터 좌표 측정값 기준(도면 표기 아님, vector-area-sum)이다. 1F·3~8F는 위층이 같은 창고라 해당 없고, 램프는 X1~X5 별도 구간으로 본동과 X5~X6 4,750 E.J 이격이라 램프 접합·하부 창고도 없다(floors_with_under_ramp 비어 있음). 등급 없이 실사 포인트만 표시하는 🟢다.</li>
+<li><strong>DD 확인 포인트:</strong></li>
+<li>10F 옥상주차장 방수층·보호층 상태와 신축이음·트렌치·루프드레인 위치, 바로 아래 9F 천정(우레탄 뿜칠) 젖음·누수 흔적</li>
+<li>데크 설계 차량하중(구조도면 없음)과 포장 균열·처짐, 제설제 사용 이력</li>
+<li>9F 하부 구역 유효고 실측과 랙 배치(보 하단 8.35는 배관 미반영 상한)</li>
+<li>하부 구역 면적 3,619.1㎡는 벡터 좌표 측정값 — 도면 표기 치수 또는 현장 실측으로 확인</li>
+<li>램프-본동 X5~X6 E.J 이격부 지수(止水) 처리와 주변 누수 흔적</li>
+<li>준공 후 누수 하자 처리 이력과 같은 부위 재발 여부, 컨버전 공사 범위에 옥상 방수 점검·보수가 들어 있는지</li>
+</ul>
+<h3>🟢 SP12. 오픈 램프 결빙 방지 설비 부재 [main]</h3>
+<ul>
+<li><strong>판정 입력:</strong> floors_above=10, ramp_open_section=있음, ramp_slope_pct=—, ramp_snow_melting=있음, ramp_type=양방향, terrain_multi_level_access=없음</li>
+<li><strong>추론 근거:</strong> 지상 10층(floors_above 10)·양방향 나선 램프에서 9F→10F 최상부 회전 구간 위에 지붕이 없고(ramp_open_section true — A-334 횡단면도-3·4, A-312 지붕평면도), 건축도면 A-133 지상10층 주차계획도에 '스노우멜팅 설치부분(전기도면 참조)', A-606 램프 마감 '스노우멜팅', A-276 '스노우멜팅(10층)'이 표기돼 있어 ramp_snow_melting true로 🟢(실사 포인트 표시)다. 다만 2021.03 설계 단계 건축도면 표기이고 전기도면이 패키지에 없어 설계 용량·판넬·전용 변압기·센서와 준공 반영 여부는 확인되지 않았다.</li>
+<li><strong>DD 확인 포인트:</strong></li>
+<li>스노우멜팅 준공 시공 여부와 실제 설치 범위(A-133 별 해치 구간 = 9F→10F 회전 전체) 현장 확인 — 설계 단계 표기만 있음</li>
+<li>전기도면(간선·분전반 계통도·단선결선도)으로 설계 용량(kW)·판넬·전용 변압기 여부와 동시 가동 부하율 확인</li>
+<li>온도·강설 센서 자동 제어 동작, 수동 상시 통전 여부, 방재실 연동·고장 경보</li>
+<li>램프 트렌치·드레인 동결과 녹은 물의 재결빙, 하부 층 측면 개방부 눈 들이침</li>
+<li>10F 옥상주차장 스노우멜팅 비설치 구간의 제설 계획과 제설제 사용(SP10 방수층 영향)</li>
+<li>겨울철 램프 통제·미끄럼 사고 이력</li>
+</ul>
+<h3>🟢 SP14. 화물차 동선 통과 높이 부족 [main] 📐벡터 측정</h3>
+<ul>
+<li><strong>📐벡터 측정 입력:</strong> 화물차 동선 최소 통과 높이 (main) = 4.9m — 건축도면 - 인천 서구 그레이트 원창 물류센터_20 · page 176, sheet_no A-606 <a href="crops/vector_truck_clearance_1F_dock_A606.png" target="_blank">근거</a> (도면에 치수로 적힌 값이 아니라 벡터 PDF 좌표로 잰 값)</li>
+<li><strong>판정 입력:</strong> truck_route_clearance_m=4.9</li>
+<li><strong>적용 임계값:</strong> truck_route_clearance.red=3.9 (default, 검증)</li>
+<li><strong>추론 근거:</strong> truck_route_clearance_m 4.9는 A-606 확대단면도-6의 벡터 좌표 측정값 기준(도면 표기 아님)이다 — 1F 화물주차장 아스콘 포장 상면(FL-1,000)에서 2F 사무실-1 슬래브 하부 보 하단까지. 기준 3.9 이상이라 🟢(실사 포인트 표시)다. 도면 표기 4,320은 1F FL(도크 바닥) 기준이라 트럭 바닥 기준이 아니고, 보는 슬래브 하단보다 약 0.3m 더 내려온다(A-606·A-333).</li>
+<li><strong>DD 확인 포인트:</strong></li>
+<li>1F 화물주차장 접안 위치의 보·배관·조명·스프링클러 하단 실측 — 4.9는 보 하단까지의 벡터 측정값으로 설비 하단 미반영</li>
+<li>1F 차로 진입부 '상부 미세먼지 저감장치' 하단 높이 실측</li>
+<li>1F 차로(Y7~Y8) 위 3F 차로 슬래브 하부 높이와 램프 회전 구간 종단 곡선부 여유</li>
+<li>1F 접안 위치에서 윙바디 윙 개폐 가능 여부와 임차인 운영 차종(윙바디·냉동탑차·컨테이너 섀시)</li>
+<li>높이 제한 표지·높이제한바 위치와 표기 높이, 보 하부 충돌 흔적</li>
+</ul>
+<h3>⚪ CL01. 냉동설비·냉매 리스크 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 입력 미확인 — 미확인 입력: 냉매 종류 (main)</li>
+<li><strong>판정 입력:</strong> building_age=3, has_cold=있음, refrigerant=—</li>
+<li><strong>적용 임계값:</strong> cold_refrigeration_age.red=15 (default, 검증)</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 냉동기 형식·냉매 종류와 고압가스 허가·검사 이력 — 기계 준공도면 확보; 냉동설비 소유(임대인/임차인)와 철거·원상복구 책임; 냉매 회수·폐기 계획과 고압가스 변경 인허가가 컨버전 일정에 반영됐는지; 도면 표제란 '북항물류센터 신축공사' — 같은 이름의 실사 사례(golden bukhang)가 있으면 냉동설비 기재 대조</li>
+</ul>
+<h3>⚪ CL02. 바닥 동상 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 입력 미확인 — 미확인 입력: 저온동 바닥 동상 방지 설비 (main)</li>
+<li><strong>판정 입력:</strong> cold_floor_heave_protection=—, has_cold=있음</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 1F 바닥 동상 방지 설비(히팅 코일·통기관) 유무 — 기계도면·현장 확인; 1F 바닥 레벨 측정과 균열·들뜸 흔적; 컨버전 견적에 1F 바닥 보수가 포함됐는지</li>
+</ul>
+<h3>⚪ CL03. 단열 패널 열화·결로 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 임계값 미정 — 미확인 입력: thresholds.yaml: CL03 red/yellow</li>
+<li><strong>판정 입력:</strong> building_age=3, has_cold=있음</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 단열 패널·뿜칠 결로·결빙 흔적과 도어·도크씰 기밀 상태; 1차·2차 전환 사이 저온층과 상온층이 맞닿는 층(예: 4F/5F, 7F/8F)의 천정·바닥 열교 대책이 견적에 있는지(conversion_cases.yaml 석남 SNK 사례)</li>
+</ul>
+<h3>⚪ FR01. 패널 심재 가연성 [main]</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 입력 미확인 — 미확인 입력: 지붕 패널 심재 (main)</li>
+<li><strong>판정 입력:</strong> panel_combustibility=불연, roof_panel_combustibility=—</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 지붕 구조가 RC 슬래브로 전 구간 동일한지(패널 지붕 구간 유무) 확인 — 확인되면 roof_panel_core 비해당 처리; 외벽 글라스울 패널 시험성적서·납품서; 작업장·도크 벽체 PIR 패널 등 내부 패널 심재와 컨버전 후 재구획 패널 사양</li>
+</ul>
+<h3>⚪ FR03. 스프링클러 형식 부적합 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 주장값 기반 🟢 격하(†IM 기준) — 미확인 입력: —</li>
+<li><strong>판정 입력:</strong> sprinkler_type=준비작동식, warehouse_floors.clear_height_m.max=8.55</li>
+<li><strong>적용 임계값:</strong> sprinkler_esfr_clear_height.red=13.7 (default, 검증)</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 소방 준공도면(헤드 형식·설치 높이·수원·펌프); 컨버전 소방설계와 임차인 랙·메자닌 계획 대비 인랙 헤드 추가 계획; IM의 In-Rack 분기배관·밸브 선반영 주장(claim:11·14) 현장 확인</li>
+</ul>
+<h3>⚪ FR06. 오버헤드도어 하부 살수장애 [main]</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 입력 미확인 — 미확인 입력: 오버헤드도어 하부 스프링클러 살수장애(헤드 미설치) (main)</li>
+<li><strong>판정 입력:</strong> ohd_sprinkler_gap=—</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 소방 평면도의 OHD 하부(문 안쪽) 헤드 유무와 개방 시 간섭; 컨버전 OHD 교체 설계에 하부 헤드(측벽형·드라이펜던트) 반영 여부; 현 저온 운영 중 출입문·유니트쿨러 주변 미경계구역</li>
+</ul>
+<h3>⚪ G01. 배관 노후 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 주장값 기반 🟢 격하(†IM 기준) — 미확인 입력: —</li>
+<li><strong>판정 입력:</strong> building_age=3</li>
+<li><strong>적용 임계값:</strong> aging_piping.red=30 (default, 검증)</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 건축물대장 사용승인일로 준공연도 확정(IM 주장값 2023 대체) — 확정 시 G01~G10 재판정; 기계(배관) 준공도면 확보 — 본 도면 세트에 기계도면 없음; 하자보수 보증 잔여기간과 준공 후 누수·배관 하자 처리 내역; 보유기간(holding_years) 입력 — 보유기간 말 판정용</li>
+</ul>
+<h3>⚪ G02. 수변전설비 노후 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 주장값 기반 🟢 격하(†IM 기준) — 미확인 입력: —</li>
+<li><strong>판정 입력:</strong> building_age=3</li>
+<li><strong>적용 임계값:</strong> aging_substation.red=20 (default, 검증)</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 단선결선도·수전 용량과 최대수요전력 실적; 컨버전 후 저온 전용 변압기 휴지·한전 계약전력 변경 계획(conversion_cases.yaml 상봉리 사례 — 실사 기재); 변압기 제조연도·절연유 분석; 사용승인일 확인 후 연식 재판정</li>
+</ul>
+<h3>⚪ G03. 화물용 승강기·수직반송기 노후 [main]</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 입력 미확인 — 미확인 입력: 수직반송기 대수 (main)</li>
+<li><strong>판정 입력:</strong> freight_elevator_count=0, vrc_count=—</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 수직반송기 설치 여부·대수·소유(임차인 설치분 원상복구 조건) — 기계도면·현장 확인; 승용 승강기의 화물 운반 사용 여부와 고장 이력</li>
+</ul>
+<h3>⚪ G04. 비상발전기 신뢰성 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 주장값 기반 🟢 격하(†IM 기준) — 미확인 입력: —</li>
+<li><strong>판정 입력:</strong> building_age=3</li>
+<li><strong>적용 임계값:</strong> aging_generator.red=30 (default, 검증)</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 비상발전기 용량과 냉동설비 비상부하 포함 여부; 부하 운전 시험 기록; 사용승인일 확인 후 연식 재판정</li>
+</ul>
+<h3>⚪ G05. 스프링클러·제연 노후 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 주장값 기반 🟢 격하(†IM 기준) — 미확인 입력: —</li>
+<li><strong>판정 입력:</strong> building_age=3</li>
+<li><strong>적용 임계값:</strong> aging_fire_system.red=20 (default, 검증)</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 소방 준공도면과 최근 종합정밀점검 지적·시정 여부; 컨버전 소방설계(헤드 형식·수원·펌프) 도서와 소방 인허가 일정; 사용승인일 확인 후 연식 재판정</li>
+</ul>
+<h3>⚪ G06. 지붕 방수·배수 열화 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 주장값 기반 🟢 격하(†IM 기준) — 미확인 입력: —</li>
+<li><strong>판정 입력:</strong> building_age=3</li>
+<li><strong>적용 임계값:</strong> aging_roof.red=15 (default, 검증)</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 옥상주차장 방수층·보호층 사양과 균열·누수 흔적, 9F 천장 누수 이력 — 9F 창고 위 데크 구간은 SP10과 같은 부위; 준공 후 첫 장마·첫 겨울 누수 하자 처리 내역; 태양광 설치 여부(전기도면 없음); 사용승인일 확인 후 연식 재판정</li>
+</ul>
+<h3>⚪ G07. 야드·램프 포장 열화 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 주장값 기반 🟢 격하(†IM 기준) — 미확인 입력: —</li>
+<li><strong>판정 입력:</strong> building_age=3</li>
+<li><strong>적용 임계값:</strong> aging_pavement.red=20 (default, 검증); aging_pavement.yellow=10 (default, 검증)</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 램프·하역장 바닥 균열·박리와 신축이음·배수 상태; 하자보수 기간 잔여 여부; 사용승인일 확인 후 연식 재판정</li>
+</ul>
+<h3>⚪ G08. 석면 함유 가능성 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 주장값 기반 🟢 격하(†IM 기준) — 미확인 입력: —</li>
+<li><strong>판정 입력:</strong> regulation_flags.asbestos_total_ban_2009=없음</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 건축물대장 사용승인일 확인; 컨버전 해체심의 서류의 석면 조사 결과(IM claim:4 해체심의 완료 주장)</li>
+</ul>
+<h3>⚪ G09. 법규 적합성·용도변경 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 주장값 기반 🟢 격하(†IM 기준) — 미확인 입력: —</li>
+<li><strong>판정 입력:</strong> building_age=3</li>
+<li><strong>적용 임계값:</strong> aging_compliance.yellow=20 (default, 검증)</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 대수선 허가서(취득 여부·조건)와 해체심의 결과 원본; 건축물대장 위반 사항·용도 현황; 사용승인일 확인 후 연식 재판정</li>
+</ul>
+<h3>⚪ G10. CapEx 종합 [main] †IM 기준</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 주장값 기반 🟢 격하(†IM 기준) — 미확인 입력: —</li>
+<li><strong>판정 입력:</strong> building_age=3</li>
+<li><strong>적용 임계값:</strong> aging_capex.yellow=15 (default, 검증)</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 컨버전 공사 도급 견적과 예비비, 사업주 직발주분(설계·인허가·감리·전기·소방) 범위; PCA 장기 CAPEX 계획표; 매도인 하자보수 보증 잔여기간과 컨버전 후 하자 책임 구분</li>
+</ul>
+<h3>⚪ SP01. 바닥하중 미달 [main]</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 입력 미확인 — 미확인 입력: 바닥 설계하중 (main 1F), 바닥 설계하중 (main 3F), 바닥 설계하중 (main 4F), 바닥 설계하중 (main 5F), 바닥 설계하중 (main 6F), 바닥 설계하중 (main 7F), 바닥 설계하중 (main 8F), 바닥 설계하중 (main 9F)</li>
+<li><strong>판정 입력:</strong> warehouse_floors.floor_load_tpm2.min=—</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 구조일반사항 설계하중표의 층별 값(1F·3~9F); 저온 단열층(바닥 THK200 우레탄) 위 슬래브 마감 하중과 전환 후 바닥 재시공 여부; 바닥 균열·처짐 흔적</li>
+</ul>
+<h3>⚪ SP05. 램프·차량 접근 제약 [main]</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 입력 미확인 — 미확인 입력: 램프 경사 (main)</li>
+<li><strong>판정 입력:</strong> floors_above=10, ramp_slope_pct=—, ramp_type=양방향, ramp_width_m=14.0</li>
+<li><strong>적용 임계값:</strong> ramp_width.red=7.5 (ramp_type=양방향, 검증)</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 램프 확대평면·단면도(A-1201~1208) 또는 준공도면으로 경사(곡선 내측·외측·직선부) 확인; 최상부 오픈 램프 스노우멜팅(A-133 설계 표기)의 준공 시공·작동 여부 — 상세는 SP12; IM '1방향 램프' 기재와 도면 양방향 표기 차이 현장 확인; 40FT·세미트레일러의 곡선부 교행과 램프→하역장 진입 회전</li>
+</ul>
+<h3>⚪ SP09. 하역 동선 기둥 간섭 [main]</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 입력 미확인 — 미확인 입력: 램프→하역장 동선 기둥 간섭(대형차) (main 3F), 램프→하역장 동선 기둥 간섭(대형차) (main 4F), 램프→하역장 동선 기둥 간섭(대형차) (main 5F), 램프→하역장 동선 기둥 간섭(대형차) (main 6F), 램프→하역장 동선 기둥 간섭(대형차) (main 7F), 램프→하역장 동선 기둥 간섭(대형차) (main 8F), 램프→하역장 동선 기둥 간섭(대형차) (main 9F)</li>
+<li><strong>판정 입력:</strong> floors_with_dock_column_conflict=—</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 3~9F 램프 착지부→하역장 차로 진입 구간 대형차 회전 궤적; 개구부 양끝 기둥의 기둥보호대 설치 여부; 전환 후 층별 임차인 차량 구성(40FT 비중)</li>
+</ul>
+<h3>⚪ V02. 핵심 스펙 미확인</h3>
+<ul>
+<li><strong>판정 보류 사유:</strong> 임계값 미정 — 미확인 입력: thresholds.yaml: V02 red/yellow</li>
+<li><strong>판정 입력:</strong> v02.unconfirmed_ratio=0.242</li>
+<li><strong>DD 확인 포인트:</strong> 미확인 입력 확보; 구조·기계·전기·소방 준공도면 일괄 요청(현 도면은 2021.03 설계 단계 건축도면); 건축물대장·사용승인서; 확보 불가 항목은 현장 실사 범위에 포함</li>
+</ul>
+<h2>6. 리스크 상관관계</h2>
+<ul>
+<li>상관관계 맵에 정의된 관계 중 양쪽이 모두 활성인 쌍이 없다.</li>
+</ul>
+<h2>7. DD 체크리스트</h2>
+<p>판정 보류(⚪) 항목을 먼저, 미확인 사유별로 묶었다. 자료 요청은 <code>wonchang_data_request.md</code> 참조.</p>
+<p><strong>A. 도면없음 — 해당 도면이 패키지에 없음(자료 요청)</strong>
+- [ ] 기계(냉동) 준공도면 — 냉매 종류·냉동기 형식(CL01 ⚪ 해소), 1F 바닥 동상 방지 설비(CL02 ⚪ 해소), 냉동설비 소유와 철거·냉매 회수 책임(CL04), 창고 기계 환기 설비(1F·3~9F 미확인 — 상온 전환 후 환기 검토용)
+- [ ] 소방 준공도면 — OHD 하부 헤드 유무(FR06 ⚪ 해소), 스프링클러 형식(FR03, 현재 IM 주장값 준비작동식), 컨버전 소방설계와 신설 배관 높이(SP02)
+- [ ] 구조도면(구조일반사항 설계하중표) — 1F·3~9F 바닥 설계하중(SP01 ⚪ 해소), 10F 옥상주차장 데크 설계 차량하중(SP10)
+- [ ] 전기 단선결선도·간선 계통도 — 수전·변압기 용량, 비상발전기 부하 범위(G02·G04), 전환 후 계약전력 변경 계획(CL04), 스노우멜팅 설계 용량·판넬·전용 변압기(SP12)</p>
+<p><strong>B. 미기재 — 건축도면에 기재 없음(매도자 자료·현장 실사·PCA)</strong>
+- [ ] 램프 경사(곡선 내측·외측·직선부) — 램프 확대평면·단면도 또는 준공도면(SP05 ⚪ 해소)
+- [ ] 3~9F 램프 착지부→하역장 진입 대형차 회전 궤적과 기둥 간섭(SP09 ⚪ 해소)
+- [ ] 수직반송기 설치 여부·대수·소유(G03 ⚪ 해소)
+- [ ] 지붕 패널 구간 유무와 심재 — RC 슬래브 전 구간이면 비해당 처리(FR01 ⚪ 해소)
+- [ ] 1F 차로 진입부 '상부 미세먼지 저감장치' 설치 높이(SP14)</p>
+<p><strong>C. IM 주장값 기반 보류(†IM 기준) — 원자료 대조</strong>
+- [ ] 건축물대장·사용승인서 — 준공연도(IM 2023) 확정 시 G01·G02·G04~G10 재판정
+- [ ] 저온 면적·저온 비율(IM 100%) 원자료 — CL04·FR04 입력
+- [ ] 스프링클러 형식(IM 준비작동식) — 소방 준공도면·완공검사필증으로 확인(FR03)</p>
+<p><strong>D. 임계값 미정</strong>
+- [ ] CL03·V02 임계값(thresholds.yaml) — 리뷰 서버 /thresholds에서 사용자 확인 필요</p>
+<p><strong>E. 발동 룰 확인 사항(🔴·여유 없는 🟢·DD 표시 🟢)</strong>
+- [ ] 전환 증빙 — 대수선 허가서·해체심의 결과·착공필증·도급 견적서(예비비·직발주분 포함). 확인 전까지 CL04·FR04는 하향하지 않는다
+- [ ] 층별 배관 하단 실측 유효고, 특히 9F(SP02)
+- [ ] 단지 진입로(SP13) — 세미트레일러·40FT 진입·진출 궤적(남측 20m도로 우회전 진입, 냉각탑 아일랜드 주변 진입 4.5 / 진출 4.0, 진출입구 R=13.0m), 방향별 1차로 구간의 고장·대기 차량 시 교행·우회 가능 여부, 공로 접속부 대기 공간, 진입로 확보 근거(토지이용계획확인원·도로점용허가서). 8.0m 교행 기준을 일방 분리 차로에 적용하는 한계는 사용자 판단 사항
+- [ ] 10F 옥상주차장 방수층·신축이음·드레인과 9F 천정 누수 흔적, 하부 면적 📐벡터 측정값 실측 확인(SP10)
+- [ ] 스노우멜팅 준공 시공·작동 여부와 센서 제어(SP12 — 설계 단계 표기만 있음)
+- [ ] 1F 접안 위치 보·설비 하단 실측과 윙 개폐 가능 여부, 📐벡터 측정 통과 높이 확인(SP14)
+- [ ] A-108 R=12.0m 표기 위치와 40FT·세미트레일러 회전 궤적(SP08), 화물주차 TYPE별 접안 깊이(SP06)
+- [ ] 도크 벽 PIR 패널 범위·시험성적서(FR01 외벽 판정 전제), 도크레벨러 수량·소유(SP04)
+- [ ] IM As-is·To-be 면적표 분리, 창고 깊이·램프 통행 방식 소명(V01)</p>
+<h2>부록 A. 필드별 추출 근거</h2>
+<p>§1 표의 출처 열과 <code>w2_05_confirmed_spec.json</code> 참조. 도면 판독값은 [근거] 링크로 크롭 이미지를 연다.</p>
+<h2>부록 B. 미검증 연쇄 제안</h2>
+<ul>
+<li>['CL04', 'FR04']: 전환 공사 중 화재·공사 지연 — 맵에 없는 연쇄 — 미검증 제안. 사업계획이 저온→상온 전환(CL04)에 기대고, 그 공사 범위가 전 창고층 우레탄 뿜칠 단열재·챔버 철거다(FR04, IM claim:1 미시공). 철거 중 절단·용접 화기 작업이 화재 하중이 큰 단열재 옆에서 일어나고, 단계 공사(IM claim:2·3) 동안 운영 중인 층과 공사층이 한 건물에 공존한다. 화재가 나면 손실과 함께 전환 일정(인출 후 12개월 사용승인 조건, claim:5)이 밀려 공실 기간이 길어진다. 화기 관리 계획·공사보험·단계별 화재 구획은 DD 확인 사항이다.</li>
+<li>['CL04', 'SP02']: 전환 후 임대 경쟁력 가정 훼손 — 맵에 없는 연쇄 — 미검증 제안. 전환 후 '프라임급 상온' 임대를 가정하지만(IM claim:7, 주장) 보 하단 기준 유효층고 상한이 이미 기준 언저리이고 9F는 기준 미만이다(SP02). 저온설비 철거로 유니트쿨러·배관 하단은 회복될 수 있으나 보 하단 상한은 바뀌지 않고, 전환 공사로 새로 까는 스프링클러 배관이 유효고를 다시 깎을 수 있다. 9F는 위가 옥상주차장 데크라(SP10 🟢 DD) 데크 보 때문에 유효고가 낮고 누수 노출도 겹친다. 전환 공사비를 들이고도 고단 랙 임차인 유치가 제약되면 전환 후 임대료 가정이 흔들린다 — 전환 설계도의 배관 높이 확인이 필요하다.</li>
+<li>['CL04', 'SP13']: 전환 후 대형차 동선 정체 — 맵에 없는 연쇄 — 미검증 제안. 저온 운영 차량 위주에서 상온 전환(CL04, IM claim:0 미시공) 후 세미트레일러·40FT 비중이 커지면, 단지 진입로가 진입·진출 방향별 1차로(진입 4.5 / 진출 4.0, A-108)라 고장·대기 차량 하나가 그 방향 동선 전체를 막고 추월·우회 공간이 없다(SP13). 기준 8.0은 양방향 교행 폭이라 일방 분리 차로에 그대로 맞지 않지만, 냉각탑 아일랜드 주변 곡선과 진출입구 R=13.0m에서 대형차 궤적이 나오는지는 확인되지 않았다. 전환 후 임차 수요 가정(IM claim:13)이 대형차 운영 임차인을 전제로 하면 진입 정체가 임대 경쟁력을 깎을 수 있다 — 대형차 궤적 검토와 피크 시간 대기 공간 확인이 DD 사항이다.</li>
+</ul>
+<h2>갱신 이력</h2>
+<table>
+<thead>
+<tr>
+<th>일시</th>
+<th>변경 사유</th>
+<th>재진입 지점</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-11-27T08:35:29+09:00</td>
+<td>[SP10·SP11·SP12·SP13·SP14 신규 입력 필드] 최신 룰 기준 재판정 — 10-22 평가 이후 추가된 필드(창고 상부 데크·램프 접합 하부 창고·오픈 램프·스노우멜팅·기계 환기·진입로 폭·통과 높이·Berth·야드 깊이) 보완 판독 반영 — 채팅 지시</td>
+<td>W2-⑤</td>
+</tr>
+</tbody>
+</table></div></main>
+
+</body>
+</html>

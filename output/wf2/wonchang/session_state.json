@@ -1,0 +1,128 @@
+{
+  "asset_id": "wonchang",
+  "state": "FINAL",
+  "mode": "정규",
+  "ruleset_version": "ruleset-untagged@7fb5838",
+  "created_at": "2026-10-16T13:04:44+09:00",
+  "history": [
+    {
+      "at": "2026-10-16T13:04:44+09:00",
+      "state": "INTAKE"
+    },
+    {
+      "at": "2026-10-16T13:32:48+09:00",
+      "state": "RECONCILED",
+      "note": "확인 38 / 자동확정 45"
+    },
+    {
+      "at": "2026-10-16T13:37:23+09:00",
+      "state": "RECONCILED",
+      "note": "확인 38 / 자동확정 45"
+    },
+    {
+      "at": "2026-10-16T13:37:37+09:00",
+      "state": "AWAITING_CONFIRMATION",
+      "note": "G2 대기: 확인 38 / 자동확정 45 / 서술형 16 / 미발견 룰 입력 28"
+    },
+    {
+      "at": "2026-10-22T17:33:43+09:00",
+      "state": "RECONCILED",
+      "note": "확인 38 / 자동확정 45"
+    },
+    {
+      "at": "2026-10-22T17:33:50+09:00",
+      "state": "AWAITING_CONFIRMATION",
+      "note": "G2 갱신: 유효층고 basis(보 하단) 반영 — 확인 38 / 자동확정 45 / 서술형 16 / 미발견 룰 입력 29"
+    },
+    {
+      "at": "2026-10-22T17:50:08+09:00",
+      "state": "PROFILED",
+      "note": "G2 반영"
+    },
+    {
+      "at": "2026-10-22T17:56:55+09:00",
+      "state": "EVALUATED",
+      "note": null
+    },
+    {
+      "at": "2026-10-22T18:00:23+09:00",
+      "state": "REPORT_DRAFT",
+      "note": null
+    },
+    {
+      "at": "2026-10-22T18:01:00+09:00",
+      "state": "AWAITING_REVIEW",
+      "note": null
+    },
+    {
+      "at": "2026-11-27T08:35:29+09:00",
+      "state": "AWAITING_CONFIRMATION",
+      "note": "G3 피드백 → W2-⑤"
+    },
+    {
+      "at": "2026-11-27T08:53:12+09:00",
+      "state": "RECONCILED",
+      "note": "확인 58 / 자동확정 45"
+    },
+    {
+      "at": "2026-11-27T08:53:30+09:00",
+      "state": "AWAITING_CONFIRMATION",
+      "note": "G2 재판정: 신규 필드 보완 판독 — 확인 58(기존 38 미리 채움 + 신규 20) / 자동확정 45 / 서술형 16 / 미발견 룰 입력 37"
+    },
+    {
+      "at": "2026-12-02T15:27:57+09:00",
+      "state": "PROFILED",
+      "note": "G2 반영"
+    },
+    {
+      "at": "2026-12-02T15:28:01+09:00",
+      "state": "PROFILED",
+      "note": "G2 재판정 반영(채팅: 도면 > IM)"
+    },
+    {
+      "at": "2026-12-02T15:32:16+09:00",
+      "state": "EVALUATED",
+      "note": null
+    },
+    {
+      "at": "2026-12-02T15:32:47+09:00",
+      "state": "EVALUATED",
+      "note": "재판정: SP10~SP14 반영"
+    },
+    {
+      "at": "2026-12-02T15:34:09+09:00",
+      "state": "REPORT_DRAFT",
+      "note": null
+    },
+    {
+      "at": "2026-12-02T15:34:31+09:00",
+      "state": "REPORT_DRAFT",
+      "note": null
+    },
+    {
+      "at": "2026-12-02T15:34:31+09:00",
+      "state": "REPORT_DRAFT",
+      "note": "재판정 보고서"
+    },
+    {
+      "at": "2026-12-02T15:34:32+09:00",
+      "state": "AWAITING_REVIEW",
+      "note": "G3 대기(재판정)"
+    },
+    {
+      "at": "2026-12-02T15:57:11+09:00",
+      "state": "FINAL",
+      "note": "G3 승인"
+    }
+  ],
+  "halt_reason": null,
+  "revisions": [
+    {
+      "at": "2026-11-27T08:35:29+09:00",
+      "reason": "[SP10·SP11·SP12·SP13·SP14 신규 입력 필드] 최신 룰 기준 재판정 — 10-22 평가 이후 추가된 필드(창고 상부 데크·램프 접합 하부 창고·오픈 램프·스노우멜팅·기계 환기·진입로 폭·통과 높이·Berth·야드 깊이) 보완 판독 반영 — 채팅 지시",
+      "reentry": "W2-⑤"
+    }
+  ],
+  "final_report": "wonchang_logistics_risk_report_final.md",
+  "final_report_html": "wonchang_logistics_risk_report_final.html"
+}

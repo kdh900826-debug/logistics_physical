@@ -1,0 +1,65 @@
+{
+  "file": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+  "page": 176,
+  "name": "a606_scale_3F_4F",
+  "method": "vector",
+  "precision": "approx",
+  "scale_mm_per_pt": 141.11,
+  "scale_source": "A3 : 1/400 · 용지 A3",
+  "coord": "PDF 원본(회전 전) pt",
+  "d1": {
+    "mode": "parallel",
+    "distance_m": 9.98,
+    "distance_pt": 70.74,
+    "angle_diff_deg": 0.0,
+    "seg_a": {
+      "pt": [
+        327.96,
+        641.84,
+        285.48,
+        641.84
+      ],
+      "length_m": 5.99,
+      "angle_deg": 0.0
+    },
+    "seg_b": {
+      "pt": [
+        327.96,
+        571.1,
+        285.48,
+        571.1
+      ],
+      "length_m": 5.99,
+      "angle_deg": 0.0
+    },
+    "snap_pt": [
+      [
+        312.0,
+        641.84
+      ],
+      [
+        312.0,
+        571.1
+      ]
+    ],
+    "snap_dist_pt": [
+      0.0,
+      0.0
+    ],
+    "dir_deg": 0.0
+  },
+  "overlay": "output/wf2/wonchang/crops/vector_a606_scale_3F_4F.png",
+  "bbox": [
+    312.0,
+    571.1,
+    312.0,
+    641.8
+  ],
+  "bbox_raw": [
+    312.0,
+    571.1,
+    312.0,
+    641.8
+  ],
+  "note": "벡터 좌표 측정: 선 사이 수직거리 9.98m. 축척 141.1mm/pt(A3 : 1/400 · 용지 A3). 도면 치수 표기 아님"
+}

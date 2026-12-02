@@ -1,0 +1,3341 @@
+{
+  "asset_id": "wonchang",
+  "record_type": "confirmed",
+  "asset": {
+    "site_area_m2": [
+      {
+        "value": 27351.5,
+        "unit": "m2",
+        "raw_text": "대지면적 27,351.50㎡",
+        "precision": "exact",
+        "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+        "source_locator": {
+          "page": 6,
+          "sheet_no": "A-101",
+          "bbox": [
+            172.2,
+            124.2,
+            222.2,
+            136.1
+          ],
+          "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r0c0.png",
+          "tile_box": [
+            0.329,
+            0.237,
+            0.424,
+            0.26
+          ],
+          "crop": "output/wf2/wonchang/crops/asset_x_x_site_area_m2_0.png"
+        },
+        "method": "vision",
+        "confidence": "low",
+        "source_grade": "확정",
+        "status": "확정(교차)"
+      }
+    ],
+    "truck_yard_depth_m": [
+      {
+        "value": 13.0,
+        "unit": "m",
+        "raw_text": "\"A\"TYPE 화물주차장 Y6~Y7 13,000",
+        "precision": "exact",
+        "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+        "source_locator": {
+          "page": 178,
+          "sheet_no": "A-702",
+          "bbox": [
+            85.4,
+            352.9,
+            94.3,
+            373.1
+          ],
+          "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p178/r0c0.png",
+          "tile_box": [
+            0.163,
+            0.674,
+            0.18,
+            0.713
+          ],
+          "crop": "output/wf2/wonchang/crops/asset_x_x_truck_yard_depth_m_0.png"
+        },
+        "method": "vision",
+        "confidence": "low",
+        "source_grade": "확정",
+        "status": "확정"
+      }
+    ]
+  },
+  "buildings": [
+    {
+      "building_id": "main",
+      "label": "주건축물 (물류센터)",
+      "phase": "원준공",
+      "fields": {
+        "column_span_x_m": [
+          {
+            "value": 11.0,
+            "unit": "m",
+            "raw_text": "X5~X18 11,000 ×12 (132,000)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 96,
+              "sheet_no": "A-302",
+              "bbox": [
+                432.3,
+                157.6,
+                840.5,
+                166.4
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p096/r0c1.png",
+              "tile_box": [
+                0,
+                0.301,
+                0.705,
+                0.318
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_column_span_x_m_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정(교차)"
+          }
+        ],
+        "floors_above": [
+          {
+            "value": 10,
+            "unit": "floor",
+            "raw_text": "지하1층, 지상 10층 (사무실 2개층 + 창고 8개층), 높이 : 87m",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 6,
+              "sheet_no": "A-101",
+              "bbox": [
+                172.2,
+                290.0,
+                394.9,
+                301.9
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r0c0.png",
+              "tile_box": [
+                0.329,
+                0.554,
+                0.754,
+                0.577
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_floors_above_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정(교차)"
+          }
+        ],
+        "floors_below": [
+          {
+            "value": 1,
+            "unit": "floor",
+            "raw_text": "지하1층, 지상 10층",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 6,
+              "sheet_no": "A-101",
+              "bbox": [
+                172.2,
+                290.0,
+                394.9,
+                301.9
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r0c0.png",
+              "tile_box": [
+                0.329,
+                0.554,
+                0.754,
+                0.577
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_floors_below_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정(교차)"
+          }
+        ],
+        "gross_floor_area_m2": [
+          {
+            "value": 111934.06,
+            "unit": "m2",
+            "raw_text": "연면적 합계 111,934.06㎡ (주건축물)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 6,
+              "sheet_no": "A-101",
+              "bbox": [
+                172.2,
+                200.7,
+                226.8,
+                212.6
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r0c0.png",
+              "tile_box": [
+                0.329,
+                0.383,
+                0.433,
+                0.406
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_gross_floor_area_m2_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정(교차)"
+          }
+        ],
+        "cold_area_m2": [
+          {
+            "value": 37894.2135,
+            "unit": "m2",
+            "raw_text": "저온창고(Storage) 합계 11,463",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 14,
+              "table": 1,
+              "row": 13
+            },
+            "method": "im_text",
+            "confidence": "medium",
+            "source_grade": "IM주장",
+            "status": "주장값"
+          }
+        ],
+        "cold_insulation_material": [
+          {
+            "value": "우레탄",
+            "unit": null,
+            "raw_text": "천 정 단 열 250mm (저온창고) - C1 / THK250 우레탄뿜칠; 바닥 THK200 우레탄뿜칠",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 49,
+              "sheet_no": "A-185",
+              "bbox": [
+                790.4,
+                86.9,
+                960.7,
+                100.7
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p049/r0c1.png",
+              "tile_box": [
+                0.609,
+                0.166,
+                0.935,
+                0.192
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_cold_insulation_material_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "cold_ratio_pct": [
+          {
+            "value": 100.0,
+            "unit": "pct",
+            "raw_text": "100% 저온물류센터→ 100% 상온물류센터로전환예정",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 6,
+              "table": 1,
+              "row": 6
+            },
+            "method": "im_text",
+            "confidence": "medium",
+            "source_grade": "IM주장",
+            "status": "주장값"
+          }
+        ],
+        "column_span_y_m": [
+          {
+            "value": 11.0,
+            "unit": "m",
+            "raw_text": "Y 치수열 9,600 / 11,000×4 / 13,000 / 14,000",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 96,
+              "sheet_no": "A-302",
+              "bbox": [
+                111.9,
+                399.3,
+                120.8,
+                612.5
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p096/r0c0.png",
+              "tile_box": [
+                0.214,
+                0.763,
+                0.231,
+                1
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_column_span_y_m_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "dock_count": [
+          {
+            "value": 192,
+            "unit": "ea",
+            "raw_text": "화물 3.1X11.0m: 지상1층 24대(화물 대기주차 27면 확보), 지상3~9층 각 24대, 지상10층 28대, 합계 220대",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 22,
+              "sheet_no": "A-131",
+              "bbox": [
+                165.4,
+                781.5,
+                201.5,
+                796.9
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p022/r1c0.png",
+              "tile_box": [
+                0.316,
+                0.837,
+                0.385,
+                0.878
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_dock_count_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "dock_leveler_count": [
+          {
+            "value": 16,
+            "unit": "ea",
+            "raw_text": "QUANTITY 16 SET W2000 X H4000 X D600 D/L-1",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 188,
+              "sheet_no": "A-731",
+              "bbox": [
+                872.4,
+                780.1,
+                902.8,
+                792.0
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p188/r1c1.png",
+              "tile_box": [
+                0.766,
+                0.833,
+                0.824,
+                0.865
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_dock_leveler_count_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "fire_compartment_max_m2": [
+          {
+            "value": 1925.27,
+            "unit": "m2",
+            "raw_text": "1,925.27㎡ (저온창고 중앙 구획)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 31,
+              "sheet_no": "A-154",
+              "bbox": [
+                633.0,
+                543.6,
+                678.4,
+                555.5
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p031/r1c1.png",
+              "tile_box": [
+                0.309,
+                0.195,
+                0.396,
+                0.227
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_fire_compartment_max_m2_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "freight_elevator_count": [
+          {
+            "value": 0,
+            "unit": "ea",
+            "raw_text": "승용 Elev.#1~#6 / 비상용 / 16인승/1200Kg",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 26,
+              "sheet_no": "A-141",
+              "bbox": [
+                72.9,
+                627.4,
+                115.0,
+                718.2
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p026/r1c0.png",
+              "tile_box": [
+                0.139,
+                0.421,
+                0.22,
+                0.666
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_freight_elevator_count_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "ramp_form": [
+          {
+            "value": "나선형",
+            "unit": null,
+            "raw_text": "타원형 2차로 램프, 층마다 '램프'(횡단면도)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 23,
+              "sheet_no": "A-132",
+              "bbox": [
+                312.3,
+                343.5,
+                375.0,
+                425.1
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p023/r0c0.png",
+              "tile_box": [
+                0.596,
+                0.656,
+                0.716,
+                0.812
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_ramp_form_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "ramp_width_m": [
+          {
+            "value": 14.0,
+            "unit": "m",
+            "raw_text": "14.0m (순수램프폭원), 0.85m(연석) 양측",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 13,
+              "sheet_no": "A-108",
+              "bbox": [
+                269.8,
+                282.3,
+                275.5,
+                289.4
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p013/r0c0.png",
+              "tile_box": [
+                0.515,
+                0.539,
+                0.526,
+                0.553
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_ramp_width_m_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "sprinkler_type": [
+          {
+            "value": "준비작동식",
+            "unit": null,
+            "raw_text": "준비작동식스프링클러, 분당80L/ 20분이상방수성능",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 36
+            },
+            "method": "im_text",
+            "confidence": "medium",
+            "source_grade": "IM주장",
+            "status": "주장값"
+          }
+        ],
+        "structure_type": [
+          {
+            "value": "복합",
+            "unit": null,
+            "raw_text": "구 조 철근콘크리트조, 철골조",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 6,
+              "sheet_no": "A-101",
+              "bbox": [
+                172.2,
+                264.6,
+                260.6,
+                276.5
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r0c0.png",
+              "tile_box": [
+                0.329,
+                0.505,
+                0.498,
+                0.528
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_structure_type_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "terrain_multi_level_access": [
+          {
+            "value": false,
+            "unit": null,
+            "raw_text": "G.L EL.+7.50 / 1F FL EL.+8.50, 도로 FH:+6.84~+7.50",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 10,
+              "sheet_no": "A-105",
+              "bbox": [
+                102.9,
+                742.1,
+                130.1,
+                764.9
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p010/r1c0.png",
+              "tile_box": [
+                0.197,
+                0.731,
+                0.248,
+                0.792
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_terrain_multi_level_access_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "completion_year": [
+          {
+            "value": 2023,
+            "unit": "year",
+            "raw_text": "준공일 2023년11월 (본프로젝트)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+            "source_locator": {
+              "page": 42,
+              "table": 1,
+              "row": 5
+            },
+            "method": "im_text",
+            "confidence": "medium",
+            "source_grade": "IM주장",
+            "status": "주장값"
+          }
+        ],
+        "ramp_type": [
+          {
+            "value": "양방향",
+            "unit": null,
+            "raw_text": "RAMP 내려감 / RAMP 올라옴 (A-132 곡선부), RAMP 올라감 / RAMP 내려옴 (A-132 직선부), 범례 진입동선(차량) 실선·진출동선(차량) 점선",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 23,
+              "sheet_no": "A-132",
+              "bbox": [
+                312.1,
+                343.5,
+                330.0,
+                377.8
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p023/r0c0.png",
+              "tile_box": [
+                0.596,
+                0.656,
+                0.63,
+                0.722
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_ramp_type_1.png"
+            },
+            "method": "vision_hinted",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "turning_radius_m": [
+          {
+            "value": 12.5,
+            "unit": "m",
+            "raw_text": "R=12.5m (램프 곡선부)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 13,
+              "sheet_no": "A-108",
+              "bbox": [
+                266.2,
+                292.0,
+                275.3,
+                301.1
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p013/r0c0.png",
+              "tile_box": [
+                0.508,
+                0.558,
+                0.526,
+                0.575
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_turning_radius_m_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "wall_panel_core": [
+          {
+            "value": "글라스울",
+            "unit": null,
+            "raw_text": "THK50 G/W 외벽패널 / INSULATION : GLASSWOOL (64K)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 206,
+              "sheet_no": "A-901",
+              "bbox": [
+                481.8,
+                207.6,
+                590.2,
+                218.2
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p206/r0c1.png",
+              "tile_box": [
+                0.02,
+                0.396,
+                0.227,
+                0.417
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_wall_panel_core_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "warehouse_depth_m": [
+          {
+            "value": 53.6,
+            "unit": "m",
+            "raw_text": "Y1~Y5 42,600 (A-405) + Y5~Y6 11,000 (A-403, 작업장)",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 115,
+              "sheet_no": "A-403",
+              "bbox": [
+                96.0,
+                520.0,
+                113.5,
+                630.0
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p115/r1c0.png",
+              "tile_box": [
+                0.183,
+                0.131,
+                0.217,
+                0.428
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_warehouse_depth_m_1.png"
+            },
+            "method": "vision_hinted",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ],
+        "cold_insulation_thickness_mm": [
+          {
+            "value": 250.0,
+            "unit": "mm",
+            "raw_text": "천 정 단 열 250mm (저온창고) - C1",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 49,
+              "sheet_no": "A-185",
+              "bbox": [
+                790.4,
+                86.9,
+                960.7,
+                100.7
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p049/r0c1.png",
+              "tile_box": [
+                0.609,
+                0.166,
+                0.935,
+                0.192
+              ],
+              "crop": "output/wf2/wonchang/crops/building_main_x_cold_insulation_thickness_mm_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정"
+          }
+        ]
+      },
+      "floors": [
+        {
+          "floor": "B1",
+          "fields": {
+            "area_m2": [
+              {
+                "value": 1377.11,
+                "unit": "m2",
+                "raw_text": "지하 1층 합계 1,377.11",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    160.5,
+                    466.0,
+                    556.0,
+                    477.9
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r0c0.png",
+                  "tile_box": [
+                    0.307,
+                    0.89,
+                    1,
+                    0.913
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_B1_area_m2_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 7.4,
+                "unit": "m",
+                "raw_text": "B1F~1F 7,400",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 173,
+                  "sheet_no": "A-603",
+                  "bbox": [
+                    139.2,
+                    731.6,
+                    149.0,
+                    746.4
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p173/r1c0.png",
+                  "tile_box": [
+                    0.266,
+                    0.702,
+                    0.285,
+                    0.742
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_B1_floor_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ],
+            "use": [
+              {
+                "value": "기계",
+                "unit": null,
+                "raw_text": "지하 1층 창고 425.35 / 기타공용(기계전기실) 951.76",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    160.5,
+                    466.0,
+                    556.0,
+                    477.9
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r0c0.png",
+                  "tile_box": [
+                    0.307,
+                    0.89,
+                    1,
+                    0.913
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_B1_use_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ]
+          }
+        },
+        {
+          "floor": "1F",
+          "fields": {
+            "area_m2": [
+              {
+                "value": 13343.91,
+                "unit": "m2",
+                "raw_text": "지상 1층 합계 13,343.91 (경비실 25.18 포함)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    514.1,
+                    513.4,
+                    556.1,
+                    525.3
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c1.png",
+                  "tile_box": [
+                    0.082,
+                    0.114,
+                    0.162,
+                    0.146
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_1F_area_m2_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "화물(11대)·화물(13대), FL. -1,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 22,
+                  "sheet_no": "A-131",
+                  "bbox": [
+                    529.5,
+                    353.3,
+                    615.5,
+                    417.8
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p022/r0c1.png",
+                  "tile_box": [
+                    0.111,
+                    0.675,
+                    0.275,
+                    0.798
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_1F_direct_truck_access_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 5.0,
+                "unit": "m",
+                "raw_text": "1F~2F 5,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 173,
+                  "sheet_no": "A-603",
+                  "bbox": [
+                    139.2,
+                    687.6,
+                    149.0,
+                    702.5
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p173/r1c0.png",
+                  "tile_box": [
+                    0.266,
+                    0.583,
+                    0.285,
+                    0.624
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_1F_floor_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지상 1층 창고 7,355.70",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    153.0,
+                    513.4,
+                    190.4,
+                    525.3
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c0.png",
+                  "tile_box": [
+                    0.292,
+                    0.114,
+                    0.364,
+                    0.146
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_1F_use_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "dock_route_column_conflict": [
+              {
+                "value": false,
+                "unit": null,
+                "raw_text": "진입동선(차량) 실선·진출동선(차량) 점선",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 22,
+                  "sheet_no": "A-131",
+                  "bbox": [
+                    621.5,
+                    751.8,
+                    665.4,
+                    775.0
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p022/r1c1.png",
+                  "tile_box": [
+                    0.287,
+                    0.757,
+                    0.371,
+                    0.819
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_1F_dock_route_column_conflict_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ],
+            "clear_height_m": [
+              {
+                "value": 8.55,
+                "unit": "m",
+                "raw_text": "저온창고 8,550 (A-601)",
+                "precision": "upper_bound",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 171,
+                  "sheet_no": "A-601",
+                  "bbox": [
+                    438.9,
+                    675.0,
+                    448.7,
+                    689.9
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p171/r1c0.png",
+                  "tile_box": [
+                    0.838,
+                    0.55,
+                    0.857,
+                    0.59
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_1F_clear_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "basis": "보 하단",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(101)·(102)·(103)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 115,
+                  "sheet_no": "A-403",
+                  "bbox": [
+                    454.7,
+                    647.0,
+                    497.1,
+                    656.9
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p115/r1c0.png",
+                  "tile_box": [
+                    0.868,
+                    0.474,
+                    0.949,
+                    0.501
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_1F_temp_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ]
+          }
+        },
+        {
+          "floor": "2F",
+          "fields": {
+            "area_m2": [
+              {
+                "value": 2036.97,
+                "unit": "m2",
+                "raw_text": "지상 2층 합계 2,036.97",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    518.6,
+                    537.1,
+                    556.0,
+                    549.0
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c1.png",
+                  "tile_box": [
+                    0.09,
+                    0.178,
+                    0.162,
+                    0.21
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_2F_area_m2_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 5.0,
+                "unit": "m",
+                "raw_text": "2F~3F 5,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 173,
+                  "sheet_no": "A-603",
+                  "bbox": [
+                    139.2,
+                    652.2,
+                    149.0,
+                    667.1
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p173/r1c0.png",
+                  "tile_box": [
+                    0.266,
+                    0.488,
+                    0.285,
+                    0.528
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_2F_floor_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "use": [
+              {
+                "value": "사무",
+                "unit": null,
+                "raw_text": "지상 2층 오피스/지원 1,202.61 (창고 688.94)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    203.9,
+                    537.1,
+                    241.4,
+                    549.0
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c0.png",
+                  "tile_box": [
+                    0.389,
+                    0.178,
+                    0.461,
+                    0.21
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_2F_use_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ]
+          }
+        },
+        {
+          "floor": "3F",
+          "fields": {
+            "area_m2": [
+              {
+                "value": 13316.91,
+                "unit": "m2",
+                "raw_text": "지상 3층 합계 13,316.91",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    514.1,
+                    560.7,
+                    556.1,
+                    572.6
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c1.png",
+                  "tile_box": [
+                    0.082,
+                    0.241,
+                    0.162,
+                    0.273
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_3F_area_m2_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "화물 (11대)·화물 (13대) (지상3~9층 주차계획도)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 23,
+                  "sheet_no": "A-132",
+                  "bbox": [
+                    529.5,
+                    405.9,
+                    556.5,
+                    417.8
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p023/r0c1.png",
+                  "tile_box": [
+                    0.111,
+                    0.775,
+                    0.163,
+                    0.798
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_3F_direct_truck_access_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "3F~ 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 173,
+                  "sheet_no": "A-603",
+                  "bbox": [
+                    139.2,
+                    598.0,
+                    149.0,
+                    615.0
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p173/r1c0.png",
+                  "tile_box": [
+                    0.266,
+                    0.342,
+                    0.285,
+                    0.388
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_3F_floor_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지상 3층 창고 7,514.22",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    153.0,
+                    560.7,
+                    190.4,
+                    572.6
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c0.png",
+                  "tile_box": [
+                    0.292,
+                    0.241,
+                    0.364,
+                    0.273
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_3F_use_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "clear_height_m": [
+              {
+                "value": 8.55,
+                "unit": "m",
+                "raw_text": "저온창고 8,550 (A-601)",
+                "precision": "upper_bound",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 171,
+                  "sheet_no": "A-601",
+                  "bbox": [
+                    438.9,
+                    604.1,
+                    448.7,
+                    619.0
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p171/r1c0.png",
+                  "tile_box": [
+                    0.838,
+                    0.358,
+                    0.857,
+                    0.398
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_3F_clear_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "basis": "보 하단",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(301)·(302)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 121,
+                  "sheet_no": "A-409",
+                  "bbox": [
+                    430.4,
+                    647.0,
+                    472.8,
+                    656.9
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p121/r1c0.png",
+                  "tile_box": [
+                    0.822,
+                    0.474,
+                    0.903,
+                    0.501
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_3F_temp_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ]
+          }
+        },
+        {
+          "floor": "4F",
+          "fields": {
+            "area_m2": [
+              {
+                "value": 13316.91,
+                "unit": "m2",
+                "raw_text": "지상 4층 합계 13,316.91",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    514.1,
+                    584.5,
+                    556.1,
+                    596.4
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c1.png",
+                  "tile_box": [
+                    0.082,
+                    0.305,
+                    0.162,
+                    0.337
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_4F_area_m2_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "화물 (11대)·화물 (13대) (지상3~9층 주차계획도)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 23,
+                  "sheet_no": "A-132",
+                  "bbox": [
+                    529.5,
+                    405.9,
+                    556.5,
+                    417.8
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p023/r0c1.png",
+                  "tile_box": [
+                    0.111,
+                    0.775,
+                    0.163,
+                    0.798
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_4F_direct_truck_access_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "4F~ 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 173,
+                  "sheet_no": "A-603",
+                  "bbox": [
+                    139.2,
+                    527.1,
+                    149.0,
+                    544.1
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p173/r1c0.png",
+                  "tile_box": [
+                    0.266,
+                    0.151,
+                    0.285,
+                    0.196
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_4F_floor_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지상 4층 창고 7,514.22",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    153.0,
+                    584.5,
+                    190.4,
+                    596.4
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c0.png",
+                  "tile_box": [
+                    0.292,
+                    0.305,
+                    0.364,
+                    0.337
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_4F_use_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "clear_height_m": [
+              {
+                "value": 8.55,
+                "unit": "m",
+                "raw_text": "저온창고 8,550 (A-601)",
+                "precision": "upper_bound",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 171,
+                  "sheet_no": "A-601",
+                  "bbox": [
+                    438.9,
+                    533.2,
+                    448.7,
+                    548.1
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p171/r1c0.png",
+                  "tile_box": [
+                    0.838,
+                    0.167,
+                    0.857,
+                    0.207
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_4F_clear_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "basis": "보 하단",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(401)·(402)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 125,
+                  "sheet_no": "A-413",
+                  "bbox": [
+                    428.6,
+                    647.0,
+                    471.0,
+                    656.9
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p125/r1c0.png",
+                  "tile_box": [
+                    0.819,
+                    0.474,
+                    0.9,
+                    0.501
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_4F_temp_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ]
+          }
+        },
+        {
+          "floor": "5F",
+          "fields": {
+            "area_m2": [
+              {
+                "value": 13316.91,
+                "unit": "m2",
+                "raw_text": "지상 5층 합계 13,316.91",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    514.1,
+                    608.2,
+                    556.1,
+                    620.1
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c1.png",
+                  "tile_box": [
+                    0.082,
+                    0.369,
+                    0.162,
+                    0.401
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_5F_area_m2_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "화물 (11대)·화물 (13대) (지상3~9층 주차계획도)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 23,
+                  "sheet_no": "A-132",
+                  "bbox": [
+                    529.5,
+                    405.9,
+                    556.5,
+                    417.8
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p023/r0c1.png",
+                  "tile_box": [
+                    0.111,
+                    0.775,
+                    0.163,
+                    0.798
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_5F_direct_truck_access_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "5F~ 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 173,
+                  "sheet_no": "A-603",
+                  "bbox": [
+                    139.2,
+                    456.3,
+                    149.0,
+                    473.4
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p173/r0c0.png",
+                  "tile_box": [
+                    0.266,
+                    0.871,
+                    0.285,
+                    0.904
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_5F_floor_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지상 5층 창고 7,514.22",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    153.0,
+                    608.2,
+                    190.4,
+                    620.1
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c0.png",
+                  "tile_box": [
+                    0.292,
+                    0.369,
+                    0.364,
+                    0.401
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_5F_use_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "clear_height_m": [
+              {
+                "value": 8.55,
+                "unit": "m",
+                "raw_text": "저온창고 8,550 (A-601)",
+                "precision": "upper_bound",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 171,
+                  "sheet_no": "A-601",
+                  "bbox": [
+                    438.9,
+                    462.5,
+                    448.7,
+                    477.3
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p171/r0c0.png",
+                  "tile_box": [
+                    0.838,
+                    0.883,
+                    0.857,
+                    0.912
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_5F_clear_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "basis": "보 하단",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(501)·(502)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 129,
+                  "sheet_no": "A-417",
+                  "bbox": [
+                    428.6,
+                    647.0,
+                    471.0,
+                    656.9
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p129/r1c0.png",
+                  "tile_box": [
+                    0.819,
+                    0.474,
+                    0.9,
+                    0.501
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_5F_temp_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ]
+          }
+        },
+        {
+          "floor": "6F",
+          "fields": {
+            "area_m2": [
+              {
+                "value": 13316.91,
+                "unit": "m2",
+                "raw_text": "지상 6층 합계 13,316.91",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    514.1,
+                    631.8,
+                    556.1,
+                    643.7
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c1.png",
+                  "tile_box": [
+                    0.082,
+                    0.433,
+                    0.162,
+                    0.465
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_6F_area_m2_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "화물 (11대)·화물 (13대) (지상3~9층 주차계획도)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 23,
+                  "sheet_no": "A-132",
+                  "bbox": [
+                    529.5,
+                    405.9,
+                    556.5,
+                    417.8
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p023/r0c1.png",
+                  "tile_box": [
+                    0.111,
+                    0.775,
+                    0.163,
+                    0.798
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_6F_direct_truck_access_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "6F~ 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 173,
+                  "sheet_no": "A-603",
+                  "bbox": [
+                    139.2,
+                    385.4,
+                    149.0,
+                    402.5
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p173/r0c0.png",
+                  "tile_box": [
+                    0.266,
+                    0.736,
+                    0.285,
+                    0.769
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_6F_floor_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지상 6층 창고 7,514.22",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    153.0,
+                    631.8,
+                    190.4,
+                    643.7
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c0.png",
+                  "tile_box": [
+                    0.292,
+                    0.433,
+                    0.364,
+                    0.465
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_6F_use_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "clear_height_m": [
+              {
+                "value": 8.55,
+                "unit": "m",
+                "raw_text": "저온창고 8,550 (A-601)",
+                "precision": "upper_bound",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 171,
+                  "sheet_no": "A-601",
+                  "bbox": [
+                    438.9,
+                    391.5,
+                    448.7,
+                    406.4
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p171/r0c0.png",
+                  "tile_box": [
+                    0.838,
+                    0.748,
+                    0.857,
+                    0.776
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_6F_clear_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "basis": "보 하단",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(601)·(602)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 133,
+                  "sheet_no": "A-421",
+                  "bbox": [
+                    428.6,
+                    647.0,
+                    471.0,
+                    656.9
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p133/r1c0.png",
+                  "tile_box": [
+                    0.819,
+                    0.474,
+                    0.9,
+                    0.501
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_6F_temp_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ]
+          }
+        },
+        {
+          "floor": "7F",
+          "fields": {
+            "area_m2": [
+              {
+                "value": 13316.91,
+                "unit": "m2",
+                "raw_text": "지상 7층 합계 13,316.91",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    514.1,
+                    655.6,
+                    556.1,
+                    667.5
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c1.png",
+                  "tile_box": [
+                    0.082,
+                    0.497,
+                    0.162,
+                    0.529
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_7F_area_m2_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "화물 (11대)·화물 (13대) (지상3~9층 주차계획도)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 23,
+                  "sheet_no": "A-132",
+                  "bbox": [
+                    529.5,
+                    405.9,
+                    556.5,
+                    417.8
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p023/r0c1.png",
+                  "tile_box": [
+                    0.111,
+                    0.775,
+                    0.163,
+                    0.798
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_7F_direct_truck_access_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "7F~ 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 173,
+                  "sheet_no": "A-603",
+                  "bbox": [
+                    139.2,
+                    314.5,
+                    149.0,
+                    331.5
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p173/r0c0.png",
+                  "tile_box": [
+                    0.266,
+                    0.601,
+                    0.285,
+                    0.633
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_7F_floor_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지상 7층 창고 7,514.22",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    153.0,
+                    655.6,
+                    190.4,
+                    667.5
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c0.png",
+                  "tile_box": [
+                    0.292,
+                    0.497,
+                    0.364,
+                    0.529
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_7F_use_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "clear_height_m": [
+              {
+                "value": 8.55,
+                "unit": "m",
+                "raw_text": "저온창고 8,550 (A-601)",
+                "precision": "upper_bound",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 171,
+                  "sheet_no": "A-601",
+                  "bbox": [
+                    438.9,
+                    320.6,
+                    448.7,
+                    335.5
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p171/r0c0.png",
+                  "tile_box": [
+                    0.838,
+                    0.612,
+                    0.857,
+                    0.641
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_7F_clear_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "basis": "보 하단",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(701)·(702)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 137,
+                  "sheet_no": "A-425",
+                  "bbox": [
+                    428.6,
+                    647.0,
+                    471.0,
+                    656.9
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p137/r1c0.png",
+                  "tile_box": [
+                    0.819,
+                    0.474,
+                    0.9,
+                    0.501
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_7F_temp_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ]
+          }
+        },
+        {
+          "floor": "8F",
+          "fields": {
+            "area_m2": [
+              {
+                "value": 13316.91,
+                "unit": "m2",
+                "raw_text": "지상 8층 합계 13,316.91",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    514.1,
+                    679.3,
+                    556.1,
+                    691.2
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c1.png",
+                  "tile_box": [
+                    0.082,
+                    0.561,
+                    0.162,
+                    0.593
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_8F_area_m2_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "화물 (11대)·화물 (13대) (지상3~9층 주차계획도)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 23,
+                  "sheet_no": "A-132",
+                  "bbox": [
+                    529.5,
+                    405.9,
+                    556.5,
+                    417.8
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p023/r0c1.png",
+                  "tile_box": [
+                    0.111,
+                    0.775,
+                    0.163,
+                    0.798
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_8F_direct_truck_access_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "8F~ 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 173,
+                  "sheet_no": "A-603",
+                  "bbox": [
+                    139.2,
+                    243.8,
+                    149.0,
+                    260.8
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p173/r0c0.png",
+                  "tile_box": [
+                    0.266,
+                    0.466,
+                    0.285,
+                    0.498
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_8F_floor_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지상 8층 창고 7,514.22",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    153.0,
+                    679.3,
+                    190.4,
+                    691.2
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c0.png",
+                  "tile_box": [
+                    0.292,
+                    0.561,
+                    0.364,
+                    0.593
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_8F_use_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "clear_height_m": [
+              {
+                "value": 8.55,
+                "unit": "m",
+                "raw_text": "저온창고 8,550 (A-601)",
+                "precision": "upper_bound",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 171,
+                  "sheet_no": "A-601",
+                  "bbox": [
+                    438.9,
+                    249.9,
+                    448.7,
+                    264.8
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p171/r0c0.png",
+                  "tile_box": [
+                    0.838,
+                    0.477,
+                    0.857,
+                    0.506
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_8F_clear_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "basis": "보 하단",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(801)·(802)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 141,
+                  "sheet_no": "A-429",
+                  "bbox": [
+                    428.6,
+                    647.0,
+                    471.0,
+                    656.9
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p141/r1c0.png",
+                  "tile_box": [
+                    0.819,
+                    0.474,
+                    0.9,
+                    0.501
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_8F_temp_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ]
+          }
+        },
+        {
+          "floor": "9F",
+          "fields": {
+            "area_m2": [
+              {
+                "value": 13316.91,
+                "unit": "m2",
+                "raw_text": "지상 9층 합계 13,316.91",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    514.1,
+                    702.9,
+                    556.1,
+                    714.8
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c1.png",
+                  "tile_box": [
+                    0.082,
+                    0.625,
+                    0.162,
+                    0.657
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_9F_area_m2_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "direct_truck_access": [
+              {
+                "value": true,
+                "unit": null,
+                "raw_text": "화물 (11대)·화물 (13대) (지상3~9층 주차계획도)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 23,
+                  "sheet_no": "A-132",
+                  "bbox": [
+                    529.5,
+                    405.9,
+                    556.5,
+                    417.8
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p023/r0c1.png",
+                  "tile_box": [
+                    0.111,
+                    0.775,
+                    0.163,
+                    0.798
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_9F_direct_truck_access_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 10.0,
+                "unit": "m",
+                "raw_text": "9F~ 10,000",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 173,
+                  "sheet_no": "A-603",
+                  "bbox": [
+                    139.2,
+                    172.8,
+                    149.0,
+                    189.9
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p173/r0c0.png",
+                  "tile_box": [
+                    0.266,
+                    0.33,
+                    0.285,
+                    0.363
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_9F_floor_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "use": [
+              {
+                "value": "창고",
+                "unit": null,
+                "raw_text": "지상 9층 창고 7,514.22",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    153.0,
+                    702.9,
+                    190.4,
+                    714.8
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c0.png",
+                  "tile_box": [
+                    0.292,
+                    0.625,
+                    0.364,
+                    0.657
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_9F_use_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "clear_height_m": [
+              {
+                "value": 8.35,
+                "unit": "m",
+                "raw_text": "저온창고 8,350 (A-601)",
+                "precision": "upper_bound",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 171,
+                  "sheet_no": "A-601",
+                  "bbox": [
+                    438.9,
+                    179.7,
+                    448.7,
+                    194.6
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p171/r0c0.png",
+                  "tile_box": [
+                    0.838,
+                    0.343,
+                    0.857,
+                    0.372
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_9F_clear_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "basis": "보 하단",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ],
+            "temp": [
+              {
+                "value": "저온",
+                "unit": null,
+                "raw_text": "저온창고(901)·(902)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 145,
+                  "sheet_no": "A-433",
+                  "bbox": [
+                    428.6,
+                    647.0,
+                    471.0,
+                    656.9
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p145/r1c0.png",
+                  "tile_box": [
+                    0.819,
+                    0.474,
+                    0.9,
+                    0.501
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_9F_temp_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정"
+              }
+            ]
+          }
+        },
+        {
+          "floor": "10F",
+          "fields": {
+            "area_m2": [
+              {
+                "value": 1982.88,
+                "unit": "m2",
+                "raw_text": "지상 10층 합계 1,982.88",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    518.6,
+                    726.7,
+                    556.0,
+                    738.6
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c1.png",
+                  "tile_box": [
+                    0.09,
+                    0.689,
+                    0.162,
+                    0.721
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_10F_area_m2_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "floor_height_m": [
+              {
+                "value": 5.5,
+                "unit": "m",
+                "raw_text": "10F~ROOF 5,500",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 173,
+                  "sheet_no": "A-603",
+                  "bbox": [
+                    139.2,
+                    118.8,
+                    149.0,
+                    133.7
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p173/r0c0.png",
+                  "tile_box": [
+                    0.266,
+                    0.227,
+                    0.285,
+                    0.255
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_10F_floor_height_m_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ],
+            "use": [
+              {
+                "value": "사무",
+                "unit": null,
+                "raw_text": "지상 10층 오피스/지원 1,327.09 (창고 655.79)",
+                "precision": "exact",
+                "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+                "source_locator": {
+                  "page": 6,
+                  "sheet_no": "A-101",
+                  "bbox": [
+                    203.9,
+                    726.7,
+                    241.4,
+                    738.6
+                  ],
+                  "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r1c0.png",
+                  "tile_box": [
+                    0.389,
+                    0.689,
+                    0.461,
+                    0.721
+                  ],
+                  "crop": "output/wf2/wonchang/crops/floor_main_10F_use_0.png"
+                },
+                "method": "vision",
+                "confidence": "low",
+                "source_grade": "확정",
+                "status": "확정(교차)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "building_id": "guard",
+      "label": "부속건축물 (경비동)",
+      "phase": "원준공",
+      "fields": {
+        "gross_floor_area_m2": [
+          {
+            "value": 25.18,
+            "unit": "m2",
+            "raw_text": "부속건축물(경비동) 연면적 합계 25.18㎡",
+            "precision": "exact",
+            "source_doc": "input/wonchang/drawings/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.03.pdf",
+            "source_locator": {
+              "page": 6,
+              "sheet_no": "A-101",
+              "bbox": [
+                297.0,
+                200.7,
+                330.2,
+                212.6
+              ],
+              "tile": "output/wf2/wonchang/tiles/건축도면 - 인천 서구 그레이트 원창 물류센터_2021.0_p006/r0c0.png",
+              "tile_box": [
+                0.567,
+                0.383,
+                0.631,
+                0.406
+              ],
+              "crop": "output/wf2/wonchang/crops/building_guard_x_gross_floor_area_m2_0.png"
+            },
+            "method": "vision",
+            "confidence": "low",
+            "source_grade": "확정",
+            "status": "확정(교차)"
+          }
+        ]
+      },
+      "floors": []
+    }
+  ],
+  "claims": [
+    {
+      "type": "renovation",
+      "building_id": "main",
+      "text": "[예정·미시공] 100% 저온물류센터를 100% 상온물류센터로 전환(대수선 컨버전공사) 예정",
+      "quote": "세부사항: 100% 저온물류센터→ 100% 상온물류센터로전환예정",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 6,
+        "table": 1,
+        "row": 6
+      },
+      "field": "renovation_history",
+      "year": 2027,
+      "item": "저온→상온 용도전환(대수선 컨버전공사)",
+      "state": "현재 저온 → 전환후 상온",
+      "planned": true,
+      "note": "이력이 아닌 계획. 완료 연도는 p13·p26 기준 1차 '27.02, 2차 '27.07 예정. 본 IM 시점(2026.09) 기준 착공 전",
+      "claim_id": "claim:0",
+      "status": "미확인"
+    },
+    {
+      "type": "renovation",
+      "building_id": "main",
+      "text": "[예정·미시공] 컨버전 공사범위: 내부단열재 철거, 방화구획 재설치, 오버헤드도어 변경, 냉동기·냉매배관·유니트쿨러·단열도어/챔버/단열재 철거, 스프링클러·소방설비 설치",
+      "quote": "본건자산은기존저온창고공간을내부단열재철거, 방화구획재설치및오버헤드도어변경등을통해컨버전함으로써최신Prime급상온물류센터로변화예정",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 32
+      },
+      "field": "renovation_history",
+      "year": 2027,
+      "item": "내부단열재 철거·방화구획 재설치·오버헤드도어 변경·저온설비 철거·소방설비 설치",
+      "state": "전환후(상온)",
+      "planned": true,
+      "note": "p32 공사범위 '철거공사 - 냉동기, 냉매배관, 유니트쿨러정리, 단열도어/챔버/단열재철거', '소방, 안전보강및시운전 - 스프링클러및소방설비설치'. 시공사 벽사이앤씨(7건 컨버전 이력 주장)",
+      "claim_id": "claim:1",
+      "status": "미확인"
+    },
+    {
+      "type": "renovation",
+      "building_id": "main",
+      "text": "[예정·미시공] 1차 컨버전공사 1·3·4·8·9층(착공 '26.11, 준공 '27.02말, 공사기간 4개월)",
+      "quote": "1차전환공사시작(1, 3, 4, 8, 9층) 2026년[11]월 / 1차전환공사완료 2027년[02]월",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 13
+      },
+      "field": "renovation_history",
+      "year": 2027,
+      "item": "1차 컨버전공사(1·3·4·8·9층)",
+      "state": "전환후(상온)",
+      "planned": true,
+      "note": "p26 공사기간 4개월, p29 임대차현황표 동일 층·일정",
+      "claim_id": "claim:2",
+      "status": "미확인"
+    },
+    {
+      "type": "renovation",
+      "building_id": "main",
+      "text": "[예정·미시공] 2차 컨버전공사 5·6·7층(착공 '27.05, 준공 '27.07말, 공사기간 3개월)",
+      "quote": "2차전환공사시작(5, 6, 7층) 2027년[05]월 / 2차전환공사완료(임차개시) 2027년[07]월",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 13
+      },
+      "field": "renovation_history",
+      "year": 2027,
+      "item": "2차 컨버전공사(5·6·7층)",
+      "state": "전환후(상온)",
+      "planned": true,
+      "note": "p29: 7F 임차인 만기 2026-12-31, 5F 큐브플랫폼 만기 2027-04-10(조기종료 명도합의서 체결 예정) 이후 착공",
+      "claim_id": "claim:3",
+      "status": "미확인"
+    },
+    {
+      "type": "renovation",
+      "building_id": "main",
+      "text": "대수선 인허가: 해체심의 인허가 완료, 대수선 인허가 접수 완료(허가 미취득). 착공신고 2026.09 예정",
+      "quote": "본건은해체심의인허가완료, 대수선인허가접수완료하였음",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 34
+      },
+      "field": "renovation_history",
+      "year": 2026,
+      "item": "컨버전 해체심의·대수선 인허가 절차",
+      "state": "전환후(상온) 준비",
+      "planned": true,
+      "note": "p34 인허가 2026.07~2026.09, 착공신고 2026.09(예정, Phase 1 1·3·4·8·9층). 대수선 허가 취득 여부는 '접수완료'로만 기재",
+      "claim_id": "claim:4",
+      "status": "미확인"
+    },
+    {
+      "type": "other",
+      "building_id": "main",
+      "text": "대출 인출 후행조건: 인출일로부터 12개월 이내 대수선공사(컨버전공사) 완료 후 사용승인 득할 것",
+      "quote": "인출일로부터[12] 개월이내에대수선공사(이하“컨버전공사”) 완료후사용승인을득할것",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 9,
+        "table": 1,
+        "row": 2
+      },
+      "item": "컨버전공사 사용승인 기한 조건",
+      "state": "전환후(상온)",
+      "planned": true,
+      "note": "금융조건이며 [ ] 표기 협의 가능 값. 현재 사용승인 상태는 저온 기준",
+      "claim_id": "claim:5",
+      "status": "미확인"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "전층 자주식 접안 구조와 층별 창고면적 3천평 이상으로 컨버전 후 임차수요 높은 프라임급 물류센터 스펙 확보 예정",
+      "quote": "전층자주식접안구조와층별창고면적3천평이상의넓은면적을통해향후컨버전공사시, 임차수요높은프라임급물류센터스펙확보예정",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 14
+      },
+      "state": "전환후(상온) 주장",
+      "note": "p14 As-is 도표는 층별 창고면적 약 2.3천평, p15 To-be 약 3.2천평으로 표기(면적표의 상온창고 2,180평·임대가능면적 3,233평 등 기준 상이)",
+      "claim_id": "claim:6",
+      "status": "미확인"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "컨버전으로 최신 Prime급 상온물류센터로 변화 예정",
+      "quote": "컨버전함으로써최신Prime급상온물류센터로변화예정",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 32
+      },
+      "state": "전환후(상온) 주장",
+      "claim_id": "claim:7",
+      "status": "미확인"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "컨버전 시 방화벽·저온설비 철거와 오버헤드도어 교체로 더 높은 유효층고와 확장된 수평/수직 동선 확보(수치 기재 없음)",
+      "quote": "방화벽과저온설비를철거하여더욱높은유효층고와확장된수평/수직동선을확보할예정임",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 33
+      },
+      "state": "전환후(상온) 주장",
+      "note": "유효층고 수치 기재 없음 — clear_height_m 미추출",
+      "claim_id": "claim:8",
+      "status": "미확인"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "차량 입구와 출구가 분리되어 혼잡 최소화, 램프를 통한 층별 내부 진출입 차량 동선 간섭 최소화 구조",
+      "quote": "차량입구와출구가분리되어있어물류센터화물차량집중시간에도혼잡을최소화",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 16
+      },
+      "state": "현재(건물 구조) 주장",
+      "claim_id": "claim:9",
+      "status": "미확인"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "3면 도로 접한 단일동·짧은 창고깊이로 석남동 센터 대비 소방 접근성·화재 대응에 유리(창고내부깊이 약 53m)",
+      "quote": "건축물3면이도로에접한단일동구조로소방차접근및소방활동용이",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 35,
+        "table": 4,
+        "row": 2
+      },
+      "field": "warehouse_depth_m",
+      "state": "현재(건물 구조) 주장",
+      "note": "p35 table 4 row 2. 창고깊이 53m 값은 warehouse_depth_m에 기록",
+      "claim_id": "claim:10",
+      "status": "미확인"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "소방차 진입구·진출구 분리 순환동선, 각 층 외부 출구까지 보행거리 100m 이하, 각 밸브에 In-Rack 스프링클러용 배관 설치로 취약점 선제 보완",
+      "quote": "각층에서도건축물외부출구까지의보행거리100m이하로피난이용이함 / 각밸브에In-Rack스프링클러용배관을설치하는등운영중화재취약점을선제적으로보완하였음",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 36
+      },
+      "field": "sprinkler_type",
+      "state": "미명시(현재/전환후 구분 없음)",
+      "note": "'보완하였음' 표기이나 In-Rack 스프링클러 헤드는 '실제 파렛트랙·메자닌 설치계획에 맞춰 추가'(미설치)로 기재",
+      "claim_id": "claim:11",
+      "status": "미확인"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "상온 전환 후 임대면적이 하역장·차로를 포함해 89,521㎡(27,080평)으로 대폭 증가 — 임대면적에 상차로 산입",
+      "quote": "임대면적이하역장및차로를포함하여89,521㎡(27,080평)으로대폭증가할예정",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 15
+      },
+      "state": "전환후(상온) 주장",
+      "note": "임대면적 산정 기준 변경 주장. 바닥면적(합계 33,868평)과 다른 정의",
+      "claim_id": "claim:12",
+      "status": "미확인"
+    },
+    {
+      "type": "marketing",
+      "building_id": "main",
+      "text": "전층자주식접안구조 등 스펙을 바탕으로 상온 전환 시 임차수요 확보 가능하다고 판단",
+      "quote": "전층자주식접안구조등의스펙을바탕으로본건자산또한상온전환시임차수요를확보할수있을것으로판단됨",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 42
+      },
+      "state": "전환후(상온) 주장",
+      "claim_id": "claim:13",
+      "status": "미확인"
+    },
+    {
+      "type": "ownership",
+      "building_id": "main",
+      "text": "임차인의 파렛트랙·메자닌 계획에 대응해 In-Rack 스프링클러용 분기배관·밸브를 선제 반영 — 랙 소유 주체는 명시 없음",
+      "quote": "임차인의파렛트랙및메자닌계획에대응할수있도록In-Rack스프링클러용분기배관및밸브를선제적으로반영",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 35,
+        "table": 4,
+        "row": 1
+      },
+      "field": "rack_owner",
+      "state": "미명시",
+      "note": "소유 주체를 명시한 문장이 아니라 임차인 랙·메자닌 '계획'에 대응한다는 서술이므로 rack_owner 값은 기록하지 않음",
+      "claim_id": "claim:14",
+      "status": "미확인"
+    },
+    {
+      "type": "other",
+      "building_id": "main",
+      "text": "현재 임대차: 7F 인맥에프앤씨 825평(만기 2026-12-31), 5F 큐브플랫폼 812평(만기 2027-04-10, 조기종료 명도합의서 체결 예정), 나머지 층 공실. 인출 선행조건에 모든 임차인 계약 해지·명도 완료 포함",
+      "quote": "기존임대차만기일은‘27년8월31일이나, ‘27년4월10일조기종료관련명도합의서체결(26년8월말) 예정",
+      "source_doc": "input/wonchang/im/[NHIS] 그레이트 원창 물류센터 매입 담보대출_v3.0_20260908.pdf",
+      "source_locator": {
+        "page": 29
+      },
+      "state": "현재(저온)",
+      "note": "p29 임대차현황표(임차인면적 합계 1,637평). p8 인출 선행조건 '모든임차인에대한임대차계약해지및명도완료'. 저온 운영 중 임차인 존재 여부 참고",
+      "claim_id": "claim:15",
+      "status": "미확인"
+    }
+  ],
+  "missing": [
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "completion_year",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-101 건축개요",
+        "표제란"
+      ],
+      "note": "표제란 일자 2021.03은 설계(허가) 도면 작성일 — 사용승인일 아님"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "cold_area_m2",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-101 층별면적",
+        "A-111·A-112 바닥면적산출 근거표",
+        "A-181~184 방열계획도"
+      ],
+      "note": "면적표는 '창고' 열만 있고 저온/상온 구분 면적 없음. 평면 실명은 창고 전부 '저온창고'(1F·3~9F) — 저온 면적 수치 표기 없음"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "cold_ratio_pct",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-101 층별면적",
+        "A-111·A-112"
+      ],
+      "note": "저온 비율 기재 없음"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "ramp_slope_pct",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-108 교통 종합개선안도",
+        "A-131~133 주차계획도",
+        "A-301~311 평면도",
+        "A-331~334 단면도",
+        "A-601·A-606 확대단면도",
+        "A-508 내부확대입면도"
+      ],
+      "note": "램프 경사 표기 없음(층고 10,000만). 도면목록의 램프 확대평면도·확대단면도 A-1201~1208은 PDF에 없음"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "freight_elevator_capacity_t",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-141 엘리베이터 운영계획도"
+      ],
+      "note": "화물용 승강기 없음(사양표 6대 전부 승용 16인승/1200Kg)"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "vrc_count",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-301~311 평면도",
+        "A-141"
+      ],
+      "note": "수직반송기 표기 없음. 기계도면 없음"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "roof_panel_core",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-312 지붕평면도",
+        "A-601~606 확대단면도",
+        "A-821·822 파라펫상세도",
+        "A-901~906 외벽패널 상세도"
+      ],
+      "note": "지붕은 RC 슬래브(옥상주차장·옥상정원, THK150~220 무근콘크리트+복합방수, 하부 THK250 우레탄뿜칠) — 지붕 패널 표기 없음"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "roof_area_m2",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-312 지붕평면도",
+        "A-101"
+      ],
+      "note": "지붕 면적 표기 없음"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "solar_installed",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-312 지붕평면도",
+        "A-133 지상10층 주차계획도",
+        "A-311"
+      ],
+      "note": "태양광 표기 없음(옥상은 주차장·옥상정원·냉각탑). 전기도면 없음"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "ohd_sprinkler_gap",
+      "missing_reason": "도면없음",
+      "searched": [
+        "A-702~709 화물주차장 상세도",
+        "A-721·722 도크 상세도"
+      ],
+      "note": "소방도면 없음. 도크 개구부에 오버헤드도어+스크린 방화셔터 표기만 있음"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "sprinkler_type",
+      "missing_reason": "도면없음",
+      "searched": [
+        "A-151~157 방화구획도"
+      ],
+      "note": "소방도면 없음. 방화구획도 범례 '스프링클러 설치 시 3,000㎡ 이내 마다 구획'만"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "refrigerant",
+      "missing_reason": "도면없음",
+      "searched": [
+        "A-452 부분확대평면도(냉동기계실)"
+      ],
+      "note": "기계도면 없음. 냉동기계실 위치만 표기"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "refrigeration_system",
+      "missing_reason": "도면없음",
+      "searched": [
+        "A-452"
+      ],
+      "note": "기계도면 없음"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "cold_floor_heave_protection",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-185~188 방열계획·방열단면 상세도",
+        "A-263 초평탄바닥 상세도",
+        "A-601~606 확대단면도",
+        "A-211 우배수공사 일반사항"
+      ],
+      "note": "1F 저온창고 바닥 F1: 초평탄콘크리트+THK200 우레탄뿜칠+배수판 — 동상방지 히팅·통기관 표기 없음(열선은 우수관만). 기계도면 없음"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "power_capacity_kw",
+      "missing_reason": "도면없음",
+      "searched": [],
+      "note": "전기도면(단선결선도) 없음"
+    },
+    {
+      "level": "building",
+      "building_id": "main",
+      "floor": null,
+      "field": "transformer_capacity_kva",
+      "missing_reason": "도면없음",
+      "searched": [],
+      "note": "전기도면 없음"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "B1",
+      "field": "floor_load_tpm2",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-011 건축일반사항",
+        "A-301~311 평면도"
+      ],
+      "note": "구조도면(구조일반사항) 없음, 평면 주기에 하중 표기 없음"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "1F",
+      "field": "floor_load_tpm2",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-011 건축일반사항",
+        "A-301~311 평면도"
+      ],
+      "note": "구조도면(구조일반사항) 없음, 평면 주기에 하중 표기 없음"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "2F",
+      "field": "floor_load_tpm2",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-011 건축일반사항",
+        "A-301~311 평면도"
+      ],
+      "note": "구조도면(구조일반사항) 없음, 평면 주기에 하중 표기 없음"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "3F",
+      "field": "floor_load_tpm2",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-011 건축일반사항",
+        "A-301~311 평면도"
+      ],
+      "note": "구조도면(구조일반사항) 없음, 평면 주기에 하중 표기 없음"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "4F",
+      "field": "floor_load_tpm2",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-011 건축일반사항",
+        "A-301~311 평면도"
+      ],
+      "note": "구조도면(구조일반사항) 없음, 평면 주기에 하중 표기 없음"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "5F",
+      "field": "floor_load_tpm2",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-011 건축일반사항",
+        "A-301~311 평면도"
+      ],
+      "note": "구조도면(구조일반사항) 없음, 평면 주기에 하중 표기 없음"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "6F",
+      "field": "floor_load_tpm2",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-011 건축일반사항",
+        "A-301~311 평면도"
+      ],
+      "note": "구조도면(구조일반사항) 없음, 평면 주기에 하중 표기 없음"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "7F",
+      "field": "floor_load_tpm2",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-011 건축일반사항",
+        "A-301~311 평면도"
+      ],
+      "note": "구조도면(구조일반사항) 없음, 평면 주기에 하중 표기 없음"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "8F",
+      "field": "floor_load_tpm2",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-011 건축일반사항",
+        "A-301~311 평면도"
+      ],
+      "note": "구조도면(구조일반사항) 없음, 평면 주기에 하중 표기 없음"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "9F",
+      "field": "floor_load_tpm2",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-011 건축일반사항",
+        "A-301~311 평면도"
+      ],
+      "note": "구조도면(구조일반사항) 없음, 평면 주기에 하중 표기 없음"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "10F",
+      "field": "floor_load_tpm2",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-011 건축일반사항",
+        "A-301~311 평면도"
+      ],
+      "note": "구조도면(구조일반사항) 없음, 평면 주기에 하중 표기 없음"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "2F",
+      "field": "clear_height_m",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-601~606 확대단면도",
+        "A-331 종단면도"
+      ],
+      "note": "2F는 사무실(경량철골천장, 천장고 2,400)·1F 화물주차장 상부 일부만(A-605·606) — 창고 유효고 표기 없음. 1F 저온창고는 3F 슬래브까지 이어짐(1F 레코드). A-331~334는 층고 치수만"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "10F",
+      "field": "clear_height_m",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-601~606 확대단면도",
+        "A-331 종단면도"
+      ],
+      "note": "10F는 사무·식당(천장고 CH 3,400, 천장 속 2,100 — A-602·604)·옥상주차장 — 창고 유효고 표기 없음. A-331~334는 층고 치수만"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "3F",
+      "field": "dock_route_column_conflict",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-132 지상3~9층 주차계획도",
+        "A-304~310 평면도"
+      ],
+      "note": "램프 착지부(X3~X5, Y7~Y8 평지구간)→차로 진입 개구부(X5열, Y7~Y8 14,000)에 개구부 내 기둥 없음(X5/Y7·X5/Y8 기둥은 양끝). 진입·진출동선 표시는 램프 구간만, 차로에는 방향 화살표뿐 — 동선 표시 기준 판정 불가"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "4F",
+      "field": "dock_route_column_conflict",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-132 지상3~9층 주차계획도",
+        "A-304~310 평면도"
+      ],
+      "note": "램프 착지부(X3~X5, Y7~Y8 평지구간)→차로 진입 개구부(X5열, Y7~Y8 14,000)에 개구부 내 기둥 없음(X5/Y7·X5/Y8 기둥은 양끝). 진입·진출동선 표시는 램프 구간만, 차로에는 방향 화살표뿐 — 동선 표시 기준 판정 불가"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "5F",
+      "field": "dock_route_column_conflict",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-132 지상3~9층 주차계획도",
+        "A-304~310 평면도"
+      ],
+      "note": "램프 착지부(X3~X5, Y7~Y8 평지구간)→차로 진입 개구부(X5열, Y7~Y8 14,000)에 개구부 내 기둥 없음(X5/Y7·X5/Y8 기둥은 양끝). 진입·진출동선 표시는 램프 구간만, 차로에는 방향 화살표뿐 — 동선 표시 기준 판정 불가"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "6F",
+      "field": "dock_route_column_conflict",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-132 지상3~9층 주차계획도",
+        "A-304~310 평면도"
+      ],
+      "note": "램프 착지부(X3~X5, Y7~Y8 평지구간)→차로 진입 개구부(X5열, Y7~Y8 14,000)에 개구부 내 기둥 없음(X5/Y7·X5/Y8 기둥은 양끝). 진입·진출동선 표시는 램프 구간만, 차로에는 방향 화살표뿐 — 동선 표시 기준 판정 불가"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "7F",
+      "field": "dock_route_column_conflict",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-132 지상3~9층 주차계획도",
+        "A-304~310 평면도"
+      ],
+      "note": "램프 착지부(X3~X5, Y7~Y8 평지구간)→차로 진입 개구부(X5열, Y7~Y8 14,000)에 개구부 내 기둥 없음(X5/Y7·X5/Y8 기둥은 양끝). 진입·진출동선 표시는 램프 구간만, 차로에는 방향 화살표뿐 — 동선 표시 기준 판정 불가"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "8F",
+      "field": "dock_route_column_conflict",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-132 지상3~9층 주차계획도",
+        "A-304~310 평면도"
+      ],
+      "note": "램프 착지부(X3~X5, Y7~Y8 평지구간)→차로 진입 개구부(X5열, Y7~Y8 14,000)에 개구부 내 기둥 없음(X5/Y7·X5/Y8 기둥은 양끝). 진입·진출동선 표시는 램프 구간만, 차로에는 방향 화살표뿐 — 동선 표시 기준 판정 불가"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "9F",
+      "field": "dock_route_column_conflict",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-132 지상3~9층 주차계획도",
+        "A-304~310 평면도"
+      ],
+      "note": "램프 착지부(X3~X5, Y7~Y8 평지구간)→차로 진입 개구부(X5열, Y7~Y8 14,000)에 개구부 내 기둥 없음(X5/Y7·X5/Y8 기둥은 양끝). 진입·진출동선 표시는 램프 구간만, 차로에는 방향 화살표뿐 — 동선 표시 기준 판정 불가"
+    },
+    {
+      "level": "floor",
+      "building_id": "main",
+      "floor": "B1",
+      "field": "clear_height_m",
+      "missing_reason": "미기재",
+      "searched": [
+        "A-601~606 확대단면도",
+        "A-331 종단면도"
+      ],
+      "note": "B1은 전기실·기계실(기계층) — A-605·606에 B1 FL~1F 슬래브 하단 5,950(바닥 단차 750) 치수만 있고 창고 유효고 아님. 2026-10-22 재판독"
+    }
+  ],
+  "confirmed_at": "2026-10-22T17:50:07+09:00"
+}
